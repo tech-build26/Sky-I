@@ -12,6 +12,8 @@
 /tmp/
 # Preserved master media and historical review screenshots stay local.
 /public/
+/contractors/
+/media/
 /*.png
 /*.jpg
 /*.jpeg

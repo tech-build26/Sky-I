@@ -1,5 +1,7 @@
 import { createHash } from "node:crypto";
+import { isIP } from "node:net";
 import { enquiryLimits, enquiryRecipients } from "@/config/enquiry";
+import { getSiteUrl } from "@/config/brands";
 import { skyISolutions } from "@/content/skyi-solutions";
 import { createEnquiryTransport, deliverEnquiry, type Enquiry } from "@/lib/enquiry-mail";
 
@@ -18,7 +20,7 @@ export async function GET() {
 
 export async function POST(request: Request) {
   const origin = request.headers.get("origin");
-  const allowed = [new URL(request.url).origin, process.env.SITE_URL].filter(Boolean);
+  const allowed = [new URL(request.url).origin, getSiteUrl("skyi").origin];
   if (!origin || !allowed.includes(origin)) return response({ message: "Please submit the form from the Sky I website." }, 403);
   if (!request.headers.get("content-type")?.includes("application/json")) return response({ message: "Please use the enquiry form." }, 415);
   if (Number(request.headers.get("content-length") || 0) > 16000) return response({ message: "Your enquiry is too long." }, 413);
@@ -44,7 +46,7 @@ export async function POST(request: Request) {
   const enquiry = Object.fromEntries(fields.map(field => [field, typeof input[field] === "string" ? input[field].trim() : ""])) as Enquiry;
   const errors: Record<string, string> = {};
   if (!enquiry.name || enquiry.name.length > enquiryLimits.name || /[\r\n]/.test(enquiry.name)) errors.name = "Enter your name (up to 120 characters).";
-  if (enquiry.email.length > enquiryLimits.email || !/^[^\s<>@]+@[^\s<>@]+\.[^\s<>@]+$/.test(enquiry.email)) errors.email = "Enter a valid email address.";
+  if (enquiry.email.length > enquiryLimits.email || !/^[a-z\d.!#$%&'*+\/=?^_`{|}~-]+@[a-z\d](?:[a-z\d-]*[a-z\d])?(?:\.[a-z\d](?:[a-z\d-]*[a-z\d])?)+$/i.test(enquiry.email)) errors.email = "Enter a valid email address.";
   if (!enquiry.message || enquiry.message.length > enquiryLimits.message) errors.message = "Describe your enquiry in up to 2000 characters.";
   if (enquiry.service && !skyISolutions.some(service => service.title === enquiry.service)) errors.service = "Choose one of the listed services.";
   if (Object.keys(errors).length) return response({ message: "Please check the highlighted fields.", errors }, 400);
@@ -63,10 +65,10 @@ export async function POST(request: Request) {
   const configuration = createEnquiryTransport();
   if (!configuration) return response({ message: "Online sending is not available yet. Your details are kept in the form; please use the email or phone links." }, 503);
   configuration.transport.close();
-  // Afrihost must confirm its trusted proxy header before production; this is a
-  // bounded per-process limiter, not a distributed spam-control service.
-  const peer = request.headers.get("x-forwarded-for")?.split(",")[0].trim() || request.headers.get("x-real-ip") || "direct";
-  const key = createHash("sha256").update(peer).digest("hex");
+  // Only use a single address supplied by a proxy configured to overwrite this header.
+  const trustedHeader = process.env.ENQUIRY_TRUSTED_IP_HEADER?.trim();
+  const peer = trustedHeader && /^[\w-]+$/.test(trustedHeader) ? request.headers.get(trustedHeader)?.trim() : undefined;
+  const key = createHash("sha256").update(peer && isIP(peer) ? peer : "unidentified").digest("hex");
   const attempt = attempts.get(key) || { count: 0, expires: now + lifetime };
   if (attempt.count >= 5 || attempts.size >= 2000 || (!receipt && receipts.size >= 2000)) return response({ message: "Please wait before trying again, or call the team." }, 429);
   attempt.count++; attempts.set(key, attempt);

@@ -1,0 +1,104 @@
+[
+  {
+    "links": [
+      {
+        "bg": "rgb(24, 119, 242)",
+        "right": 1887,
+        "width": 48
+      },
+      {
+        "bg": "rgb(10, 102, 194)",
+        "right": 1887,
+        "width": 48
+      }
+    ],
+    "overflow": 0,
+    "railDisplay": "flex",
+    "width": 1920
+  },
+  {
+    "links": [
+      {
+        "bg": "rgb(24, 119, 242)",
+        "right": 1407,
+        "width": 48
+      },
+      {
+        "bg": "rgb(10, 102, 194)",
+        "right": 1407,
+        "width": 48
+      }
+    ],
+    "overflow": 0,
+    "railDisplay": "flex",
+    "width": 1440
+  },
+  {
+    "links": [
+      {
+        "bg": "rgb(24, 119, 242)",
+        "right": 1247,
+        "width": 48
+      },
+      {
+        "bg": "rgb(10, 102, 194)",
+        "right": 1247,
+        "width": 48
+      }
+    ],
+    "overflow": 0,
+    "railDisplay": "flex",
+    "width": 1280
+  },
+  {
+    "links": [
+      {
+        "bg": "rgb(24, 119, 242)",
+        "right": 1180,
+        "width": 44
+      },
+      {
+        "bg": "rgb(10, 102, 194)",
+        "right": 1180,
+        "width": 44
+      }
+    ],
+    "overflow": 0,
+    "railDisplay": "flex",
+    "width": 1201
+  },
+  {
+    "links": [
+      {
+        "bg": "rgb(24, 119, 242)",
+        "right": 1003,
+        "width": 44
+      },
+      {
+        "bg": "rgb(10, 102, 194)",
+        "right": 1003,
+        "width": 44
+      }
+    ],
+    "overflow": 0,
+    "railDisplay": "flex",
+    "width": 1024
+  },
+  {
+    "links": [
+      {
+        "bg": "rgb(24, 119, 242)",
+        "right": 0,
+        "width": 0
+      },
+      {
+        "bg": "rgb(10, 102, 194)",
+        "right": 0,
+        "width": 0
+      }
+    ],
+    "overflow": 0,
+    "railDisplay": "none",
+    "width": 390
+  }
+]

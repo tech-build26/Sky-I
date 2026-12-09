@@ -1,0 +1,30 @@
+{
+  "origin": "http://localhost:3018",
+  "route": "/services/window-washing/",
+  "status": 200,
+  "views": 3,
+  "defaultOpen": 1,
+  "imageRetained": true,
+  "illustrativeCaption": true,
+  "readableCopy": true,
+  "noInitialOpacityGate": true,
+  "publicCanonical": true,
+  "publicOutput": true,
+  "linkChecks": 14,
+  "links": [
+    "/favicon.ico?favicon.2vob68tjqpejf.ico",
+    "/",
+    "/home/#opening",
+    "/about/",
+    "/services/internal-inspections/",
+    "/services/external-inspections/",
+    "/services/window-washing/",
+    "/home/#services",
+    "/home/#industries",
+    "/home/#safety",
+    "/home/#contact",
+    "/home/",
+    "/home/?service=window-washing#contact",
+    "/home/#enquiry-privacy"
+  ]
+}

@@ -1,30 +1,11 @@
 import type { BrandId } from "@/config/brands";
+import type { StaticImageData } from "next/image";
+import ropeCutout from "../../public/images/rope-cutout.png";
 
-export const introductions = [
-  {
-    eyebrow: "Direct & operational",
-    lead: "Critical reach.",
-    headline: "Advanced inspection.",
-    summary: "Certified rope access execution. Diagnosing inaccessible structures, delivering the solution.",
-  },
-  {
-    eyebrow: "High-level industrial",
-    lead: "Where others",
-    headline: "can’t reach.",
-    summary: "Aerial data. Boots-on-rope precision. Uncompromising asset integrity from visual survey to physical repair.",
-  },
-  {
-    eyebrow: "Problem-to-solution",
-    lead: "Engineered",
-    headline: "access.",
-    summary: "Confined space inspection. Heavy-duty height solutions. Zero scaffolding, zero blind spots, minimal operational downtime.",
-  },
-] as const;
-
-export const choices: Record<BrandId, { number: string; image: string; imageAlt: string }> = {
+export const choices: Record<BrandId, { number: string; image: string | StaticImageData; imageAlt: string }> = {
   skyriders: {
     number: "01",
-    image: "/images/rope-cutout.png",
+    image: ropeCutout,
     imageAlt: "Rope-access technician suspended by ropes",
   },
   skyi: {

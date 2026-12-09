@@ -1,0 +1,375 @@
+{
+  "layouts": [
+    {
+      "front": {
+        "bottom": 638.3125,
+        "height": 431.984375,
+        "left": 633.0625,
+        "right": 1353,
+        "top": 206.328125,
+        "width": 719.9375,
+        "x": 633.0625,
+        "y": 206.328125
+      },
+      "images": [
+        {
+          "loaded": false,
+          "name": "ANDT Centre"
+        },
+        {
+          "loaded": false,
+          "name": "Ascentech"
+        },
+        {
+          "loaded": false,
+          "name": "AfriSam"
+        },
+        {
+          "loaded": false,
+          "name": "Anglo American"
+        },
+        {
+          "loaded": false,
+          "name": "Babcock"
+        },
+        {
+          "loaded": false,
+          "name": "Bilfinger Berger Power Services"
+        },
+        {
+          "loaded": false,
+          "name": "Carab Tekniva Group"
+        },
+        {
+          "loaded": false,
+          "name": "Clearline Infrastructure Solutions"
+        },
+        {
+          "loaded": false,
+          "name": "Columbus Stainless"
+        },
+        {
+          "loaded": false,
+          "name": "Egoli Gas"
+        },
+        {
+          "loaded": false,
+          "name": "Foskor"
+        },
+        {
+          "loaded": false,
+          "name": "Grinaker-LTA"
+        },
+        {
+          "loaded": false,
+          "name": "Group Five"
+        },
+        {
+          "loaded": false,
+          "name": "Evraz Highveld Steel and Vanadium"
+        },
+        {
+          "loaded": false,
+          "name": "Hitachi"
+        },
+        {
+          "loaded": false,
+          "name": "International Power Mitsui O&M Indonesia"
+        },
+        {
+          "loaded": false,
+          "name": "Kellogg’s"
+        },
+        {
+          "loaded": false,
+          "name": "KP Energy"
+        },
+        {
+          "loaded": false,
+          "name": "Lafarge"
+        },
+        {
+          "loaded": false,
+          "name": "Merisol"
+        },
+        {
+          "loaded": false,
+          "name": "Murray & Roberts"
+        },
+        {
+          "loaded": false,
+          "name": "National Urethane Industries"
+        },
+        {
+          "loaded": false,
+          "name": "PetroSA"
+        },
+        {
+          "loaded": false,
+          "name": "PFG Building Glass"
+        },
+        {
+          "loaded": false,
+          "name": "Palabora Mining Company"
+        },
+        {
+          "loaded": false,
+          "name": "PPC Cement"
+        },
+        {
+          "loaded": false,
+          "name": "Resolute Mining"
+        },
+        {
+          "loaded": false,
+          "name": "Riggers & Steeplejacks"
+        },
+        {
+          "loaded": false,
+          "name": "Rio Tinto"
+        },
+        {
+          "loaded": false,
+          "name": "Royal Canin"
+        },
+        {
+          "loaded": false,
+          "name": "Saltus Engineering Technologies"
+        },
+        {
+          "loaded": false,
+          "name": "Sappi"
+        },
+        {
+          "loaded": false,
+          "name": "Shanahan Engineering"
+        },
+        {
+          "loaded": false,
+          "name": "Sigg’s Engineering & Projects"
+        },
+        {
+          "loaded": false,
+          "name": "Somisy"
+        },
+        {
+          "loaded": true,
+          "name": "Stefanutti Stocks"
+        },
+        {
+          "loaded": true,
+          "name": "Steinmüller Bilfinger"
+        },
+        {
+          "loaded": true,
+          "name": "Steval"
+        },
+        {
+          "loaded": true,
+          "name": "StonCor Africa"
+        },
+        {
+          "loaded": true,
+          "name": "Telkom"
+        },
+        {
+          "loaded": true,
+          "name": "TFMC"
+        },
+        {
+          "loaded": true,
+          "name": "Tiber"
+        },
+        {
+          "loaded": true,
+          "name": "WSP"
+        }
+      ],
+      "overflow": false,
+      "section": {
+        "bottom": 1047.9375,
+        "height": 928,
+        "left": 0,
+        "right": 1425,
+        "top": 119.9375,
+        "width": 1425,
+        "x": 0,
+        "y": 119.9375
+      },
+      "unsupportedControls": 0,
+      "viewport": [
+        1440,
+        1000
+      ]
+    },
+    {
+      "front": {
+        "bottom": 604.109375,
+        "height": 420,
+        "left": 443.828125,
+        "right": 957.796875,
+        "top": 184.109375,
+        "width": 513.96875,
+        "x": 443.828125,
+        "y": 184.109375
+      },
+      "overflow": false,
+      "quoteAuthorClearance": 63.328125,
+      "sectionWidth": 1009,
+      "viewport": [
+        1024,
+        768
+      ]
+    },
+    {
+      "front": {
+        "bottom": 643.84375,
+        "height": 459.953125,
+        "left": 338.875,
+        "right": 714.59375,
+        "top": 183.890625,
+        "width": 375.71875,
+        "x": 338.875,
+        "y": 183.890625
+      },
+      "overflow": false,
+      "quoteAuthorClearance": 67.640625,
+      "sectionWidth": 753,
+      "viewport": [
+        768,
+        1024
+      ]
+    },
+    {
+      "front": {
+        "bottom": 936.03125,
+        "height": 410.296875,
+        "left": 43,
+        "right": 682,
+        "top": 525.734375,
+        "width": 639,
+        "x": 43,
+        "y": 525.734375
+      },
+      "overflow": false,
+      "quoteAuthorClearance": 32,
+      "sectionWidth": 725,
+      "viewport": [
+        740,
+        390
+      ]
+    },
+    {
+      "front": {
+        "bottom": 991.90625,
+        "height": 483.265625,
+        "left": 26,
+        "right": 349,
+        "top": 508.640625,
+        "width": 323,
+        "x": 26,
+        "y": 508.640625
+      },
+      "overflow": false,
+      "quoteAuthorClearance": 90.265625,
+      "sectionWidth": 375,
+      "viewport": [
+        390,
+        844
+      ]
+    },
+    {
+      "front": {
+        "bottom": 1170.921875,
+        "height": 583.671875,
+        "left": 26,
+        "right": 279,
+        "top": 587.25,
+        "width": 253,
+        "x": 26,
+        "y": 587.25
+      },
+      "overflow": false,
+      "quoteAuthorClearance": 98.9375,
+      "sectionWidth": 305,
+      "viewport": [
+        320,
+        700
+      ]
+    },
+    {
+      "finalNarrow": true,
+      "front": {
+        "bottom": 1052.765625,
+        "height": 530.796875,
+        "left": 26,
+        "right": 279,
+        "top": 521.96875,
+        "width": 253,
+        "x": 26,
+        "y": 521.96875
+      },
+      "overflow": false,
+      "viewport": [
+        320,
+        700
+      ]
+    }
+  ],
+  "desktopKeyboardCycle": [
+    "Maintenance planner",
+    "Plant engineer",
+    "Asset integrity coordinator",
+    "Property manager",
+    "Engineering supervisor",
+    "Project coordinator",
+    "Technical services manager",
+    "Site operations manager",
+    "Building services coordinator",
+    "Facilities manager"
+  ],
+  "desktopDrags": {
+    "left": true,
+    "right": true
+  },
+  "mobile": {
+    "dragging": false,
+    "exposedCards": 1,
+    "front": "INTERNAL INSPECTION\nSAMPLE TESTIMONIAL\n\nThe useful part was being able to look at the same area together. Our engineering and maintenance teams had a common reference for the next conversation.\n\nMaintenance planner\nIndustrial interiors",
+    "overflow": false
+  },
+  "clients": {
+    "loaded": 43,
+    "duplicateGroupWidths": [
+      8772,
+      8772
+    ],
+    "keyboardSeam": [
+      "matrix(1, 0, 0, 1, -8772, 0)",
+      "matrix(1, 0, 0, 1, -204, 0)"
+    ],
+    "hoverHoldStable": true,
+    "drag": [
+      "matrix(1, 0, 0, 1, -3541.38, 0)",
+      "matrix(1, 0, 0, 1, -3301.38, 0)"
+    ],
+    "release": [
+      "matrix(1, 0, 0, 1, -76.2984, 0)",
+      "matrix(1, 0, 0, 1, -74.204, 0)"
+    ],
+    "menu": [
+      "matrix(1, 0, 0, 1, -204, 0)",
+      "matrix(1, 0, 0, 1, -201.199, 0)"
+    ],
+    "offscreen": [
+      "matrix(1, 0, 0, 1, -188.594, 0)",
+      "matrix(1, 0, 0, 1, -188.594, 0)"
+    ],
+    "offscreenStable": true
+  },
+  "limits": [
+    "DOM geometry and real native input in in-app browser; no physical touch device or other engine.",
+    "Reduced-motion, no-JavaScript and hidden-document lifecycle reviewed in source/SSR, not live OS/browser preference emulation.",
+    "Larger overridden viewport screenshots are softly rasterised by the capture surface."
+  ]
+}

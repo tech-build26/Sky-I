@@ -1,0 +1,41 @@
+{
+  "production": [
+    {
+      "backgroundLoaded": true,
+      "closedImages": [
+        "unregistered",
+        "unregistered"
+      ],
+      "flight": "settled",
+      "overflow": false,
+      "viewport": [
+        1200,
+        900
+      ]
+    },
+    {
+      "entrance": "complete",
+      "flightVisibility": "visible",
+      "frameHeight": 304.53125,
+      "overflow": false,
+      "photoHeight": 304.53125,
+      "photoLoaded": true,
+      "viewport": [
+        390,
+        844
+      ]
+    }
+  ],
+  "developmentImageEntry": {
+    "choice": "Boilers & furnaces",
+    "clip": "inset(0px 0px 0px 80.7309%)",
+    "frameHeight": 570,
+    "opacity": "0.192691",
+    "state": "entering",
+    "transform": "matrix(0.918448, 0.0388465, -0.0388465, 0.918448, 96.8771, 36.3289)"
+  },
+  "developmentImageReplay": {
+    "clip": "inset(0px 0px 0px 77.6504%)",
+    "state": "entering"
+  }
+}

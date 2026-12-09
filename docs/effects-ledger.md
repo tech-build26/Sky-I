@@ -1,3 +1,33 @@
+## S04-B31 — Standalone Sectors, 6 November 2026
+
+Native scrolling and hash links support the chapter index. SkyIReveals animates the elevation, illustration crops and text in finite staggered groups. Action links use opacity entrances and settle immediately on focus. The shared owner handles interruption and reduced motion. [Sectors review](design/skyi-sectors-page-20261106.md).
+
+## S04-B30f — Inward Phantom gaze and size, 5 November 2026
+
+Existing flight clock blends measured reading targets across sections. Opening faces left from the right; active asset/planning copy and questions guide eased body and gimbal yaw during travel. Fine-pointer input can reverse the turn, then eases back after inactivity; clear on leave/focus and shared suspension. The 1.0 display scale replaces 0.9 with corresponding static fallback size. No change to geometry, animation source, path or motion owner. Evidence/limits: docs/design/skyi-external-gaze-20261105/review.md.
+
+## S04-B30e — Supplied Phantom, 5 November 2026
+
+Owner-supplied factory/materials and exact original hover/rotor/blur/LED/stabilized-gimbal behavior replace the reconstructed aircraft. Behavioral parity runs the actual supplied component callback against the native-clock adapter. Existing SkyIReveals lifecycle/flight clock exclusively drives it; no R3F/render loop or dependency addition. Host placement uses 0.9 scale and a three-quarter view; existing scroll/pointer travel remains. Supplied static perspective replaces the rejected fallback. Await badge/first successful draw, dispose stale async results and preserve static access on failure/reduced/no-JS. Source hashes, test/browser evidence and limits: docs/design/skyi-external-phantom-20261105/review.md and JSON/PNGs. Previous model descriptions below are historical.
+
+## S04-B30c — External desktop scene integration, 4 November 2026
+
+Owner accepts mobile and requests removal of empty reserved desktop columns only in Assets/Planning. From 1024px, the existing flight field measures the active image surface and blends its position with neighboring travel. Closed panels contribute no surface; the aircraft does not shrink into a gutter. Vertical clearance accounts for aircraft size. Existing finite content entrances, native choices, single clock, pointer/gimbal and interruption/fallback/disposal paths remain. No new animation owner, loop or asset. Phone flight remains identical in the regression comparison; desktop content now fills the scene. Evidence/limits: docs/design/skyi-external-layout-20261104/review.md.
+
+## S04-B30b — External 3D flight, 4 November 2026
+
+Owner explicitly authorises a continuous external-only 3D aircraft and page-flow redesign, superseding the layered prototype. Latest correction: raised source-based canopy/front sensors, larger scale, stronger whole-aircraft mouse response. Native mesh model has four independent propellers, yaw/pitch gimbal bearings/camera and steady emissive flight lenses. Three.js renderer uses PBR materials, studio environment, directional lighting and self-shadows. Pointer controls body yaw/pitch/bank, proximity lift and independently damped camera aiming. No sprite tilt is described as 3D.
+
+Existing SkyIReveals owns lifecycle and the single flight clock; Three has no separate render loop. Continuous bounded field combines time/scroll with measured free space, alternating reading columns and social/nav clearance; no authored dock/arrival coordinates or wheel interception. Phone reserves an upper strip; short landscape exits after hero. Native Pause/Resume, shared reduced/pause/menu/hidden guards, offscreen cancellation, lazy renderer load, first-draw/context-loss fallback and GPU resource cleanup apply. Original PNG remains the immediate static/no-JS fallback. Three/types pinned 0.187.0; Next.js remains 16.3.8. Current evidence, final correction and source/simulation limits: docs/design/skyi-external-motion-20261104/review.md.
+
+## S03-N38 — Concise Sectors, 2 November 2026
+
+Existing SkyIReveals retains finite scene/aircraft/text/drawing entrances and native disclosure replay. New sector-fade pose uses opacity only for stationary service links, with immediate focus settling; the context text moves separately. Remove duplicate image inset and dense decorative grid/traces. Six native choices, inline phone panels, existing fit/mobile-clearance owners and reduced/no-JS access remain. Native Menu/offscreen pause/resume and settled visible states are verified; hidden/live-preference guards remain source-reviewed. No new loop, timer, owner, dependency or asset. Evidence/limits: docs/design/skyi-sectors-simple-20261102/review.md.
+
+## S04-B24 — Standalone Safety, 30 October 2026
+
+Existing SkyIReveals owns the finite heading/aperture/record/circle/action choreography; no idle effect, independent timer, scroll pinning or dependency. Native radio/CSS controls keep the five conceptual safety diagrams and explanations together on desktop/phone without JavaScript. Focus immediately settles entering content. Root hidden/offscreen/menu/reduced/cleanup paths remain; new header has no overlay. Evidence, source-only lifecycle limits and responsive/native-interaction observations: docs/design/skyi-safety-20261030/review.md.
+
 # Sky I effect ledger
 
 ## S03-N27 — Closing transitions, 14 October
@@ -210,3 +240,9 @@ Whole-word scramble/resolve is hero/header-scoped. Fixed measured word boxes and
 Three transparent service drones: CSS transform-only drift/roll, independent phases; stop hidden/offscreen/menu/paused/reduced-motion and for focused service controls. Hover grows the image slightly, raises the foreground service word and reveals the caption; keyboard focus is equivalent. Touch/no JS always show captions. Label layering is actual z-order around preserved cutouts, not a 3D model. MotionButton owns one bronze fill/vertical text roll/arrow-turn interaction; no additional dependency. Labels and buttons navigate to native service disclosures pending dedicated routes. Clean benefit icons are static. Larger fixed logo retains the independent scroll contraction without increasing navigation height. Existing lower-section motion/pre-landing remains intact.
 
 S03-N11 final touch refinement: explicit asset selections on widths below 1024px retain the selected summary below the header when closing its preceding disclosure shifts it above the viewport. Initial hydration/direct unrelated anchors do not trigger this correction. Production five-asset tap sequence passes at 390px with summary clearance, alongside final lint/typecheck/build. Evidence: docs/design/skyi-services-20261013/touch-selection.json and touch-selection.png.
+
+## 6 November production review
+
+The pre-landing starts normal link navigation immediately and uses a brief, non-interactive skyline overlay. The Home headline settles in place. The Home service takeoff starts route navigation in the click handler, transfers the current aircraft pose into the destination and clears the departure when the route is slow. A link leaving an existing fragment uses browser navigation to preserve Back history.
+
+SkyIReveals starts finite entrances at intersection, leaves server content readable and settles active entrances when focus or lifecycle interruptions require it. The industry strip and approved client-logo strip honour the persistent Reduce motion preference, alongside the device setting.

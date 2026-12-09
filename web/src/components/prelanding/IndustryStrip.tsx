@@ -3,6 +3,7 @@
 import { useEffect, useRef } from "react";
 import { Building2, Factory, Fuel, HardHat, House, Pickaxe, RadioTower, Warehouse, Waves, Zap } from "lucide-react";
 import { industries } from "@/content/prelanding";
+import { MotionPreference } from "../ui/MotionPreference";
 
 const industryIcons = [Fuel, Factory, Pickaxe, HardHat, Building2, Zap, RadioTower, Waves, Warehouse, House] as const;
 
@@ -50,7 +51,7 @@ export function IndustryStrip() {
 
   return (
     <aside className="industries" aria-label="Industries served" ref={stripRef}>
-      <h2>Industries</h2>
+      <div className="industries-heading"><h2>Industries</h2><MotionPreference /></div>
       <div className="industry-window" role="region" aria-label="Industry list; focus to pause scrolling" tabIndex={0}>
         <div className="industry-track">
           <IndustryList />

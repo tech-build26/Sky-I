@@ -1,0 +1,63 @@
+.stage {
+  position: fixed;
+  inset: 0;
+  z-index: 900;
+  overflow: clip;
+  pointer-events: none;
+  isolation: isolate;
+}
+
+.curtain {
+  position: absolute;
+  inset: -6% 0;
+  opacity: 0;
+  background: radial-gradient(ellipse at 50% 65%, #26353d, #111b20 66%, #101719);
+}
+
+.aircraft {
+  position: absolute;
+  transform-origin: center;
+}
+
+.dust {
+  position: absolute;
+  border-radius: 50%;
+  background: #d1c4aa;
+  opacity: 0;
+}
+
+.fan {
+  position: absolute;
+  top: 48%;
+  width: 40%;
+  height: 11%;
+  opacity: .53;
+  transform: rotate(-3deg);
+  overflow: clip;
+  border-radius: 50%;
+}
+
+.fan + .fan { right: 12%; transform: rotate(3deg); }
+.fan:first-of-type { left: 12%; }
+.fan::after {
+  content: "";
+  position: absolute;
+  inset: -160% 0;
+  border-radius: 50%;
+  background: conic-gradient(from 30deg, transparent 0 18%, #b5c7cd75 24%, transparent 31% 56%, #a9bdc875 68%, transparent 75%);
+  animation: rotor .24s linear infinite;
+}
+.fan + .fan::after { animation-direction: reverse; }
+@keyframes rotor { to { rotate: 360deg; } }
+
+.docking[data-service-docking="external-inspections"] :global([data-external-aircraft]),
+.docking[data-service-docking="external-inspections"] :global([data-external-fallback]),
+.docking[data-service-docking="internal-inspections"] :global([data-inspection-aircraft]),
+.docking[data-service-docking="internal-inspections"] :global(#opening [data-inspection-static]),
+.docking[data-service-docking="window-washing"] :global([data-service-arrival]) {
+  visibility: hidden !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .stage { display: none; }
+}

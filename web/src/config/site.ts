@@ -3,10 +3,11 @@ export const skyISite = {
   name: "Sky I",
   legalName: "",
   phone: "+27 11 312 0450",
+  cellphone: "082 525 1668",
   whatsapp: "",
   email: "info@ropeaccess.co.za",
   address: "44 Monte Carlo Crescent, Kyalami Business Park, Midrand, 1685",
-  regionalOffice: { name: "eMalahleni", address: "24 Langa Crescent, Shop 2 & 6, Corridor Hill, eMalahleni", phone: "+27 13 692 5219" },
+  regionalOffice: { name: "eMalahleni", address: "24 Langa Crescent, Shop 2 & 6, Corridor Hill, eMalahleni", phone: "086 100 0759" },
   operatingHours: "",
   regions: [] as string[],
   socialLinks: [] as { label: string; url: string }[],
@@ -24,7 +25,7 @@ export const skyISite = {
 
 // ===== Validated sister-company destination =====
 export function getSkyridersUrl(fallback: string): string {
-  const value = process.env.NEXT_PUBLIC_SKYRIDERS_URL || fallback;
+  const value = (process.env.NODE_ENV === "development" && process.env.NEXT_PUBLIC_SKYRIDERS_URL) || fallback;
   const url = new URL(value);
   if (url.protocol !== "https:" && !(url.protocol === "http:" && ["localhost", "127.0.0.1"].includes(url.hostname))) {
     throw new Error("NEXT_PUBLIC_SKYRIDERS_URL must be an HTTPS URL (HTTP is allowed for local previews).");

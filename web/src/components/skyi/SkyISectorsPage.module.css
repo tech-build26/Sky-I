@@ -1,0 +1,349 @@
+.page {
+  --focus: var(--hero-accent);
+  --atlas-edge: max(var(--gutter), 68px);
+  --atlas-width: min(calc(100% - 2 * var(--atlas-edge)), 1360px);
+  --atlas-muted: #b7c9cf;
+  --atlas-line: #9cbbc33b;
+}
+
+.page .hero, .chapters, .page .closing {
+  width: var(--atlas-width);
+  margin-inline: auto;
+}
+
+.page main > .hero[id] {
+  display: grid;
+  grid-template-columns: 1.06fr 1fr;
+  align-items: center;
+  gap: clamp(22px, 4vw, 76px);
+  padding-block: clamp(148px, 13vw, 204px) clamp(44px, 6vw, 86px);
+}
+
+.kicker, .page figcaption, .elevationLabels, .brief h3 {
+  font: 500 .75rem/1.5 var(--sky-body);
+  letter-spacing: .13em;
+  text-transform: uppercase;
+}
+
+.kicker {
+  color: var(--hero-accent);
+}
+
+.masthead .kicker {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.masthead .kicker span {
+  width: 26px;
+  height: 1px;
+  background: currentColor;
+}
+
+.masthead h1 {
+  margin-block: 18px 20px;
+  font: 400 clamp(3.6rem, 6.6vw, 7.15rem)/.82 var(--sky-display);
+  letter-spacing: -.052em;
+  scroll-margin-top: 150px;
+}
+
+.page main :is(h1, h2) em {
+  color: var(--hero-accent);
+  font-weight: 400;
+}
+
+.lead {
+  max-width: 43ch;
+  color: var(--mist);
+  font-size: clamp(1rem, 1.4vw, 1.25rem);
+}
+
+.page figure {
+  margin: 0;
+  min-width: 0;
+}
+
+.elevation, .boundary {
+  padding: clamp(12px, 1.8vw, 24px);
+  border: 1px solid var(--atlas-line);
+  background: linear-gradient(148deg, #192b33, var(--graphite) 72%);
+}
+
+.elevation svg, .boundary svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.page figcaption {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  column-gap: 14px;
+  color: var(--atlas-muted);
+}
+
+.elevation figcaption span:first-child, .boundary figcaption span:first-child {
+  color: var(--ice);
+}
+
+.elevationLabels {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  margin-top: -3%;
+  padding-bottom: 6px;
+  text-align: center;
+  color: var(--atlas-muted);
+  letter-spacing: .08em;
+}
+
+.chapters {
+  border-top: 1px solid var(--atlas-line);
+}
+
+.actions a svg {
+  color: var(--hero-accent);
+}
+
+.actions a:is(:hover, :focus-visible) {
+  color: var(--hero-accent);
+}
+
+.page main .chapter[id] {
+  display: grid;
+  gap: clamp(16px, 2.2vw, 30px);
+  padding-block: clamp(32px, 4vw, 60px) clamp(46px, 6vw, 90px);
+  border-bottom: 1px solid var(--atlas-line);
+  scroll-margin-top: 105px;
+}
+
+.chapterHeading {
+  display: flex;
+  align-items: center;
+  gap: clamp(12px, 2.4vw, 32px);
+}
+
+.chapterNumber {
+  color: #a7cadb;
+  font: 400 clamp(2.8rem, 5.6vw, 5.6rem)/.9 var(--sky-display);
+  letter-spacing: -.08em;
+}
+
+.chapterHeading > div {
+  padding-left: clamp(12px, 2vw, 28px);
+  border-left: 1px solid var(--atlas-line);
+}
+
+.chapterHeading .kicker {
+  margin-bottom: 4px;
+}
+
+.page main .chapter h2 {
+  font-size: clamp(2.65rem, 5.3vw, 5.75rem);
+  line-height: .9;
+}
+
+.crop {
+  position: relative;
+  overflow: clip;
+  aspect-ratio: 2.45;
+  background: #20353f;
+}
+
+.crop img {
+  object-fit: cover;
+}
+
+.scene figcaption {
+  padding-block: 8px;
+  border-bottom: 1px solid var(--atlas-line);
+}
+
+.chapterCopy, .preparation {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 20px clamp(26px, 3vw, 48px);
+}
+
+.summary {
+  max-width: 58ch;
+  color: var(--mist);
+}
+
+.brief {
+  padding-left: 18px;
+  border-left: 1px solid var(--hero-accent);
+}
+
+.brief h3 {
+  margin-bottom: 5px;
+  color: var(--ice);
+}
+
+.brief p, .discussion dd {
+  color: var(--atlas-muted);
+  font-size: .96rem;
+}
+
+.actions {
+  position: relative;
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 24px;
+}
+
+.actions a, .closing > a {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 44px;
+  font-size: .96rem;
+  text-decoration: underline;
+  text-decoration-color: #01b0fc80;
+  text-underline-offset: .38em;
+}
+
+.actions svg, .closing > a svg {
+  flex: none;
+}
+
+.page main .chapter:is([id="mining"], [id="petroleum"]) {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-content: start;
+}
+
+.chapter:is([id="mining"], [id="petroleum"]) .chapterHeading {
+  grid-column: 1 / -1;
+}
+
+.chapter:is([id="mining"], [id="petroleum"]) .chapterCopy {
+  grid-template-columns: minmax(0, 1fr);
+  align-content: center;
+}
+
+.chapter[id="mining"] .scene {
+  grid-column: 2;
+  grid-row: 2;
+}
+
+.chapter[id="mining"] .crop {
+  aspect-ratio: 1.2;
+}
+
+.chapter[id="petroleum"] .crop {
+  aspect-ratio: 1.4;
+}
+
+.boundary {
+  align-self: start;
+}
+
+.discussion {
+  margin: 22px 0 0;
+}
+
+.discussion div {
+  padding-block: 10px;
+  border-top: 1px solid var(--atlas-line);
+}
+
+.discussion dt {
+  color: var(--ice);
+  font-weight: 500;
+}
+
+.discussion dd {
+  margin: 0;
+}
+
+.page main > .closing[id] {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 20px 36px;
+  padding-block: clamp(55px, 8vw, 116px);
+}
+
+.closing h2 {
+  margin-block: 10px;
+}
+
+.closing p:last-child {
+  color: var(--mist);
+}
+
+.closing > a {
+  flex: none;
+  padding: 8px 16px;
+  background: var(--hero-accent);
+  color: var(--graphite);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.closing > a:hover {
+  background: var(--ice);
+}
+
+@media (max-width: 1023px) {
+  .page {
+    --atlas-edge: var(--gutter);
+  }
+}
+
+@media (max-width: 767px) {
+  .page main > .hero[id] {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 26px;
+    padding-block: 122px 28px;
+  }
+
+  .masthead h1 {
+    font-size: clamp(3rem, 11vw, 5.1rem);
+  }
+
+  .titleBreak {
+    display: none;
+  }
+
+  .page main .chapter:is([id="mining"], [id="petroleum"]), .chapterCopy, .preparation {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .chapter[id="mining"] .scene {
+    grid-column: auto;
+    grid-row: auto;
+  }
+
+  .chapter .crop, .chapter:is([id="mining"], [id="petroleum"]) .crop {
+    aspect-ratio: 1.65;
+  }
+
+  .page main .chapter[id] {
+    scroll-margin-top: 82px;
+  }
+
+  .chapterNumber {
+    align-self: flex-start;
+  }
+
+  .page main > .closing[id] {
+    flex-direction: column;
+    align-items: start;
+  }
+}
+
+@media (scripting: none) and (max-width: 1023px) {
+  .page main > .hero[id] {
+    padding-top: 180px;
+  }
+}
+
+@media (scripting: enabled) and (max-width: 1023px) {
+  /* Keep the static link row from covering the masthead before Menu hydrates. */
+  .page :global(#skyi-desktop-nav) {
+    display: none;
+  }
+}

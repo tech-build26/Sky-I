@@ -1,0 +1,842 @@
+{
+  "origin": "http://localhost:3018",
+  "pages": [
+    "/",
+    "/home/",
+    "/about/",
+    "/contact/",
+    "/services/internal-inspections/",
+    "/services/external-inspections/",
+    "/services/window-washing/"
+  ],
+  "links": [
+    {
+      "from": "/",
+      "to": "/home/"
+    },
+    {
+      "from": "/",
+      "to": "/home/"
+    },
+    {
+      "from": "/contact/",
+      "to": "#contact-title"
+    },
+    {
+      "from": "/contact/",
+      "to": "/"
+    },
+    {
+      "from": "/contact/",
+      "to": "/home/#opening"
+    },
+    {
+      "from": "/contact/",
+      "to": "/about/"
+    },
+    {
+      "from": "/contact/",
+      "to": "/services/internal-inspections/"
+    },
+    {
+      "from": "/contact/",
+      "to": "/services/external-inspections/"
+    },
+    {
+      "from": "/contact/",
+      "to": "/services/window-washing/"
+    },
+    {
+      "from": "/contact/",
+      "to": "/home/#services"
+    },
+    {
+      "from": "/contact/",
+      "to": "/home/#industries"
+    },
+    {
+      "from": "/contact/",
+      "to": "/home/#safety"
+    },
+    {
+      "from": "/contact/",
+      "to": "/contact/"
+    },
+    {
+      "from": "/contact/",
+      "to": "/home/"
+    },
+    {
+      "from": "/contact/",
+      "to": "#contact"
+    },
+    {
+      "from": "/contact/",
+      "to": "#offices"
+    },
+    {
+      "from": "/contact/",
+      "to": "/contact/#contact"
+    },
+    {
+      "from": "/contact/",
+      "to": "/services/internal-inspections/"
+    },
+    {
+      "from": "/contact/",
+      "to": "/services/external-inspections/"
+    },
+    {
+      "from": "/contact/",
+      "to": "/services/window-washing/"
+    },
+    {
+      "from": "/contact/",
+      "to": "/"
+    },
+    {
+      "from": "/contact/",
+      "to": "#opening"
+    },
+    {
+      "from": "/contact/",
+      "to": "/about/"
+    },
+    {
+      "from": "/contact/",
+      "to": "/home/#services"
+    },
+    {
+      "from": "/contact/",
+      "to": "/services/internal-inspections/"
+    },
+    {
+      "from": "/contact/",
+      "to": "/services/external-inspections/"
+    },
+    {
+      "from": "/contact/",
+      "to": "/services/window-washing/"
+    },
+    {
+      "from": "/contact/",
+      "to": "/home/#industries"
+    },
+    {
+      "from": "/contact/",
+      "to": "/home/#safety"
+    },
+    {
+      "from": "/contact/",
+      "to": "/contact/"
+    },
+    {
+      "from": "/contact/",
+      "to": "/contact/#enquiry-privacy"
+    },
+    {
+      "from": "/contact/",
+      "to": "/"
+    },
+    {
+      "from": "/about/",
+      "to": "#skyi-about-page-title"
+    },
+    {
+      "from": "/about/",
+      "to": "/"
+    },
+    {
+      "from": "/about/",
+      "to": "/home/#opening"
+    },
+    {
+      "from": "/about/",
+      "to": "/about/"
+    },
+    {
+      "from": "/about/",
+      "to": "/services/internal-inspections/"
+    },
+    {
+      "from": "/about/",
+      "to": "/services/external-inspections/"
+    },
+    {
+      "from": "/about/",
+      "to": "/services/window-washing/"
+    },
+    {
+      "from": "/about/",
+      "to": "/home/#services"
+    },
+    {
+      "from": "/about/",
+      "to": "/home/#industries"
+    },
+    {
+      "from": "/about/",
+      "to": "/home/#safety"
+    },
+    {
+      "from": "/about/",
+      "to": "/contact/"
+    },
+    {
+      "from": "/about/",
+      "to": "#about-perspective"
+    },
+    {
+      "from": "/about/",
+      "to": "/home/#services"
+    },
+    {
+      "from": "/about/",
+      "to": "#about-perspective"
+    },
+    {
+      "from": "/about/",
+      "to": "#about-equipment"
+    },
+    {
+      "from": "/about/",
+      "to": "#about-partnership"
+    },
+    {
+      "from": "/about/",
+      "to": "#about-questions"
+    },
+    {
+      "from": "/about/",
+      "to": "/home/#services"
+    },
+    {
+      "from": "/about/",
+      "to": "/home/#services"
+    },
+    {
+      "from": "/about/",
+      "to": "/home/#services"
+    },
+    {
+      "from": "/about/",
+      "to": "/contact/"
+    },
+    {
+      "from": "/about/",
+      "to": "/contact/"
+    },
+    {
+      "from": "/about/",
+      "to": "/"
+    },
+    {
+      "from": "/about/",
+      "to": "#opening"
+    },
+    {
+      "from": "/about/",
+      "to": "/about/"
+    },
+    {
+      "from": "/about/",
+      "to": "/home/#services"
+    },
+    {
+      "from": "/about/",
+      "to": "/services/internal-inspections/"
+    },
+    {
+      "from": "/about/",
+      "to": "/services/external-inspections/"
+    },
+    {
+      "from": "/about/",
+      "to": "/services/window-washing/"
+    },
+    {
+      "from": "/about/",
+      "to": "/home/#industries"
+    },
+    {
+      "from": "/about/",
+      "to": "/home/#safety"
+    },
+    {
+      "from": "/about/",
+      "to": "/contact/"
+    },
+    {
+      "from": "/about/",
+      "to": "/contact/#enquiry-privacy"
+    },
+    {
+      "from": "/about/",
+      "to": "/"
+    },
+    {
+      "from": "/services/internal-inspections/",
+      "to": "#internal-title"
+    },
+    {
+      "from": "/services/internal-inspections/",
+      "to": "/"
+    },
+    {
+      "from": "/services/internal-inspections/",
+      "to": "/home/#opening"
+    },
+    {
+      "from": "/services/internal-inspections/",
+      "to": "/about/"
+    },
+    {
+      "from": "/services/internal-inspections/",
+      "to": "/services/internal-inspections/"
+    },
+    {
+      "from": "/services/internal-inspections/",
+      "to": "/services/external-inspections/"
+    },
+    {
+      "from": "/services/internal-inspections/",
+      "to": "/services/window-washing/"
+    },
+    {
+      "from": "/services/internal-inspections/",
+      "to": "/home/#services"
+    },
+    {
+      "from": "/services/internal-inspections/",
+      "to": "/home/#industries"
+    },
+    {
+      "from": "/services/internal-inspections/",
+      "to": "/home/#safety"
+    },
+    {
+      "from": "/services/internal-inspections/",
+      "to": "/contact/"
+    },
+    {
+      "from": "/services/internal-inspections/",
+      "to": "/home/"
+    },
+    {
+      "from": "/services/internal-inspections/",
+      "to": "/home/#services"
+    },
+    {
+      "from": "/services/internal-inspections/",
+      "to": "#inside-the-asset"
+    },
+    {
+      "from": "/services/internal-inspections/",
+      "to": "/contact/?service=internal-inspections#contact"
+    },
+    {
+      "from": "/services/internal-inspections/",
+      "to": "/contact/?service=internal-inspections#contact"
+    },
+    {
+      "from": "/services/internal-inspections/",
+      "to": "/contact/?service=internal-inspections#contact"
+    },
+    {
+      "from": "/services/internal-inspections/",
+      "to": "/"
+    },
+    {
+      "from": "/services/internal-inspections/",
+      "to": "#opening"
+    },
+    {
+      "from": "/services/internal-inspections/",
+      "to": "/about/"
+    },
+    {
+      "from": "/services/internal-inspections/",
+      "to": "/home/#services"
+    },
+    {
+      "from": "/services/internal-inspections/",
+      "to": "/services/internal-inspections/"
+    },
+    {
+      "from": "/services/internal-inspections/",
+      "to": "/services/external-inspections/"
+    },
+    {
+      "from": "/services/internal-inspections/",
+      "to": "/services/window-washing/"
+    },
+    {
+      "from": "/services/internal-inspections/",
+      "to": "/home/#industries"
+    },
+    {
+      "from": "/services/internal-inspections/",
+      "to": "/home/#safety"
+    },
+    {
+      "from": "/services/internal-inspections/",
+      "to": "/contact/"
+    },
+    {
+      "from": "/services/internal-inspections/",
+      "to": "/contact/#enquiry-privacy"
+    },
+    {
+      "from": "/services/internal-inspections/",
+      "to": "/"
+    },
+    {
+      "from": "/services/window-washing/",
+      "to": "#washing-title"
+    },
+    {
+      "from": "/services/window-washing/",
+      "to": "/"
+    },
+    {
+      "from": "/services/window-washing/",
+      "to": "/home/#opening"
+    },
+    {
+      "from": "/services/window-washing/",
+      "to": "/about/"
+    },
+    {
+      "from": "/services/window-washing/",
+      "to": "/services/internal-inspections/"
+    },
+    {
+      "from": "/services/window-washing/",
+      "to": "/services/external-inspections/"
+    },
+    {
+      "from": "/services/window-washing/",
+      "to": "/services/window-washing/"
+    },
+    {
+      "from": "/services/window-washing/",
+      "to": "/home/#services"
+    },
+    {
+      "from": "/services/window-washing/",
+      "to": "/home/#industries"
+    },
+    {
+      "from": "/services/window-washing/",
+      "to": "/home/#safety"
+    },
+    {
+      "from": "/services/window-washing/",
+      "to": "/contact/"
+    },
+    {
+      "from": "/services/window-washing/",
+      "to": "/home/"
+    },
+    {
+      "from": "/services/window-washing/",
+      "to": "/home/#services"
+    },
+    {
+      "from": "/services/window-washing/",
+      "to": "#washing-perspective"
+    },
+    {
+      "from": "/services/window-washing/",
+      "to": "/contact/?service=window-washing#contact"
+    },
+    {
+      "from": "/services/window-washing/",
+      "to": "#washing-brief"
+    },
+    {
+      "from": "/services/window-washing/",
+      "to": "/contact/#contact"
+    },
+    {
+      "from": "/services/window-washing/",
+      "to": "/contact/?service=window-washing#contact"
+    },
+    {
+      "from": "/services/window-washing/",
+      "to": "/services/external-inspections/"
+    },
+    {
+      "from": "/services/window-washing/",
+      "to": "/"
+    },
+    {
+      "from": "/services/window-washing/",
+      "to": "#opening"
+    },
+    {
+      "from": "/services/window-washing/",
+      "to": "/about/"
+    },
+    {
+      "from": "/services/window-washing/",
+      "to": "/home/#services"
+    },
+    {
+      "from": "/services/window-washing/",
+      "to": "/services/internal-inspections/"
+    },
+    {
+      "from": "/services/window-washing/",
+      "to": "/services/external-inspections/"
+    },
+    {
+      "from": "/services/window-washing/",
+      "to": "/services/window-washing/"
+    },
+    {
+      "from": "/services/window-washing/",
+      "to": "/home/#industries"
+    },
+    {
+      "from": "/services/window-washing/",
+      "to": "/home/#safety"
+    },
+    {
+      "from": "/services/window-washing/",
+      "to": "/contact/"
+    },
+    {
+      "from": "/services/window-washing/",
+      "to": "/contact/#enquiry-privacy"
+    },
+    {
+      "from": "/services/window-washing/",
+      "to": "/"
+    },
+    {
+      "from": "/home/",
+      "to": "#skyi-title"
+    },
+    {
+      "from": "/home/",
+      "to": "/"
+    },
+    {
+      "from": "/home/",
+      "to": "/about/"
+    },
+    {
+      "from": "/home/",
+      "to": "/services/internal-inspections/"
+    },
+    {
+      "from": "/home/",
+      "to": "/services/external-inspections/"
+    },
+    {
+      "from": "/home/",
+      "to": "/services/window-washing/"
+    },
+    {
+      "from": "/home/",
+      "to": "#services"
+    },
+    {
+      "from": "/home/",
+      "to": "#industries"
+    },
+    {
+      "from": "/home/",
+      "to": "#safety"
+    },
+    {
+      "from": "/home/",
+      "to": "/contact/"
+    },
+    {
+      "from": "/home/",
+      "to": "/services/internal-inspections/"
+    },
+    {
+      "from": "/home/",
+      "to": "/services/external-inspections/"
+    },
+    {
+      "from": "/home/",
+      "to": "/services/window-washing/"
+    },
+    {
+      "from": "/home/",
+      "to": "/about/"
+    },
+    {
+      "from": "/home/",
+      "to": "/services/internal-inspections/"
+    },
+    {
+      "from": "/home/",
+      "to": "/contact/"
+    },
+    {
+      "from": "/home/",
+      "to": "/services/external-inspections/"
+    },
+    {
+      "from": "/home/",
+      "to": "/services/external-inspections/"
+    },
+    {
+      "from": "/home/",
+      "to": "/contact/"
+    },
+    {
+      "from": "/home/",
+      "to": "/contact/"
+    },
+    {
+      "from": "/home/",
+      "to": "/contact/"
+    },
+    {
+      "from": "/home/",
+      "to": "/contact/"
+    },
+    {
+      "from": "/home/",
+      "to": "/contact/"
+    },
+    {
+      "from": "/home/",
+      "to": "/contact/"
+    },
+    {
+      "from": "/home/",
+      "to": "/contact/"
+    },
+    {
+      "from": "/home/",
+      "to": "/services/external-inspections/"
+    },
+    {
+      "from": "/home/",
+      "to": "/contact/"
+    },
+    {
+      "from": "/home/",
+      "to": "/contact/#contact"
+    },
+    {
+      "from": "/home/",
+      "to": "/contact/"
+    },
+    {
+      "from": "/home/",
+      "to": "/contact/#offices"
+    },
+    {
+      "from": "/home/",
+      "to": "/contact/#enquiry-privacy"
+    },
+    {
+      "from": "/home/",
+      "to": "/"
+    },
+    {
+      "from": "/home/",
+      "to": "#opening"
+    },
+    {
+      "from": "/home/",
+      "to": "/about/"
+    },
+    {
+      "from": "/home/",
+      "to": "#services"
+    },
+    {
+      "from": "/home/",
+      "to": "/services/internal-inspections/"
+    },
+    {
+      "from": "/home/",
+      "to": "/services/external-inspections/"
+    },
+    {
+      "from": "/home/",
+      "to": "/services/window-washing/"
+    },
+    {
+      "from": "/home/",
+      "to": "#industries"
+    },
+    {
+      "from": "/home/",
+      "to": "#safety"
+    },
+    {
+      "from": "/home/",
+      "to": "/contact/"
+    },
+    {
+      "from": "/home/",
+      "to": "/contact/#enquiry-privacy"
+    },
+    {
+      "from": "/home/",
+      "to": "/"
+    },
+    {
+      "from": "/services/external-inspections/",
+      "to": "#external-title"
+    },
+    {
+      "from": "/services/external-inspections/",
+      "to": "/"
+    },
+    {
+      "from": "/services/external-inspections/",
+      "to": "/home/#opening"
+    },
+    {
+      "from": "/services/external-inspections/",
+      "to": "/about/"
+    },
+    {
+      "from": "/services/external-inspections/",
+      "to": "/services/internal-inspections/"
+    },
+    {
+      "from": "/services/external-inspections/",
+      "to": "/services/external-inspections/"
+    },
+    {
+      "from": "/services/external-inspections/",
+      "to": "/services/window-washing/"
+    },
+    {
+      "from": "/services/external-inspections/",
+      "to": "/home/#services"
+    },
+    {
+      "from": "/services/external-inspections/",
+      "to": "/home/#industries"
+    },
+    {
+      "from": "/services/external-inspections/",
+      "to": "/home/#safety"
+    },
+    {
+      "from": "/services/external-inspections/",
+      "to": "/contact/"
+    },
+    {
+      "from": "/services/external-inspections/",
+      "to": "/home/"
+    },
+    {
+      "from": "/services/external-inspections/",
+      "to": "/home/#services"
+    },
+    {
+      "from": "/services/external-inspections/",
+      "to": "#external-assets"
+    },
+    {
+      "from": "/services/external-inspections/",
+      "to": "/contact/?service=external-inspections#contact"
+    },
+    {
+      "from": "/services/external-inspections/",
+      "to": "/contact/?service=external-inspections#contact"
+    },
+    {
+      "from": "/services/external-inspections/",
+      "to": "/contact/?service=external-inspections#contact"
+    },
+    {
+      "from": "/services/external-inspections/",
+      "to": "/contact/?service=external-inspections#contact"
+    },
+    {
+      "from": "/services/external-inspections/",
+      "to": "/contact/?service=external-inspections#contact"
+    },
+    {
+      "from": "/services/external-inspections/",
+      "to": "/contact/?service=external-inspections#contact"
+    },
+    {
+      "from": "/services/external-inspections/",
+      "to": "/services/internal-inspections/"
+    },
+    {
+      "from": "/services/external-inspections/",
+      "to": "/"
+    },
+    {
+      "from": "/services/external-inspections/",
+      "to": "#opening"
+    },
+    {
+      "from": "/services/external-inspections/",
+      "to": "/about/"
+    },
+    {
+      "from": "/services/external-inspections/",
+      "to": "/home/#services"
+    },
+    {
+      "from": "/services/external-inspections/",
+      "to": "/services/internal-inspections/"
+    },
+    {
+      "from": "/services/external-inspections/",
+      "to": "/services/external-inspections/"
+    },
+    {
+      "from": "/services/external-inspections/",
+      "to": "/services/window-washing/"
+    },
+    {
+      "from": "/services/external-inspections/",
+      "to": "/home/#industries"
+    },
+    {
+      "from": "/services/external-inspections/",
+      "to": "/home/#safety"
+    },
+    {
+      "from": "/services/external-inspections/",
+      "to": "/contact/"
+    },
+    {
+      "from": "/services/external-inspections/",
+      "to": "/contact/#enquiry-privacy"
+    },
+    {
+      "from": "/services/external-inspections/",
+      "to": "/"
+    }
+  ],
+  "redirects": [
+    {
+      "service": "internal-inspections",
+      "status": 308,
+      "location": "/contact/?service=internal-inspections&glazing=Exterior%20windows&frequency=A%20one-off%20clean"
+    },
+    {
+      "service": "external-inspections",
+      "status": 308,
+      "location": "/contact/?service=external-inspections&glazing=Exterior%20windows&frequency=A%20one-off%20clean"
+    },
+    {
+      "service": "window-washing",
+      "status": 308,
+      "location": "/contact/?service=window-washing&glazing=Exterior%20windows&frequency=A%20one-off%20clean"
+    }
+  ],
+  "slashRedirect": 308,
+  "contactInSitemap": true,
+  "contactSchema": true
+}

@@ -9,11 +9,11 @@ export function SkyIHeroBenefits() {
     <ul className={styles.benefitList}>
       {skyIHero.benefits.map((label, index) => {
         const Icon = icons[index];
-        return <li key={label} className={styles.benefit} data-hero-enter={index % 2 ? "right" : "left"} data-hero-delay={650 + index * 90}>
+        return <li key={label} className={styles.benefit} data-service-gust={index % 2 ? "down" : "left"} data-hero-enter={index % 2 ? "right" : "left"} data-hero-delay={650 + index * 90}>
           <span className={styles.benefitInner}><Icon aria-hidden="true" strokeWidth={1.2} /><span>{label}</span></span>
         </li>;
       })}
     </ul>
-    <p className={styles.outcome} data-hero-enter="right" data-hero-delay="1010"><span>{skyIHero.outcome.map(line => <span key={line}>{line}</span>)}</span></p>
+    <p className={styles.outcome} data-service-gust="right" data-hero-enter="right" data-hero-delay="1010"><span>{skyIHero.outcome.map(line => <span key={line}>{line}</span>)}</span></p>
   </div>;
 }

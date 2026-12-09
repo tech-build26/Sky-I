@@ -1,0 +1,24 @@
+{
+  "mode": "Built-in image_gen",
+  "authorized": "Owner explicitly requested generic relevant high-quality temporary images on 26 October 2026, to replace with supplied images later.",
+  "assets": [
+    {
+      "key": "tank",
+      "prompt": "Use case: photorealistic-natural. Asset type: temporary illustrative website environment for Sky I internal industrial drone inspections. Create one high-quality photorealistic landscape 1536x1024 image, a view INSIDE a large empty cylindrical steel storage tank from near floor level. Tall curved dark charcoal steel walls, clearly readable weld seams, subtle patina and surface texture, high overhead circular roof ribs, a small open manway letting cool daylight in, quiet industrial atmosphere. Restrained steel grey, deep graphite shadows and faint cool blue reflected light. Realistic geometry, sophisticated editorial industrial photography, no extreme wide-angle distortion. Keep the middle of the scene visually spacious for a separately composited supplied aircraft. This is an illustrative generic environment, no actual company or client. No drone, people, logos, words, labels, telemetry, scan lines, watermark, sparks or glowing sci-fi effects.",
+      "path": "web/public/images/skyi/internal-tank-illustration-20261026.png",
+      "original": "C:/Users/ISHE-GAMING/.codex/generated_images/01a17696-ac11-7ca2-bf63-cc4cf5283812/exec-595cf970-dabb-4971-8359-efc7f6b43515.png"
+    },
+    {
+      "key": "boiler",
+      "prompt": "Use case: photorealistic-natural. Asset type: temporary illustrative website environment for Sky I internal inspections. One high-quality photorealistic landscape 1536x1024 image of the INSIDE of a shut-down industrial boiler furnace. View into a tall enclosed space with vertical banks of slightly weathered metal boiler tubes, orderly pipe bends, realistic support elements and a dark floor. Subtle warm residual-looking light from a distant access opening, with cool grey-blue steel in the foreground. No active fire or smoke. Quiet, credible industrial architectural photography, detailed textures and realistic engineering proportions. Spacious central void for a separately composited supplied inspection drone, no aircraft in this image. Generic industrial illustration, no company or location identifiers. No people, words, numbers, logos, badges, scan data, neon, diagram, watermark or invented equipment.",
+      "path": "web/public/images/skyi/internal-boiler-illustration-20261026.png",
+      "original": "C:/Users/ISHE-GAMING/.codex/generated_images/01a17696-ac11-7ca2-bf63-cc4cf5283812/exec-dc3b6e12-f84e-4a33-a007-7aefe9b69882.png"
+    },
+    {
+      "key": "duct",
+      "prompt": "Use case: photorealistic-natural. Asset type: temporary illustrative website environment for Sky I internal inspections. Create one high-quality photorealistic landscape 1536x1024 image looking along a large enclosed rectangular industrial steel ventilation/process duct. Receding structural ribs, flange seams, dusty weathered graphite-grey metal surfaces, convincing vanishing point with a gentle bend and soft cool daylight from a distant access opening. Detailed believable construction, calm editorial industrial photography, cinematic but legible shadows, subdued charcoal with faint blue reflected light. Empty spacious centre for a separately composited supplied inspection drone. Generic illustrative environment, no actual site or claim of completed work. No drone, people, branding, words, logos, text, labels, scan overlays, hot glowing lights or watermark.",
+      "path": "web/public/images/skyi/internal-duct-illustration-20261026.png",
+      "original": "C:/Users/ISHE-GAMING/.codex/generated_images/01a17696-ac11-7ca2-bf63-cc4cf5283812/exec-4e274fb4-777d-40d4-9615-5798a9842078.png"
+    }
+  ]
+}

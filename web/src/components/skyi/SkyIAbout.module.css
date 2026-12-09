@@ -1,7 +1,7 @@
 /* One precision-blue field connects the hero to the photographic introduction. */
 .section .body p,.section .partnerCopy p { font-size:1rem; }
 .section { position:relative; isolation:isolate; overflow:clip; color:#f0ece3; --focus:var(--hero-accent); background:linear-gradient(180deg,#181e20 0,#213943 140px,#284b5b 48%,#203b49 78%,#111b20 100%); }
-.container { width:min(calc(100% - 2 * var(--gutter)),1560px); margin-inline:auto; }
+.container { width:var(--content-width); margin-inline:auto; }
 .layout { display:grid; grid-template-columns:minmax(0,.73fr) minmax(0,1fr); align-items:center; gap:clamp(28px,3.5vw,64px); }
 .monologue { min-width:0; padding-top:14px; }
 .eyebrow { display:flex; align-items:center; gap:16px; font-size:.8rem; line-height:1.5; letter-spacing:.12em; text-transform:uppercase; margin-bottom:20px!important; }

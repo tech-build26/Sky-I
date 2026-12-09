@@ -1,0 +1,285 @@
+{
+  "layouts": [
+    {
+      "actionBandTop": 572.21875,
+      "captionBottom": 552.21875,
+      "headingsFit": true,
+      "heroImages": [
+        {
+          "loaded": true,
+          "width": 256
+        },
+        {
+          "loaded": true,
+          "width": 272
+        }
+      ],
+      "overflow": false,
+      "size": [
+        320,
+        740
+      ]
+    },
+    {
+      "actionBandTop": 567.1875,
+      "captionBottom": 547.1875,
+      "headingsFit": true,
+      "heroImages": [
+        {
+          "loaded": true,
+          "width": 311
+        },
+        {
+          "loaded": true,
+          "width": 331
+        }
+      ],
+      "overflow": false,
+      "size": [
+        390,
+        844
+      ]
+    },
+    {
+      "actionBandTop": 432.265625,
+      "captionBottom": 404.625,
+      "headingsFit": true,
+      "heroImages": [
+        {
+          "loaded": true,
+          "width": 614
+        },
+        {
+          "loaded": true,
+          "width": 368
+        }
+      ],
+      "overflow": false,
+      "size": [
+        768,
+        1024
+      ]
+    },
+    {
+      "actionBandTop": 465.0625,
+      "captionBottom": 458.96875,
+      "headingsFit": true,
+      "heroImages": [
+        {
+          "loaded": true,
+          "width": 768
+        },
+        {
+          "loaded": true,
+          "width": 460
+        }
+      ],
+      "overflow": false,
+      "size": [
+        960,
+        720
+      ]
+    },
+    {
+      "actionBandTop": 545.8125,
+      "captionBottom": 533.015625,
+      "headingsFit": true,
+      "heroImages": [
+        {
+          "loaded": true,
+          "width": 1152
+        },
+        {
+          "loaded": true,
+          "width": 691
+        }
+      ],
+      "overflow": false,
+      "size": [
+        1440,
+        900
+      ]
+    },
+    {
+      "actionBandTop": 626.75,
+      "captionBottom": 569.09375,
+      "headingsFit": true,
+      "heroImages": [
+        {
+          "loaded": true,
+          "width": 1536
+        },
+        {
+          "loaded": false,
+          "width": 0
+        }
+      ],
+      "overflow": false,
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "actionBandTop": 445.25,
+      "captionBottom": 426.140625,
+      "headingsFit": true,
+      "heroImages": [
+        {
+          "loaded": true,
+          "width": 675
+        },
+        {
+          "loaded": true,
+          "width": 405
+        }
+      ],
+      "overflow": false,
+      "size": [
+        844,
+        390
+      ]
+    }
+  ],
+  "largeImageRecheck": {
+    "images": [
+      {
+        "loaded": true,
+        "src": "http://localhost:3018/_next/image/?url=%2Fimages%2Fskyi%2Fsectors%2Ffacilities-20261014.png&w=1920&q=90"
+      },
+      {
+        "loaded": true,
+        "src": "http://localhost:3018/_next/image/?url=%2Fimages%2Fexternal-drone.png&w=1080&q=90"
+      }
+    ],
+    "size": [
+      1920,
+      1080
+    ]
+  },
+  "mobile390": [
+    {
+      "focus": "Towers & stacks",
+      "open": [
+        {
+          "body": 335,
+          "image": "Illustrative industrial exterior with a cooling tower and elevated pipework",
+          "name": "Towers & stacks"
+        }
+      ],
+      "overflow": false,
+      "size": [
+        390,
+        844
+      ]
+    },
+    {
+      "focus": "Tanks & storage assets",
+      "open": [
+        {
+          "body": 335,
+          "image": "Illustration of industrial storage tanks with external steel walls, stairs and roof rails",
+          "name": "Tanks & storage assets"
+        }
+      ],
+      "overflow": false,
+      "size": [
+        390,
+        844
+      ]
+    },
+    {
+      "focus": "Buildings & roofs",
+      "open": [
+        {
+          "body": 335,
+          "image": "Illustration of a commercial building with roof equipment, cladding and glazed exterior surfaces",
+          "name": "Buildings & roofs"
+        }
+      ],
+      "overflow": false,
+      "size": [
+        390,
+        844
+      ]
+    }
+  ],
+  "mobile320": [
+    {
+      "bodyWidth": 265,
+      "copyWidth": 265,
+      "name": "Towers & stacks",
+      "openCount": 1,
+      "overflow": false,
+      "summaryFocus": "SUMMARY"
+    },
+    {
+      "bodyWidth": 265,
+      "copyWidth": 265,
+      "name": "Tanks & storage assets",
+      "openCount": 1,
+      "overflow": false,
+      "summaryFocus": "SUMMARY"
+    },
+    {
+      "bodyWidth": 265,
+      "copyWidth": 265,
+      "name": "Buildings & roofs",
+      "openCount": 1,
+      "overflow": false,
+      "summaryFocus": "SUMMARY"
+    }
+  ],
+  "desktopChoices": [
+    {
+      "open": [
+        {
+          "bodyWidth": 1281,
+          "image": "Illustrative industrial exterior with a cooling tower and elevated pipework",
+          "name": "Towers & stacks"
+        }
+      ],
+      "overflow": false,
+      "size": [
+        1440,
+        900
+      ]
+    },
+    {
+      "open": [
+        {
+          "bodyWidth": 1281,
+          "image": "Illustration of industrial storage tanks with external steel walls, stairs and roof rails",
+          "name": "Tanks & storage assets"
+        }
+      ],
+      "overflow": false,
+      "size": [
+        1440,
+        900
+      ]
+    },
+    {
+      "open": [
+        {
+          "bodyWidth": 1281,
+          "image": "Illustration of a commercial building with roof equipment, cladding and glazed exterior surfaces",
+          "name": "Buildings & roofs"
+        }
+      ],
+      "overflow": false,
+      "size": [
+        1440,
+        900
+      ]
+    }
+  ],
+  "journey": {
+    "homeHeroPointer": true,
+    "externalEnquiryKeyboardSelected": "External inspections",
+    "relatedInternalKeyboard": true,
+    "fiveNativeFaqs": true,
+    "menuEscapeFocusRestored": true
+  },
+  "limits": "Measured production layouts and native keyboard selections in the in-app browser. No live reduced-motion or JavaScript-disabled emulation, other engine or physical-device claim."
+}

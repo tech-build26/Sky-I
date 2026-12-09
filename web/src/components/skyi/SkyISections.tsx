@@ -3,8 +3,7 @@ import { skyISite } from "@/config/site";
 import { enquiryEmailHref } from "@/config/enquiry";
 import Image from "next/image";
 import { skyIFieldPhotography } from "@/content/skyi-field-photography";
-import { SkyIContact } from "./SkyIContact";
-import { SkyIIndustries } from "./SkyIIndustries";
+import { contactHref, contactPrivacyHref } from "@/content/skyi-contact";
 import { SkyIServices } from "./SkyIServices";
 import { SkyIImpact } from "./SkyIImpact";
 import { SkyIConfidence } from "./SkyIConfidence";
@@ -16,8 +15,6 @@ export function SkyISections() {
   return <>
     {/* ===== Services Section ===== */}
     <SkyIServices />
-    {/* ===== Industries Section ===== */}
-    <SkyIIndustries />
     <SkyIImpact />
     <SkyIConfidence />
     <SkyIPlanning />
@@ -31,15 +28,16 @@ export function SkyISections() {
           <p className={contactStyles.eyebrow}>Contact / Discuss your inspection</p>
           <h2 id="skyi-contact-title" className={contactStyles.heading}>Your site.<br />Your question.<br /><em>Let’s talk.</em></h2>
           <p className={contactStyles.description}>Share the site location, asset and question. We’ll discuss suitability, access and scope.</p>
-          <a className={contactStyles.direct} href={enquiryEmailHref} aria-label="Email both the information and reception teams"><span>{skyISite.email}</span><ArrowUpRight size={22} aria-hidden="true" /></a>
+          <a className={contactStyles.direct} href={enquiryEmailHref} aria-label={`${skyISite.email} (also sends to reception)`}><span>{skyISite.email}</span><ArrowUpRight size={22} aria-hidden="true" /></a>
           <p className={contactStyles.sharedContact}>Sky I and Skyriders share this contact team.</p>
-          <div className={contactStyles.phones}><a href={`tel:${skyISite.phone.replace(/[^\d+]/g,"")}`}><span>Midrand</span>{skyISite.phone}</a><a href={`tel:${skyISite.regionalOffice.phone.replace(/[^\d+]/g,"")}`}><span>eMalahleni</span>{skyISite.regionalOffice.phone}</a></div>
+          <div className={contactStyles.phones}><a href={`tel:${skyISite.phone.replace(/[^\d+]/g,"")}`}><span>Midrand</span>{skyISite.phone}</a><a href={`tel:${skyISite.cellphone.replace(/[^\d+]/g,"")}`}><span>Midrand cellphone</span>{skyISite.cellphone}</a><a href={`tel:${skyISite.regionalOffice.phone.replace(/[^\d+]/g,"")}`}><span>eMalahleni</span>{skyISite.regionalOffice.phone}</a></div>
         </div>
         <div className={contactStyles.enquiry} data-skyi-reveal="closing-right" data-scroll-delay="140">
-          <p className={contactStyles.formHeading}>Your inspection brief</p>
-          <SkyIContact />
-          <noscript><p className={contactStyles.noJs}>Email the site and work you have in mind, or call the team using the links above.</p></noscript>
-          <div id="enquiry-privacy" className={contactStyles.privacy} tabIndex={-1}><h3>Your enquiry details</h3><p>Your details go to information and reception through our mail service. Drafts are sent only from your email app. We keep no enquiry database; share only authorised site information.</p></div>
+          <p className={contactStyles.formHeading}>A place for your next question.</p>
+          <p className={contactStyles.description}>Start your enquiry, find an office and plan your visit on our dedicated contact page.</p>
+          <a className={contactStyles.direct} href={contactHref}><span>Let’s start a conversation</span><ArrowUpRight size={22} aria-hidden="true" /></a>
+          <a className={contactStyles.direct} href={`${contactHref}#offices`}><span>Find the team</span><ArrowUpRight size={22} aria-hidden="true" /></a>
+          <div id="enquiry-privacy" className={contactStyles.privacy} tabIndex={-1}><a href={contactPrivacyHref}>Your enquiry details <ArrowUpRight size={16} aria-hidden="true" /></a></div>
         </div>
       </div>
     </section>

@@ -1,0 +1,144 @@
+{
+  "origin": "http://localhost:3018",
+  "checks": [
+    {
+      "enhanced": "true",
+      "flight": "flying",
+      "height": 720,
+      "overflow": false,
+      "slot": {
+        "bottom": 514.3125,
+        "height": 244.3125,
+        "left": 740.171875,
+        "right": 1160.96875,
+        "top": 270,
+        "width": 420.796875,
+        "x": 740.171875,
+        "y": 270
+      },
+      "source": "/_next/image/?url=%2Fdrone-assets%2Fphantom%2Freference%2Fphantom-perspective.png&w=3840&q=90",
+      "view": "desktop-opening",
+      "width": 1280
+    },
+    {
+      "view": "native-pause",
+      "flight": "paused",
+      "height": 900,
+      "pressed": "true",
+      "width": 1440
+    },
+    {
+      "view": "desktop-scene-choice",
+      "flight": "flying",
+      "height": 900,
+      "open": [
+        "Towers & stacks"
+      ],
+      "overflow": false,
+      "width": 1440
+    },
+    {
+      "view": "phone-opening",
+      "flight": "flying",
+      "height": 932,
+      "overflow": false,
+      "slot": {
+        "bottom": 572.140625,
+        "height": 215.96875,
+        "left": 21.5,
+        "right": 393.5,
+        "top": 356.171875,
+        "width": 372,
+        "x": 21.5,
+        "y": 356.171875
+      },
+      "width": 430
+    },
+    {
+      "view": "menu-open",
+      "canvasVisibility": "hidden",
+      "flight": "suspended",
+      "menu": "true"
+    },
+    {
+      "view": "phone-cruise",
+      "band": "0.8159165890724113",
+      "flight": "flying",
+      "height": 932,
+      "menu": "false",
+      "overflow": false,
+      "width": 430
+    },
+    {
+      "view": "phone-travel-sample",
+      "band": "0.8159165890724113",
+      "flight": "flying",
+      "height": 932,
+      "overflow": false,
+      "scrollY": 317,
+      "width": 430
+    },
+    {
+      "view": "narrow-phone-opening",
+      "flight": "flying",
+      "height": 740,
+      "overflow": false,
+      "slot": {
+        "bottom": 541.40625,
+        "height": 153.84375,
+        "left": 20,
+        "right": 285,
+        "top": 387.5625,
+        "width": 265,
+        "x": 20,
+        "y": 387.5625
+      },
+      "width": 320
+    },
+    {
+      "view": "short-landscape-partial-fade",
+      "flight": "flying",
+      "height": 390,
+      "opacity": "0.846051",
+      "overflow": false,
+      "scrollY": 636,
+      "width": 844
+    },
+    {
+      "view": "tablet-opening",
+      "flight": "flying",
+      "height": 768,
+      "overflow": false,
+      "slot": {
+        "bottom": 453.53125,
+        "height": 133.53125,
+        "left": 675,
+        "right": 905,
+        "top": 320,
+        "width": 230,
+        "x": 675,
+        "y": 320
+      },
+      "width": 1024
+    },
+    {
+      "view": "desktop-1440-opening",
+      "flight": "flying",
+      "height": 900,
+      "overflow": false,
+      "scrollY": 0,
+      "width": 1440
+    },
+    {
+      "view": "short-landscape-footer",
+      "flight": "offscreen",
+      "height": 390,
+      "opacity": "0",
+      "overflow": false,
+      "scrollY": 7679,
+      "width": 844
+    }
+  ],
+  "consoleWarningsErrors": [],
+  "limits": "Desktop-browser viewport observations. Native Pause, Enter Resume, Enter Towers choice, Menu/Escape and footer Tab checks; source/SSR evidence for no-JS/reduced motion and deterministic tests for hidden/failure/resource cleanup. Some captures sample an in-progress native scroll, not its final target. No physical-device, OS preference, scripting-disable, forced GPU reset or performance-score claim."
+}

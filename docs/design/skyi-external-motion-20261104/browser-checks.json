@@ -1,0 +1,202 @@
+{
+  "revision": "Raised canopy, larger flight model, body pointer response; final footer cutoff correction",
+  "records": [
+    {
+      "flight": "flying",
+      "height": 900,
+      "overflow": 0,
+      "slotWidth": 478.390625,
+      "view": "1440 final opening",
+      "width": 1440
+    },
+    {
+      "flight": "flying",
+      "overflow": 0,
+      "view": "1440 final assets"
+    },
+    {
+      "flight": "flying",
+      "height": 1024,
+      "overflow": 0,
+      "summaries": [
+        {
+          "height": 80,
+          "text": "Buildings & roofs",
+          "width": 142.328125
+        },
+        {
+          "height": 80,
+          "text": "Towers & stacks",
+          "width": 142.328125
+        },
+        {
+          "height": 80,
+          "text": "Tanks & storage assets",
+          "width": 142.328125
+        }
+      ],
+      "view": "768 final assets",
+      "width": 768
+    },
+    {
+      "band": "1",
+      "flight": "flying",
+      "height": 932,
+      "overflow": 0,
+      "view": "430 final reading",
+      "width": 430
+    },
+    {
+      "flight": "flying",
+      "height": 1024,
+      "overflow": 0,
+      "view": "768 final corrected tablet",
+      "width": 768
+    },
+    {
+      "flight": "flying",
+      "height": 740,
+      "overflow": 0,
+      "view": "320 final reading",
+      "width": 320
+    },
+    {
+      "flight": "offscreen",
+      "height": 390,
+      "opacity": "0",
+      "overflow": 0,
+      "view": "844 final short landscape",
+      "width": 844
+    },
+    {
+      "flight": "flying",
+      "height": 932,
+      "overflow": 0,
+      "view": "430 final opening",
+      "width": 430
+    },
+    {
+      "flight": "flying",
+      "height": 768,
+      "overflow": 0,
+      "view": "1024 final opening",
+      "width": 1024
+    },
+    {
+      "flight": "flying",
+      "opacity": "0.346696",
+      "view": "1440 final footer"
+    },
+    {
+      "flight": "flying",
+      "opacity": "0.136949",
+      "view": "1440 final footer fade second sample"
+    },
+    {
+      "flight": "flying",
+      "opacity": "1",
+      "scroll": 6083,
+      "view": "3006 earlier large downward scroll sample"
+    },
+    {
+      "flight": "offscreen",
+      "height": 720,
+      "mainBottom": 174.828125,
+      "opacity": "0",
+      "scroll": 7037,
+      "view": "3006 footer exit correction"
+    }
+  ],
+  "earlierInteractionChecks": [
+    {
+      "canvas": {
+        "height": 900,
+        "width": 1440
+      },
+      "fallback": "hidden",
+      "flight": "flying",
+      "height": 900,
+      "overflow": 0,
+      "view": "1440 opening",
+      "width": 1440
+    },
+    {
+      "flight": "flying",
+      "height": 900,
+      "overflow": 0,
+      "scroll": 693,
+      "titleTop": 304.734375,
+      "view": "1440 assets",
+      "width": 1440
+    },
+    {
+      "flight": "flying",
+      "overflow": 0,
+      "scroll": 2228,
+      "view": "1440 reverse side"
+    },
+    {
+      "flight": "flying",
+      "height": 768,
+      "overflow": 0,
+      "view": "1024 reading",
+      "width": 1024
+    },
+    {
+      "flight": "flying",
+      "height": 1024,
+      "overflow": 0,
+      "view": "768 reading",
+      "width": 768
+    },
+    {
+      "flight": "flying",
+      "height": 932,
+      "overflow": 0,
+      "view": "430 opening",
+      "width": 430
+    },
+    {
+      "band": "1",
+      "flight": "flying",
+      "height": 932,
+      "overflow": 0,
+      "titleTop": 302.484375,
+      "view": "430 reading",
+      "width": 430
+    },
+    {
+      "flight": "flying",
+      "height": 740,
+      "overflow": 0,
+      "titleTop": 368.78125,
+      "view": "320 reading",
+      "width": 320
+    },
+    {
+      "flight": "flying",
+      "height": 740,
+      "overflow": 0,
+      "view": "320 final reading",
+      "width": 320
+    },
+    {
+      "flight": "offscreen",
+      "height": 390,
+      "opacity": "0",
+      "overflow": 0,
+      "view": "844 short landscape",
+      "width": 844
+    },
+    {
+      "flight": "flying",
+      "open": [
+        "Is thermal imagery included?"
+      ],
+      "overflow": 0,
+      "view": "1440 FAQ keyboard"
+    }
+  ],
+  "productionWarningsAndErrors": [],
+  "limits": "Desktop browser viewport simulation, not physical touch-device or preference/JavaScript emulation. Earlier interaction records precede the canopy and scale correction. Earlier footer fade samples precede the final exit correction."
+}

@@ -1,4 +1,29 @@
+## Standalone Sectors — 6 November 2026
+
+- The [Skyriders drone-inspection inventory](https://ropeaccess.co.za/services/drone-inspection/) and the supplied company profile (physical page 8) support boiler walls, burner banks, ducting, stacks, cooling towers, silos, access shafts, storage tanks and flare structures as application examples.
+- Flyability's [power-generation application examples](https://www.flyability.com/casestudies/powerplant-inspections-elios-drone-hong-kong) and [mine storage-bin example](https://www.flyability.com/casestudies/storage-bin-inspection) informed how the page describes visual inspection questions. Third-party outcomes, timings, client names and payload claims are excluded from public copy.
+- [HSE process isolation guidance](https://www.hse.gov.uk/PuBns/books/hsg253.htm) was reviewed for terminology and the distinction between site-controlled isolation and inspection planning. This is a UK guidance source for research context. The Sky I page describes a site handover conversation without prescribing procedures, local legal requirements or equipment suitability.
+- [Google Search Central's crawlable link guidance](https://developers.google.com/search/docs/crawling-indexing/links-crawlable) informed the use of native links. The canonical, sitemap, preview and structured-data URLs resolve from the existing Sky I site configuration.
+
+## Owner contact update — 2 November 2026
+
+Ishe explicitly replaces eMalahleni's contact with **0861000759** and adds **082 525 1668** as **Midrand's cellphone**. This supersedes the historical eMalahleni telephone below. Midrand's existing landline remains. Display spacing is 086 100 0759 / 082 525 1668; no WhatsApp availability inferred. Sky I implementation evidence: docs/design/skyi-contact-numbers-20261102/review.md.
+
+## Window washing page — 29 October 2026
+
+Owner-confirmed window washing and the existing original aircraft/6 October authorised cinematic washing illustration inform S04-B9. No new manufacturer, model capability, pressure, treatment, productivity, finish, safety, legal or client claim is inferred. Public copy asks about glazing/coatings, building use, access, water arrangements and timing; suitability, equipment and method are agreed for each site. Native elevation linework is conceptual; the cinematic environment is visibly illustrative, never project evidence. No new asset generation or source modification.
+
 # Research evidence — 27 September 2026
+
+## External inspection page — 26 October 2026
+
+S04-B8 reuses the brochure/official-service application inventory reviewed on 13 October: roofs/building exteriors, towers/stacks/cladding/lagging and storage-asset exteriors, reservoirs/dam walls. Copy describes a proposed visual brief and agreed documentation; thermal, specialist testing, suitability and subsequent physical access are scoped separately. No new manufacturer/model/payload, legal, client, performance or structural-condition claim. Existing authorised facilities/petroleum/infrastructure illustrations remain visibly illustrative; native outlines and overview/detail crops are conceptual viewpoints, not inspection results. The supplied outdoor aircraft remains a separate unaltered asset, with equipment confirmed for the brief. No new image generation.
+
+## Internal inspection page — 26 October 2026
+
+Rechecked [Flyability Elios 3](https://www.flyability.com/elios-3): protective cage/collision-tolerant platform, GPS-denied indoor design and onboard lighting support the dedicated page's qualitative aircraft description. Do not infer optional payload ownership, atmosphere suitability, safe access to every enclosure, numeric performance, licence or accreditation. Applications use the already reviewed 13 October brochure/official-service scope below; no named clients or fabricated results.
+
+Owner authorises three temporary generic industrial interiors for the page. Built-in independent tank/boiler/duct outputs and prompts are preserved in `docs/design/skyi-internal-inspections-20261026/generation.json`; all served uses are illustrative, with supplied unaltered aircraft separate. User's `drone.riotus.com` was inaccessible; the existing [Riotters reference](https://drone.riotters.com/) was re-observed at hero and scroll positions for dominant persistent aircraft/pacing only. No reference assets, claims, numerical readings or copy are transferred.
 
 ## Company facts
 
@@ -66,3 +91,23 @@ Ishe supplied https://ropeaccess.co.za/contact/ and explicitly confirmed the sam
 ## Sky I service preview — 13 October 2026
 
 Reopened the supplied Skyriders Access Specialists Pty Ltd - Brochure - 2026.pdf in the independent Ropeaccess workspace. Physical PDF page 8 (printed 7), SkyEye: text extraction and complete rendered page inspection confirm boiler internals (burners, wall blowers, furnace walls, elements), power-station back-pass ducting, cooling towers/smoke stacks/cladding/lagging, silos, flare stacks, storage tanks, reservoirs/dam walls, roofing, confined-space inspections, thermal inspections and vacuum furnaces. The [official drone-inspection page](https://www.ropeaccess.co.za/services/drone-inspection/) was also checked on 13 October and corroborates the core indoor/outdoor applications, adding buildings, telecom towers, access shafts and tower reservoirs. Only application scope informs the preview: no aviation licence/entity transfer, guarantee, optional-payload ownership or named clients. Thermal equipment and suitability are explicitly agreed per brief. Window washing remains the owner-confirmed offer from earlier turns, not attributed to this brochure page. Native preview groups and schematic artwork are editorial compositions, not actual scan results. Standalone pages, legal identity and publication gates remain open.
+
+
+## Contact page source check — 29 October 2026
+
+The owner requests a standalone Sky I contact page and a unified illustrated/photographic treatment. Rechecked the two general office addresses and telephone numbers against [the official shared contact page](https://ropeaccess.co.za/contact/): Midrand, 44 Monte Carlo Crescent, Kyalami Business Park, +27 11 312 0450; eMalahleni, 24 Langa Crescent, Shop 2 & 6, Corridor Hill, +27 13 692 5219. Keep the previously owner-confirmed display addresses and dual information/reception recipients. No office hours, response-time promise or additional site/client offices are published. Google Maps search/embedded queries follow those general-office descriptions; third-party map labels can vary. Supplied hero-bg.jpg is a broad industrial setting; the original field-site-team.jpeg supplies the shared-team context. Neither is labelled as a client case study or result. Originals remain unchanged.
+## About testimonial and client-logo authorisation — 30 October 2026
+
+The owner supplied `Screenshot 2026-10-30 051024.png` as visual reference, then explicitly requested ten temporary generated testimonials until the client supplies genuine material. Quotes are fictional design samples: the section and every card identify that status. No named individuals, star ratings, review percentages, photographs, video or Review/AggregateRating schema are inferred from the reference. Temporary role labels do not identify endorsing clients.
+
+The owner supplied the `contractors/` folder and explicitly identified these marks as clients, requesting a continuous draggable client strip rather than partners. After a specific question about the two restricted marks, the owner replied “Yes you can exclude”. Both remain excluded from served assets, alt text and the client data. The other 43 source files are copied byte-for-byte, with source names/hashes recorded in `docs/design/skyi-about-testimonials-20261030/assets.json`. Original files remain untouched. Owner permission establishes display scope for this local design; no project scope, contract date, current affiliation or connection between a logo and a fictional quote is inferred. Real testimonials and final publication approval remain pending.
+
+
+## About purpose/team — owner source, 30 October 2026
+
+Owner confirms Vuyo Mabaso as drone pilot, Tremaine Woods as safety officer, Natalie Woods as quality manager, Adrian Woods as director and Beata Woods as administration / HR. Public copy presents complementary responsibilities around a common brief; no credentials, tenure or performance outcomes are inferred. History uses the already confirmed Sky I/Skyriders relationship without a founding date. Mission/vision are editorial purpose statements. Two owner-authorised generated settings are visibly illustrative and do not identify the operator as a real staff member or depict a client project/result. Native team artwork needs no crew or portrait imagery. Source asset paths, full prompts and hashes: media/generated/about-identity-20261030/manifest.json and docs/design/skyi-about-additions-20261030/checks.json.
+
+
+## Safety source review — 30 October 2026
+
+Owner supplied two 24-page internal-drone-inspection risk assessments and authorised a unique separate Safety page with relevant generated imagery. Both contain the same core controls with project/date/footer variants. Full physical-page mapping, SHA-256 source hashes and unresolved document-control, atmosphere-value, aircraft-instruction and approval-evidence issues are recorded in `docs/design/skyi-safety-20261030/source-review.md`. Source files remain private and untouched. Public copy is a scoped planning overview, without client identities, numerical entry limits, unverified credentials or generic legal approval. [Flyability manufacturer FAQ](https://www.flyability.com/#:~:text=Are%20Flyability%20products%20ATEX), checked 30 October, confirms products are not ATEX/Ex rated/intrinsically safe; its [Elios 3 page](https://www.flyability.com/elios-3) describes collision-tolerant technology. No automatic avoidance or return-to-home is inferred. External inspections and window washing require their own assessments; safety officer/pilot review and final publication approval remain open. New fictional vessel image is visibly illustrative; prompt/source: `media/generated/safety-20261030/manifest.json`.

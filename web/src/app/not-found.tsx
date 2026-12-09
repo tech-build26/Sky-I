@@ -4,12 +4,11 @@ import { getSiteBrand } from "@/config/brands";
 export default function NotFound() {
   const site = getSiteBrand();
   return (
-    <main className={`preview-page preview-page--${site.id}`} role="main">
-      <p className="preview-eyebrow">404 Error / Route Unavailable</p>
-      <h1>Page Not Found</h1>
+    <main className={`preview-page preview-page--${site.id}`}>
+      <p className="preview-eyebrow">Error 404</p>
+      <h1>Page not found</h1>
       <p>
-        The page you are looking for does not exist on {site.name}. You can return to the pre-landing
-        experience or explore the brand home.
+        This page may have moved. Explore Sky I’s drone services or return to company selection.
       </p>
       <div style={{ display: "flex", gap: "16px", marginTop: "24px", flexWrap: "wrap" }}>
         <Link
@@ -27,7 +26,7 @@ export default function NotFound() {
             fontSize: "14px",
           }}
         >
-          Return to Start
+          Company selection
         </Link>
         <Link
           href="/home/"
@@ -44,7 +43,7 @@ export default function NotFound() {
             fontSize: "14px",
           }}
         >
-          {site.name} Home
+          {site.name} services
         </Link>
       </div>
     </main>

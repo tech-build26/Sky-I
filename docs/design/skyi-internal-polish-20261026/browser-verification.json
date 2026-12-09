@@ -1,0 +1,287 @@
+{
+  "productionLayouts": [
+    {
+      "chapter": false,
+      "client": 305,
+      "dockCentre": [
+        152.5,
+        567.416875
+      ],
+      "droneCentre": [
+        152.49999237060547,
+        567.414306640625
+      ],
+      "flight": "settled",
+      "heroHeight": 720.453125,
+      "hover": "running",
+      "hoverButton": false,
+      "nextGlobeOpacity": "0",
+      "scroll": 0,
+      "viewport": [
+        320,
+        740
+      ],
+      "width": 305
+    },
+    {
+      "chapter": false,
+      "client": 375,
+      "dockCentre": [
+        187.5,
+        608.62375
+      ],
+      "droneCentre": [
+        187.4999961853027,
+        608.6212158203125
+      ],
+      "flight": "settled",
+      "heroHeight": 795.75,
+      "hover": "running",
+      "hoverButton": false,
+      "nextGlobeOpacity": "0",
+      "scroll": 0,
+      "viewport": [
+        390,
+        844
+      ],
+      "width": 375
+    },
+    {
+      "chapter": false,
+      "client": 753,
+      "dockCentre": [
+        562.9140625,
+        285.121875
+      ],
+      "droneCentre": [
+        562.9140777587891,
+        285.11934661865234
+      ],
+      "flight": "settled",
+      "heroHeight": 507.859375,
+      "hover": "running",
+      "hoverButton": false,
+      "nextGlobeOpacity": "0",
+      "scroll": 0,
+      "viewport": [
+        768,
+        1024
+      ],
+      "width": 753
+    },
+    {
+      "chapter": false,
+      "client": 945,
+      "dockCentre": [
+        699.828125,
+        316
+      ],
+      "droneCentre": [
+        699.828125,
+        315.9974670410156
+      ],
+      "flight": "settled",
+      "heroHeight": 564,
+      "hover": "running",
+      "hoverButton": false,
+      "nextGlobeOpacity": "0",
+      "scroll": 0,
+      "viewport": [
+        960,
+        720
+      ],
+      "width": 945
+    },
+    {
+      "chapter": false,
+      "client": 1185,
+      "dockCentre": [
+        877.640625,
+        318.96875
+      ],
+      "droneCentre": [
+        877.6405944824219,
+        318.9662170410156
+      ],
+      "flight": "settled",
+      "heroHeight": 569.953125,
+      "hover": "running",
+      "hoverButton": false,
+      "nextGlobeOpacity": "0",
+      "scroll": 0,
+      "viewport": [
+        1200,
+        900
+      ],
+      "width": 1185
+    },
+    {
+      "chapter": false,
+      "client": 1905,
+      "dockCentre": [
+        1338.359375,
+        351.66875
+      ],
+      "droneCentre": [
+        1338.359375,
+        351.66624450683594
+      ],
+      "flight": "settled",
+      "heroHeight": 638.9375,
+      "hover": "running",
+      "hoverButton": false,
+      "nextGlobeOpacity": "0",
+      "scroll": 0,
+      "viewport": [
+        1920,
+        1080
+      ],
+      "width": 1905
+    },
+    {
+      "chapter": false,
+      "client": 829,
+      "dockCentre": [
+        619.2109375,
+        289.98125
+      ],
+      "droneCentre": [
+        619.2109375,
+        289.9787368774414
+      ],
+      "flight": "settled",
+      "heroHeight": 517.5625,
+      "hover": "running",
+      "hoverButton": false,
+      "nextGlobeOpacity": "0",
+      "scroll": 0,
+      "viewport": [
+        844,
+        390
+      ],
+      "width": 829
+    }
+  ],
+  "coordinatedEntry": {
+    "aircraftOpacity": "0.0122226",
+    "flight": "moving",
+    "heading": "A closer look.From the inside.",
+    "text": [
+      {
+        "kind": "left",
+        "opacity": "0",
+        "state": "entering"
+      },
+      {
+        "kind": "left",
+        "opacity": "0",
+        "state": "entering"
+      },
+      {
+        "kind": "left",
+        "opacity": "0",
+        "state": "entering"
+      },
+      {
+        "kind": "right",
+        "opacity": "0",
+        "state": "entering"
+      },
+      {
+        "kind": "up",
+        "opacity": "0",
+        "state": "entering"
+      },
+      {
+        "kind": "up",
+        "opacity": "0",
+        "state": "entering"
+      },
+      {
+        "kind": "inspection-word",
+        "opacity": "0",
+        "state": "entering"
+      },
+      {
+        "kind": "inspection-note",
+        "opacity": "0",
+        "state": "entering"
+      }
+    ],
+    "view": "home hero activation"
+  },
+  "continuousArrival": {
+    "lines": [
+      "matrix3d(0.966383, -0.25017, -0.0593165, 6.59072e-05, 0.249701, 0.968202, -0.0153266, 1.70295e-05, 0.0612646, 0, 0.998122, -0.00110902, 0, 0, 0, 1)",
+      "matrix3d(0.931274, 0.343707, 0.120807, -0.00013423, -0.364319, 0.878584, 0.308807, -0.000343119, 0, -0.331596, 0.943421, -0.00104825, 0, 0, 0, 1)"
+    ],
+    "near": "near",
+    "play": "running",
+    "section": "inside-the-asset",
+    "view": "aircraft arrival"
+  },
+  "continuousLater": {
+    "hover": "matrix(0.999959, 0.00900394, -0.00900394, 0.999959, 2.82898, -4.56136)",
+    "lines": [
+      "matrix3d(0.9169, -0.0873713, -0.389435, 0.000432706, -0.0804184, -0.996176, 0.0341561, -3.79512e-05, -0.39093, 0, -0.92042, 0.00102269, 0, 0, 0, 1)",
+      "matrix3d(0.785216, -0.472545, 0.400171, -0.000444634, 0.619221, 0.59922, -0.507444, 0.000563827, 0, 0.646248, 0.763128, -0.00084792, 0, 0, 0, 1)"
+    ],
+    "opacity": "1",
+    "view": "aircraft still rotating"
+  },
+  "departure": {
+    "near": "away",
+    "play": "paused",
+    "view": "aircraft left"
+  },
+  "return": {
+    "near": "near",
+    "play": "running",
+    "view": "aircraft returned"
+  },
+  "menuPaused": {
+    "flight": "paused",
+    "hover": "paused",
+    "mainInert": true,
+    "menu": "true",
+    "orbits": [
+      "paused",
+      "paused",
+      "paused",
+      "paused"
+    ]
+  },
+  "menuResumed": {
+    "focused": "Menu☰",
+    "menu": "false"
+  },
+  "menuRunning": {
+    "heroOrbit": "running",
+    "hover": "running"
+  },
+  "boilerChoice": {
+    "overflow": false,
+    "selected": [
+      "Boilers & furnaces"
+    ]
+  },
+  "ductChoice": {
+    "overflow": false,
+    "selected": [
+      "Ducting & enclosed spaces"
+    ]
+  },
+  "enquiry": {
+    "background": "rgb(17, 27, 32)",
+    "href": "/home/?service=internal-inspections#contact",
+    "image": [
+      {
+        "loaded": true,
+        "source": "/_next/image/?url=%2Fimages%2Fskyi%2Finternal-duct-illustration-20261026.png&w=3840&q=90"
+      }
+    ],
+    "overflow": false,
+    "view": "panoramic invitation"
+  },
+  "sourceNotes": "The final CSS scope correction limits hovering to the enhanced tracked aircraft, preserving the exact static fallback. Native navigation, seven production layouts, dynamic transform samples, repeated globe presence, keyboard choices, mobile Menu and Contact preselection were checked. No browser hidden/reduced/no-JS/network emulation, other engines, physical devices or field performance is claimed."
+}

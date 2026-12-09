@@ -1,0 +1,77 @@
+{
+  "pages": [
+    {
+      "route": "/",
+      "http": 200,
+      "h1": 0,
+      "safetyLink": false
+    },
+    {
+      "route": "/home/",
+      "http": 200,
+      "h1": 1,
+      "safetyLink": true
+    },
+    {
+      "route": "/about/",
+      "http": 200,
+      "h1": 1,
+      "safetyLink": true
+    },
+    {
+      "route": "/contact/",
+      "http": 200,
+      "h1": 1,
+      "safetyLink": true
+    },
+    {
+      "route": "/safety/",
+      "http": 200,
+      "h1": 1,
+      "safetyLink": true
+    },
+    {
+      "route": "/services/internal-inspections/",
+      "http": 200,
+      "h1": 1,
+      "safetyLink": true
+    },
+    {
+      "route": "/services/external-inspections/",
+      "http": 200,
+      "h1": 1,
+      "safetyLink": true
+    },
+    {
+      "route": "/services/window-washing/",
+      "http": 200,
+      "h1": 1,
+      "safetyLink": true
+    }
+  ],
+  "footerHashesNormalizedHomeFragments": {
+    "/home/": "ceca049946f09bf113062f5292e1a186499106473c9b8cd9dbb0d8a072500eb2",
+    "/about/": "ceca049946f09bf113062f5292e1a186499106473c9b8cd9dbb0d8a072500eb2",
+    "/contact/": "ceca049946f09bf113062f5292e1a186499106473c9b8cd9dbb0d8a072500eb2",
+    "/safety/": "ceca049946f09bf113062f5292e1a186499106473c9b8cd9dbb0d8a072500eb2",
+    "/services/internal-inspections/": "ceca049946f09bf113062f5292e1a186499106473c9b8cd9dbb0d8a072500eb2",
+    "/services/external-inspections/": "ceca049946f09bf113062f5292e1a186499106473c9b8cd9dbb0d8a072500eb2",
+    "/services/window-washing/": "ceca049946f09bf113062f5292e1a186499106473c9b8cd9dbb0d8a072500eb2"
+  },
+  "sameFooter": true,
+  "publicSafety": {
+    "restrictedNamesAbsent": true,
+    "pdfLinksAbsent": true,
+    "radioCount": 5,
+    "singleDefaultChoice": true,
+    "conceptualLabel": true,
+    "illustrativeLabel": true,
+    "canonical": true,
+    "unsupportedNumbersAbsent": true
+  },
+  "image": {
+    "sourceSHA256": "f99ef479ec868740e0c714104c659ec94c8bfa48cc8df3a804300edbfd636b25",
+    "publicSHA256": "08ab0ab56d2f9f4ba92594e2ca2d6d19c9a4de64ea815f123a54fd2da73f4f8a",
+    "publicBytes": 357120
+  }
+}

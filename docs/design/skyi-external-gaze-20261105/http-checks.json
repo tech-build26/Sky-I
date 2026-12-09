@@ -1,0 +1,12 @@
+{
+  "origin": "http://localhost:3000",
+  "route": "/services/external-inspections/",
+  "pages": 11,
+  "checkedLinks": 18,
+  "canonical": true,
+  "contactServiceHandoff": true,
+  "serverFallback": true,
+  "routeIsolation": true,
+  "originalAvailable": true,
+  "limits": "HTTP/SSR checks; no real message, physical device or live preference emulation."
+}

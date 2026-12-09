@@ -1,0 +1,226 @@
+{
+  "origin": "http://localhost:3018",
+  "visibilityEmulation": "document.hidden override plus visibilitychange; not an actual background tab",
+  "before": {
+    "state": "paused",
+    "time": 0
+  },
+  "during": {
+    "state": "paused",
+    "time": 0
+  },
+  "resumed": {
+    "state": "running",
+    "time": 49.97799999951241
+  },
+  "menu": [
+    {
+      "state": "paused",
+      "pose": "contact-panorama"
+    },
+    {
+      "state": "paused",
+      "pose": "contact-fade"
+    },
+    {
+      "state": "paused",
+      "pose": "left"
+    },
+    {
+      "state": "paused",
+      "pose": "contact-word"
+    },
+    {
+      "state": "paused",
+      "pose": "contact-word"
+    },
+    {
+      "state": "paused",
+      "pose": "contact-word"
+    },
+    {
+      "state": "paused",
+      "pose": "contact-drawing"
+    },
+    {
+      "state": "paused",
+      "pose": "contact-trace"
+    },
+    {
+      "state": "paused",
+      "pose": "right"
+    },
+    {
+      "state": "paused",
+      "pose": "right"
+    },
+    {
+      "state": "paused",
+      "pose": "contact-fade"
+    },
+    {
+      "state": "paused",
+      "pose": "closing-left"
+    },
+    {
+      "state": "paused",
+      "pose": "closing-right"
+    },
+    {
+      "state": "paused",
+      "pose": "closing-right"
+    },
+    {
+      "state": "paused",
+      "pose": "left"
+    },
+    {
+      "state": "paused",
+      "pose": "contact-word"
+    },
+    {
+      "state": "paused",
+      "pose": "left"
+    },
+    {
+      "state": "paused",
+      "pose": "closing-left"
+    },
+    {
+      "state": "paused",
+      "pose": "closing-left"
+    },
+    {
+      "state": "paused",
+      "pose": "closing-left"
+    },
+    {
+      "state": "paused",
+      "pose": "contact-photo"
+    },
+    {
+      "state": "paused",
+      "pose": "contact-fade"
+    },
+    {
+      "state": "paused",
+      "pose": "closing-up"
+    },
+    {
+      "state": "paused",
+      "pose": "contact-sheet"
+    },
+    {
+      "state": "paused",
+      "pose": "left"
+    },
+    {
+      "state": "paused",
+      "pose": "contact-word"
+    },
+    {
+      "state": "paused",
+      "pose": "right"
+    },
+    {
+      "state": "paused",
+      "pose": "left"
+    },
+    {
+      "state": "paused",
+      "pose": "contact-word"
+    },
+    {
+      "state": "paused",
+      "pose": "contact-fade"
+    },
+    {
+      "state": "paused",
+      "pose": "closing-right"
+    },
+    {
+      "state": "paused",
+      "pose": "closing-right"
+    },
+    {
+      "state": "paused",
+      "pose": "closing-right"
+    },
+    {
+      "state": "paused",
+      "pose": "closing-right"
+    },
+    {
+      "state": "paused",
+      "pose": "closing-up"
+    },
+    {
+      "state": "paused",
+      "pose": "closing-left"
+    },
+    {
+      "state": "paused",
+      "pose": "closing-up"
+    },
+    {
+      "state": "paused",
+      "pose": "closing-right"
+    },
+    {
+      "state": "paused",
+      "pose": "closing-up"
+    },
+    {
+      "state": "paused",
+      "pose": "closing-up"
+    },
+    {
+      "state": "paused"
+    },
+    {
+      "state": "paused"
+    },
+    {
+      "state": "paused"
+    },
+    {
+      "state": "paused"
+    },
+    {
+      "state": "paused"
+    },
+    {
+      "state": "paused"
+    },
+    {
+      "state": "paused"
+    },
+    {
+      "state": "paused"
+    },
+    {
+      "state": "paused"
+    },
+    {
+      "state": "paused"
+    },
+    {
+      "state": "paused"
+    },
+    {
+      "state": "paused"
+    },
+    {
+      "state": "paused"
+    },
+    {
+      "state": "paused"
+    },
+    {
+      "state": "paused"
+    },
+    {
+      "state": "paused"
+    }
+  ]
+}

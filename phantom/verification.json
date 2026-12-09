@@ -1,0 +1,27 @@
+{
+  "checks": [
+    "Next.js render",
+    "badge texture",
+    "rest pose",
+    "hover and rotor easing",
+    "gimbal easing",
+    "resource disposal",
+    "Strict Mode remount",
+    "embedded GLB texture",
+    "350 mm GLB motor diagonal",
+    "mobile render",
+    "no browser errors"
+  ],
+  "glb": {
+    "diagonal": 0.3499999999783744,
+    "meshes": 228,
+    "lights": 0,
+    "cameras": 0,
+    "textures": 1,
+    "animations": 0
+  },
+  "disposed": {
+    "expected": 79,
+    "count": 79
+  }
+}

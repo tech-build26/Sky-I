@@ -1,0 +1,195 @@
+{
+  "layouts": [
+    {
+      "blue": "rgb(1, 176, 252)",
+      "height": 740,
+      "illustrationLabelVisible": true,
+      "links": [
+        {
+          "height": 62,
+          "href": "/home/?service=window-washing#contact",
+          "left": 20,
+          "right": 285,
+          "text": "Discuss window washing"
+        },
+        {
+          "height": 48,
+          "href": "/services/external-inspections/",
+          "left": 20,
+          "right": 224.28125,
+          "text": "Explore external inspections"
+        }
+      ],
+      "notes": 3,
+      "overflow": false,
+      "sectionHeight": 922.265625,
+      "width": 320
+    },
+    {
+      "blue": "rgb(1, 176, 252)",
+      "height": 844,
+      "illustrationLabelVisible": true,
+      "links": [
+        {
+          "height": 62,
+          "href": "/home/?service=window-washing#contact",
+          "left": 20,
+          "right": 355,
+          "text": "Discuss window washing"
+        },
+        {
+          "height": 48,
+          "href": "/services/external-inspections/",
+          "left": 20,
+          "right": 224.28125,
+          "text": "Explore external inspections"
+        }
+      ],
+      "notes": 3,
+      "overflow": false,
+      "sectionHeight": 926.765625,
+      "width": 390
+    },
+    {
+      "blue": "rgb(1, 176, 252)",
+      "height": 1024,
+      "illustrationLabelVisible": true,
+      "links": [
+        {
+          "height": 66,
+          "href": "/home/?service=window-washing#contact",
+          "left": 38.40625,
+          "right": 354.0625,
+          "text": "Discuss window washing"
+        },
+        {
+          "height": 48,
+          "href": "/services/external-inspections/",
+          "left": 394.0625,
+          "right": 613.484375,
+          "text": "Explore external inspections"
+        }
+      ],
+      "notes": 3,
+      "overflow": false,
+      "sectionHeight": 631.71875,
+      "width": 768
+    },
+    {
+      "blue": "rgb(1, 176, 252)",
+      "height": 390,
+      "illustrationLabelVisible": true,
+      "links": [
+        {
+          "height": 66,
+          "href": "/home/?service=window-washing#contact",
+          "left": 42.203125,
+          "right": 357.859375,
+          "text": "Discuss window washing"
+        },
+        {
+          "height": 48,
+          "href": "/services/external-inspections/",
+          "left": 397.859375,
+          "right": 617.28125,
+          "text": "Explore external inspections"
+        }
+      ],
+      "notes": 3,
+      "overflow": false,
+      "sectionHeight": 640.359375,
+      "width": 844
+    },
+    {
+      "blue": "rgb(1, 176, 252)",
+      "height": 768,
+      "illustrationLabelVisible": true,
+      "links": [
+        {
+          "height": 66,
+          "href": "/home/?service=window-washing#contact",
+          "left": 51.203125,
+          "right": 366.859375,
+          "text": "Discuss window washing"
+        },
+        {
+          "height": 48,
+          "href": "/services/external-inspections/",
+          "left": 406.859375,
+          "right": 626.28125,
+          "text": "Explore external inspections"
+        }
+      ],
+      "notes": 3,
+      "overflow": false,
+      "sectionHeight": 669.640625,
+      "width": 1024
+    },
+    {
+      "blue": "rgb(1, 176, 252)",
+      "height": 1000,
+      "illustrationLabelVisible": true,
+      "links": [
+        {
+          "height": 66,
+          "href": "/home/?service=window-washing#contact",
+          "left": 72,
+          "right": 424.125,
+          "text": "Discuss window washing"
+        },
+        {
+          "height": 48,
+          "href": "/services/external-inspections/",
+          "left": 464.125,
+          "right": 683.546875,
+          "text": "Explore external inspections"
+        }
+      ],
+      "notes": 3,
+      "overflow": false,
+      "sectionHeight": 732.015625,
+      "width": 1440
+    },
+    {
+      "blue": "rgb(1, 176, 252)",
+      "height": 1080,
+      "illustrationLabelVisible": true,
+      "links": [
+        {
+          "height": 66,
+          "href": "/home/?service=window-washing#contact",
+          "left": 232.5,
+          "right": 591.546875,
+          "text": "Discuss window washing"
+        },
+        {
+          "height": 48,
+          "href": "/services/external-inspections/",
+          "left": 631.546875,
+          "right": 850.96875,
+          "text": "Explore external inspections"
+        }
+      ],
+      "notes": 3,
+      "overflow": false,
+      "sectionHeight": 856.5625,
+      "width": 1920
+    }
+  ],
+  "keyboardContact": {
+    "url": "http://localhost:3006/home/?service=window-washing#contact",
+    "service": "Window washing",
+    "verified": true
+  },
+  "externalKeyboardAndPointer": true,
+  "back": true,
+  "keyboardFocus": {
+    "outline": "solid",
+    "opacity": "1"
+  },
+  "phoneMenu": {
+    "inertWhenOpen": true,
+    "escapeRestoresMenuFocus": true
+  },
+  "fallbacks": "Source-reviewed only; no live reduced-motion/no-JS/hidden emulation"
+}

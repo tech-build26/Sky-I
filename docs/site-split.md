@@ -1,4 +1,8 @@
-# Independent-site routing — 6 October 2026
+# Independent-site routing — current local override: 5 November 2026
+
+Owner now requires Sky I at http://localhost:3000/. Both development and production-preview scripts use port 3000. Stop the earlier Sky I port-3006 instance before restarting this same checkout, because it also holds the Next development lock. Run one development instance at a time. The ignored development environment uses Sky I port 3000 and the public Skyriders root https://ropeaccess.co.za/; no sister-server port is reassigned. Verified root, Home and External inspections return HTTP 200, current-brand entry opens `/home/`, and sister links open the public root. The 6 October port allocation below is historical and superseded for this review.
+
+## Original separation record — 6 October 2026
 
 The owner requested independent sites and restored compulsory pre-landings, superseding the 5 October direct-home presentation exception.
 
@@ -11,7 +15,7 @@ Each workspace has its own web/ application, package-lock.json, source, public a
 
 Both roots retain their existing one-scene pre-landings and background photographs. Sky I is left and Skyriders right on Sky I. A current-brand choice opens /home/ in the current site. Every cross-brand link reaches the other site's / first; selecting its current brand then opens its /home/. Direct home, Back, refresh, no JavaScript and reduced motion remain supported.
 
-Next.js and eslint-config-next are pinned to 16.3.8 in both applications with the owner's explicit 6 October approval. Security reference: https://nextjs.org/blog/september-2026-security-release . React and other working dependency versions are retained. Sky I alone retains its GSAP/Lenis home dependencies; Skyriders retains its own rope and scroll motion.
+The 6 October baseline was Next.js and eslint-config-next 16.3.8. Sky I upgraded to 16.4.5 during the 6 November production review to resolve runtime advisories. See the [production review](design/skyi-production-review-20261106.md) for the security and browser evidence. Sky I retains GSAP and Lenis for its home experience.
 
 Local origin overrides exist only in ignored web/.env.development.local. LOCAL_PRESENTATION_DIRECT_HOME was removed and its bypass logic retired. Never commit or package these environment files. Production must use confirmed https://ropeaccess.co.za/ and https://skyi.co.za/ roots and correct canonicals; host capability confirmation, claims review, owner upload and release approval remain required.
 

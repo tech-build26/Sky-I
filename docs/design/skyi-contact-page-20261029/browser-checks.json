@@ -1,0 +1,74 @@
+{
+  "origin": "http://localhost:3018",
+  "records": [],
+  "errors": [],
+  "mapResponses": [
+    {
+      "url": "https://maps.google.com/maps?q=Skyriders%20Access%20Specialists%2C%2044%20Monte%20Carlo%20Crescent%2C%20Kyalami%20Business%20Park%2C%20South%20Africa&t=m&z=16&output=embed",
+      "status": 301
+    },
+    {
+      "url": "https://www.google.com/maps/embed?origin=mfe&pb=!1m4!2m1!1sSkyriders+Access+Specialists,+44+Monte+Carlo+Crescent,+Kyalami+Business+Park,+South+Africa!5e0!6i16",
+      "status": 200
+    },
+    {
+      "url": "https://maps.google.com/maps?q=Shop%202%20%26%206%2C%20Corridor%20Hill%2C%2024%20Langa%20Crescent%2C%20eMalahleni%2C%20South%20Africa&t=m&z=16&output=embed",
+      "status": 301
+    },
+    {
+      "url": "https://www.google.com/maps/embed?origin=mfe&pb=!1m4!2m1!1sShop+2+%26+6,+Corridor+Hill,+24+Langa+Crescent,+eMalahleni,+South+Africa!5e0!6i16",
+      "status": 200
+    },
+    {
+      "url": "https://maps.google.com/maps?q=Skyriders%20Access%20Specialists%2C%2044%20Monte%20Carlo%20Crescent%2C%20Kyalami%20Business%20Park%2C%20South%20Africa&t=m&z=16&output=embed",
+      "status": 301
+    },
+    {
+      "url": "https://www.google.com/maps/embed?origin=mfe&pb=!1m4!2m1!1sSkyriders+Access+Specialists,+44+Monte+Carlo+Crescent,+Kyalami+Business+Park,+South+Africa!5e0!6i16",
+      "status": 200
+    },
+    {
+      "url": "https://www.google.com/maps/embed?origin=mfe&pb=!1m4!2m1!1sSkyriders+Access+Specialists,+44+Monte+Carlo+Crescent,+Kyalami+Business+Park,+South+Africa!5e0!6i16",
+      "status": 200
+    },
+    {
+      "url": "https://maps.google.com/maps?q=Skyriders%20Access%20Specialists%2C%2044%20Monte%20Carlo%20Crescent%2C%20Kyalami%20Business%20Park%2C%20South%20Africa&t=m&z=16&output=embed",
+      "status": 301
+    },
+    {
+      "url": "https://www.google.com/maps/embed?origin=mfe&pb=!1m4!2m1!1sSkyriders+Access+Specialists,+44+Monte+Carlo+Crescent,+Kyalami+Business+Park,+South+Africa!5e0!6i16",
+      "status": 200
+    },
+    {
+      "url": "https://maps.google.com/maps?q=Skyriders%20Access%20Specialists%2C%2044%20Monte%20Carlo%20Crescent%2C%20Kyalami%20Business%20Park%2C%20South%20Africa&t=m&z=16&output=embed",
+      "status": 301
+    },
+    {
+      "url": "https://www.google.com/maps/embed?origin=mfe&pb=!1m4!2m1!1sSkyriders+Access+Specialists,+44+Monte+Carlo+Crescent,+Kyalami+Business+Park,+South+Africa!5e0!6i16",
+      "status": 200
+    },
+    {
+      "url": "https://maps.google.com/maps?q=Skyriders%20Access%20Specialists%2C%2044%20Monte%20Carlo%20Crescent%2C%20Kyalami%20Business%20Park%2C%20South%20Africa&t=m&z=16&output=embed",
+      "status": 301
+    },
+    {
+      "url": "https://www.google.com/maps/embed?origin=mfe&pb=!1m4!2m1!1sSkyriders+Access+Specialists,+44+Monte+Carlo+Crescent,+Kyalami+Business+Park,+South+Africa!5e0!6i16",
+      "status": 200
+    }
+  ],
+  "planning": "Inspection area: Outside a structure\nSite conditions: Planned downtime\nEvidence to discuss: Discuss thermal\n\nSite / asset:\nArea of concern:\nPreferred timing:",
+  "washing": "Window washing enquiry\nSurface: Glazed facades\nBuilding setting: A site with restricted access\nRequirement: A recurring cleaning plan\n\nSite location:\nApproximate building height:\nAccess / water arrangements:\nPreferred timing:",
+  "checks": {
+    "keyboard": true,
+    "menu": true,
+    "draftRecipients": true,
+    "mockedSendingErrorsAndAcceptance": true,
+    "noRealMail": true,
+    "servicePreselection": true,
+    "briefTransfer": true,
+    "backForwardRefresh": true,
+    "legacyAnchors": true,
+    "reducedMotion": true,
+    "noJavaScript": true
+  }
+}

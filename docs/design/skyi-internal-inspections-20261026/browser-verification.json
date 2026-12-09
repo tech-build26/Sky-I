@@ -1,0 +1,19 @@
+{
+  "browser": "Connected Chromium in-app browser",
+  "productionOrigin": "http://localhost:3016",
+  "layouts": [
+    {"width":320,"height":740,"clientWidth":305,"documentWidth":305,"heroHeight":834},
+    {"width":390,"height":844,"clientWidth":375,"documentWidth":375,"heroHeight":858},
+    {"width":768,"height":1024,"clientWidth":753,"documentWidth":753,"heroHeight":614},
+    {"width":959,"height":900,"clientWidth":944,"documentWidth":944,"heroHeight":610},
+    {"width":960,"height":720,"clientWidth":945,"documentWidth":945,"heroHeight":648},
+    {"width":1024,"height":768,"clientWidth":1009,"documentWidth":1009,"heroHeight":648},
+    {"width":1440,"height":900,"clientWidth":1425,"documentWidth":1425,"heroHeight":687},
+    {"width":1920,"height":1080,"clientWidth":1905,"documentWidth":1905,"heroHeight":723},
+    {"width":844,"height":390,"clientWidth":829,"documentWidth":829,"heroHeight":624}
+  ],
+  "allLayouts": {"oneH1":true,"sixSections":true,"horizontalOverflow":false},
+  "desktop": {"heroToService":true,"nativeServiceDropdownEnterEscape":true,"fiveKeyboardFaqAnswers":true,"oneFaqOpenAtATime":true,"actualEnquiryUrl":"/home/?service=internal-inspections#contact","enquiryService":"Internal inspections","contactTop":119.546875},
+  "phone320": {"allThreeMatchingSceneImagesLoaded":true,"oneApplicationOpen":true,"lowerChoiceSummaryTop":96,"menuMakesMainInert":true,"menuFlightState":"paused","escapeRestoresFocusAndContent":true,"keyboardFaqVisible":true,"finalIllustrationCaptionFontSize":"12px","skipLinkFocusedHeadingTop":128,"skipLinkHeaderHeight":78,"skipLinkHeadingOpacity":1,"horizontalOverflow":false},
+  "limits": "Read-only DOM measurements and native browser input. No animation timeline, reduced-motion, no-JavaScript, network/failed-image or hidden-document live emulation; physical devices, other engines, actual 200% browser zoom and field performance remain open. Lifecycle/static paths are reviewed and tested separately."
+}

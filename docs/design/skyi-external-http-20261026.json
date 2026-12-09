@@ -1,0 +1,36 @@
+{
+  "origin": "http://localhost:3018",
+  "routes": [
+    "/services/internal-inspections/",
+    "/services/external-inspections/",
+    "/home/",
+    "/",
+    "/about/"
+  ],
+  "checkedLinks": 134,
+  "serverRenderedApplications": 3,
+  "serverRenderedQuestions": 5,
+  "staticAircraft": true,
+  "canonical": "https://skyi.co.za/services/internal-inspections/",
+  "share": {
+    "width": 1200,
+    "height": 630,
+    "bytes": 201073
+  },
+  "external": {
+    "route": "/services/external-inspections/",
+    "applications": 3,
+    "questions": 5,
+    "heroRoute": true,
+    "preselectedEnquiry": true,
+    "share": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 164093
+    }
+  },
+  "sitemap": true,
+  "robots": true,
+  "restrictedClientsAbsent": true,
+  "limits": "HTTP/SSR checks. No browser emulation or real email submission."
+}

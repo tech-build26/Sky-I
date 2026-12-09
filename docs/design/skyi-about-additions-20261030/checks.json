@@ -1,0 +1,78 @@
+{
+  "source": "Isolated Next.js production HTML/compiled CSS; focused HTTP checks use the active development origin. Selector evaluation is a script-free CSS proxy, not browser JavaScript-disabled emulation.",
+  "sectionOrder": [
+    "opening",
+    "about-identity",
+    "about-perspective",
+    "about-equipment",
+    "about-team",
+    "about-partnership",
+    "about-questions",
+    "about-enquiry"
+  ],
+  "headingCount": 1,
+  "nativePerspectiveChoices": [
+    {
+      "selected": "history",
+      "visiblePanels": [
+        "history"
+      ]
+    },
+    {
+      "selected": "mission",
+      "visiblePanels": [
+        "mission"
+      ]
+    },
+    {
+      "selected": "vision",
+      "visiblePanels": [
+        "vision"
+      ]
+    }
+  ],
+  "teamMembers": 5,
+  "teamPortraits": 0,
+  "newImages": 2,
+  "http": [
+    {
+      "path": "/about/",
+      "status": 200
+    },
+    {
+      "path": "/contact/",
+      "status": 200
+    },
+    {
+      "path": "/images/skyi/about-identity-operator-20261030.webp",
+      "status": 200
+    },
+    {
+      "path": "/images/skyi/about-identity-interior-20261030.webp",
+      "status": 200
+    }
+  ],
+  "assets": [
+    {
+      "path": "media\\generated\\about-identity-20261030\\operator-elios-source.png",
+      "sha256": "c70fbc15435dcc9dec007804b27ceb274070785022d09daf4ddf3c6651684ba1",
+      "bytes": 2334541
+    },
+    {
+      "path": "media\\generated\\about-identity-20261030\\vessel-interior-source.png",
+      "sha256": "6bea766b5f864f8d5a1c06a41ea3d79b9e9396a0125b6b89448de603e6e299f6",
+      "bytes": 2728013
+    },
+    {
+      "path": "web\\public\\images\\skyi\\about-identity-interior-20261030.webp",
+      "sha256": "c89d24f1ddb11beea62396d23f1f6a7cf5242f9912977f98dd94b5bf25326974",
+      "bytes": 245586
+    },
+    {
+      "path": "web\\public\\images\\skyi\\about-identity-operator-20261030.webp",
+      "sha256": "59ead0cabd8c708a56320c6c864dbf7d9cd017ddb649ed5ddd2af9a7241e2f71",
+      "bytes": 192304
+    }
+  ],
+  "sourceEliosSha256": "73dd954eb18461d33e4e8412f61e87237e95b822dec57691f12352eebdc15ead"
+}

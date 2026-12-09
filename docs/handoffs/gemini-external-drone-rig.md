@@ -1,0 +1,13 @@
+# Gemini assignment — external drone source rig
+
+Historical, unexecuted assignment. Superseded on 4 November by the owner's explicit request to construct real 3D components, followed by the rounded-canopy/size/pointer correction. The active implementation uses editable native geometry, not separated source pixels. Do not execute this layered-rig handoff against the current build. See docs/design/skyi-external-motion-20261104/review.md.
+
+Read AGENTS.md, docs/STATUS.md, docs/handoffs/gemini-setup.md for the existing setup/asset responsibility and docs/design/skyi-external-motion-20261104/proposal.md. Work in the Sky-I Website workspace only. This task is mechanical asset assessment/preparation, not application setup or page redesign.
+
+Input: owner-supplied root `external-drone.png`; served identical original at `web/public/images/external-drone.png`. Both are 1254 × 1254; SHA-256 `67fb881174532d36c3d78d988c6abee96242341f61ff964dd216dabf573d305e`.
+
+Preserve both originals. First assess whether body/legs/motors, four individual propellers, yoke and camera can actually be separated cleanly. Front blades overlap the body; the camera obscures mount pixels. Do not generate, paint in or fabricate hidden equipment geometry, download the reference's assets, or substitute a different aircraft. If the single image cannot support a clean rig, report precisely which regions require owner-supplied layered artwork or a matching authorised 3D model. A transparent hole is not a successful separation.
+
+If source permits, put lossless transparent derivatives in a new `media/derived/external-drone-rig/` directory with a JSON manifest: source hash, exact crops, source-space motor/gimbal pivots, layer order, dimensions, tool/operations and derivative hashes. Serve copies only after implementation review. Approximate source-space inspection hints, to verify rather than trust: rear motor hubs near (309,296)/(946,298), front hubs near (198,442)/(1059,442), camera/yoke region around x496–758/y760–950. Propeller geometry must rotate in its own shallow perspective plane, not as a flat screen-space windmill.
+
+Clean stray alpha fringe only in derivatives, without damaging silhouettes or branding. Compare assembled layers with the original over charcoal and white at intended display sizes. Supply an assembled comparison plus isolated-layer previews. No new equipment claim, model identity assumption, package/dependency changes, deployment or changes to Internal. Record feasibility honestly and return the manifest/preview paths to the implementation owner. Do not mark the external animation complete.

@@ -1,0 +1,148 @@
+{
+  "layouts": [
+    {
+      "backgroundLoaded": true,
+      "deck": {
+        "bottom": 1052.734375,
+        "height": 530.796875,
+        "left": 26,
+        "right": 279,
+        "top": 521.9375,
+        "width": 253,
+        "x": 26,
+        "y": 521.9375
+      },
+      "overflow": false,
+      "viewport": [
+        320,
+        700
+      ]
+    },
+    {
+      "backgroundLoaded": true,
+      "deck": {
+        "bottom": 935.21875,
+        "height": 410.296875,
+        "left": 43,
+        "right": 682,
+        "top": 524.921875,
+        "width": 639,
+        "x": 43,
+        "y": 524.921875
+      },
+      "overflow": false,
+      "viewport": [
+        740,
+        390
+      ]
+    },
+    {
+      "backgroundLoaded": true,
+      "deck": {
+        "bottom": 638.859375,
+        "height": 431.984375,
+        "left": 633.0625,
+        "right": 1353,
+        "top": 206.875,
+        "width": 719.9375,
+        "x": 633.0625,
+        "y": 206.875
+      },
+      "overflow": false,
+      "viewport": [
+        1440,
+        1000
+      ]
+    }
+  ],
+  "phone390": {
+    "viewport": [
+      390,
+      844
+    ],
+    "overflow": false,
+    "manualSwipesBothDirections": true
+  },
+  "hover": {
+    "start": {
+      "card": "5 of 10",
+      "focus": "Sample testimonials",
+      "hover": true
+    },
+    "end": {
+      "elapsedMs": 24037,
+      "card": "5 of 10"
+    },
+    "held": true
+  },
+  "resume": {
+    "start": {
+      "at": 1793333804613,
+      "card": "5 of 10"
+    },
+    "end": {
+      "elapsedMs": 24818,
+      "card": "8 of 10"
+    }
+  },
+  "keyboard": {
+    "start": {
+      "at": 1793333829623,
+      "card": "1 of 10"
+    },
+    "end": {
+      "elapsedMs": 55133,
+      "card": "1 of 10"
+    },
+    "held": true
+  },
+  "menu": {
+    "start": {
+      "at": 1793333974807,
+      "card": "6 of 10"
+    },
+    "end": {
+      "at": 1793333992388,
+      "card": "6 of 10",
+      "dialog": true
+    },
+    "held": true
+  },
+  "offscreen": {
+    "start": {
+      "at": 1793334107952,
+      "card": "1 of 10",
+      "deck": {
+        "bottom": -188.140625,
+        "height": 431.984375,
+        "left": 633.0625,
+        "right": 1353,
+        "top": -620.125,
+        "width": 719.9375,
+        "x": 633.0625,
+        "y": -620.125
+      }
+    },
+    "end": {
+      "at": 1793334204674,
+      "card": "1 of 10"
+    },
+    "held": true
+  },
+  "logos": {
+    "start": {
+      "at": 1793334057417,
+      "matrix": "matrix(1, 0, 0, 1, -8763.95, 0)"
+    },
+    "end": {
+      "at": 1793334107419,
+      "matrix": "matrix(1, 0, 0, 1, -6463.47, 0)"
+    },
+    "measuredPixelsPerSecond": 46.007759689612406
+  },
+  "limits": [
+    "In-app browser with native mouse/keyboard input and viewport overrides; no physical touch device or other engine.",
+    "Reduced/no-JavaScript/hidden lifecycle is source/SSR reviewed, without live preference emulation.",
+    "Development-reload-interrupted timing probes were discarded."
+  ]
+}

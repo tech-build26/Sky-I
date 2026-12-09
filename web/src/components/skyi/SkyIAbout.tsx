@@ -17,7 +17,7 @@ export function SkyIAbout({ sisterUrl }: { sisterUrl: string }) {
           <div className={styles.body}>{skyIAbout.paragraphs.map((paragraph, index) => <p key={paragraph} data-about-enter={index % 2 ? "right" : "left"}>{paragraph}</p>)}</div>
           <div className={styles.invitation}>
             <p data-about-enter="left">{skyIAbout.invitation}</p>
-            <a className={styles.action} href="#skyi-about-story" data-about-enter="up"><span className={styles.orbit} aria-hidden="true"><ArrowUpRight strokeWidth={1.2} /></span><span>{skyIAbout.action}</span></a>
+            <a className={styles.action} href="/about/" data-about-enter="up"><span className={styles.orbit} aria-hidden="true"><ArrowUpRight strokeWidth={1.2} /></span><span>More about Sky I</span></a>
           </div>
         </div>
         <figure className={styles.footage}>

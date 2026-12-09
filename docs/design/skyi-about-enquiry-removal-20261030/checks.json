@@ -1,0 +1,15 @@
+{
+  "removedSection": true,
+  "removedCopy": true,
+  "lastSectionIsTestimonials": true,
+  "sectionOrder": [
+    "opening",
+    "about-identity",
+    "about-perspective",
+    "about-team",
+    "about-partnership"
+  ],
+  "footerFollowsTestimonials": true,
+  "contactStillLinked": true,
+  "localAboutStatus": 200
+}

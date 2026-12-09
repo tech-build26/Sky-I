@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef } from "react";
+import { hasMotionPreference, motionPreferenceEvent } from "@/hooks/useReducedMotion";
 
 // Independent translation composes with the subjects' CSS arrival/idle transforms.
 export function SubjectInteractions() {
@@ -16,7 +17,7 @@ export function SubjectInteractions() {
       if (!image) return;
       const drone = link.classList.contains("destination--skyi");
       let x = 0, y = 0, roll = 0, targetX = 0, targetY = 0, targetRoll = 0, frame = 0;
-      const inactive = () => reduce.matches || document.hidden || scene.dataset.paused === "true";
+      const inactive = () => reduce.matches || hasMotionPreference() || document.hidden || scene.dataset.paused === "true";
       const draw = () => {
         frame = 0;
         if (inactive()) return;
@@ -62,6 +63,7 @@ export function SubjectInteractions() {
       link.addEventListener("blur", leave);
       reduce.addEventListener("change", sync);
       document.addEventListener("visibilitychange", sync);
+      window.addEventListener(motionPreferenceEvent, sync);
       cleanups.push(() => {
         cancelAnimationFrame(frame);
         observer.disconnect();
@@ -71,6 +73,7 @@ export function SubjectInteractions() {
         link.removeEventListener("blur", leave);
         reduce.removeEventListener("change", sync);
         document.removeEventListener("visibilitychange", sync);
+        window.removeEventListener(motionPreferenceEvent, sync);
         image.style.translate = image.style.rotate = "";
       });
     });

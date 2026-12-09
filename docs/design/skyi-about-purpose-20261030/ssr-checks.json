@@ -1,0 +1,25 @@
+{
+  "removedEquipment": true,
+  "removedQuestions": true,
+  "removedChapterLinks": true,
+  "newImage": true,
+  "newCopy": true,
+  "onePrimaryHeading": true,
+  "sectionOrder": [
+    "opening",
+    "about-identity",
+    "about-perspective",
+    "about-team",
+    "about-partnership",
+    "about-enquiry"
+  ],
+  "staticPurposeSteps": true,
+  "illustrationDisclosure": true,
+  "sourceSHA256": "dfa8a17dc69f03bfef1511cf24769c631e1560bfcd2565b79d1a4c573b7c5ca0",
+  "derivativeSHA256": "ad5196d6f081f48e5f3333800d5e5a0100daac02844c1506e1b1e257794e6f74",
+  "localResponses": {
+    "/about/": 200,
+    "/home/": 200,
+    "/images/skyi/about-purpose-pipework-20261030.webp": 200
+  }
+}

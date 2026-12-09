@@ -1,0 +1,24 @@
+{
+  "origin": "http://localhost:3016",
+  "route": "/services/internal-inspections/",
+  "layouts": [
+    { "width": 320, "height": 740, "backdropWidths": [305, 305, 305], "overflow": false, "captionClearance": true },
+    { "width": 390, "height": 844, "backdropWidths": [375, 375, 375], "overflow": false, "captionClearance": true },
+    { "width": 768, "height": 1024, "backdropWidths": [753, 753, 753], "overflow": false, "captionClearance": true },
+    { "width": 960, "height": 720, "backdropWidths": [642.59375, 623.6875, 699.296875], "overflow": false, "captionClearance": true },
+    { "width": 1440, "height": 900, "backdropWidths": [969, 940.5, 1054.5], "overflow": false, "captionClearance": true },
+    { "width": 1920, "height": 1080, "backdropWidths": [1295.390625, 1257.296875, 1409.6875], "overflow": false, "captionClearance": true },
+    { "width": 844, "height": 390, "backdropWidths": [829, 829, 829], "overflow": false, "captionClearance": true }
+  ],
+  "backdropOrder": ["inside-the-asset", "inspection-spaces", "inspection-record"],
+  "allBackdropPointerEvents": "none",
+  "faqImages": 0,
+  "phoneRecord": { "imagesLoaded": 3, "backdropEntrance": "complete", "flight": "settled", "ctaFocusVisible": true },
+  "menu": { "openFlight": "paused", "escapeMenuOpen": false, "escapeMainInert": false, "escapeFlight": "settled" },
+  "keyboardChoices": [
+    { "selection": "Boilers & furnaces", "openCount": 1, "matchingImage": true, "overflow": false },
+    { "selection": "Ducting & enclosed spaces", "openCount": 1, "matchingImage": true, "overflow": false },
+    { "selection": "Tanks & silos", "openCount": 1, "matchingImage": true, "overflow": false }
+  ],
+  "limits": "Production browser measurements and visual session review. No new live reduced/no-JS/hidden emulation, physical device, other-engine or field-performance claim."
+}

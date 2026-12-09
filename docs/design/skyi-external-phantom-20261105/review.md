@@ -1,0 +1,15 @@
+# Supplied Phantom integration
+
+5 November 2026 — S04-B30e. Ishe rejects the prior external-inspection aircraft and explicitly requests the generated 3D Phantom in the root `phantom/` folder, including its original motion, with a modest size reduction.
+
+The supplied `createPhantom` / `optimizePhantom` factory, type declaration, badge texture and perspective reference are copied byte-for-byte into the independent Sky I application. All originals, the other reference views, original React component, verification notes and GLB remain in `phantom/`. SHA-256 evidence: `provenance.json`. The native factory used by the supplied React component produces the live model; the redundant 10 MB GLB is not downloaded. No new dependency or version change; Three remains 0.187.0 and Next.js 16.3.8.
+
+The original `PhantomDrone.tsx` frame callback is adapted to the existing flight clock. Preserve the exact hover frequencies/amplitudes/easing, 5400 RPM spin-up/down, opposing propeller directions, blade opacity/blur, front/rear LED cadence and yaw/roll/pitch gimbal stabilization/limits. A behavioral test executes the supplied component callback and compares every animated transform/material channel against the adapter across frame rates, long deltas, gimbal limits, hover/rest and paused time. The host retains scroll travel and pointer body/gimbal response, uses a three-quarter presentation and applies a 0.9 display-scale factor. Geometry and materials are unchanged.
+
+The existing SkyIReveals owner handles pause, reduced motion, menu/hidden interruption, offscreen cancellation and cleanup. No second render loop or React per-frame state. Await the badge/model and a successful GPU draw before hiding the static supplied Phantom reference. Failed import/texture/GPU/context restores that reference; a late asynchronous scene is disposed after unmount or context loss. The rejected image is absent from this route. Other page content, Home equipment and sister application remain outside this change.
+
+Validation: zero-warning lint, standalone TypeScript, isolated Next.js 16.3.8 production build, all 42 tests and production HTTP/SSR audit (11 destinations / 18 links) pass. `http-checks.json` records canonical, Contact preselection, static fallback, served Phantom assets and route isolation. `browser-checks.json` and PNGs record the bounded production viewport/interaction pass; `provenance.json` records identical source assets.
+
+Limits: viewport checks are desktop-browser observations, not physical-device/GPU coverage or a performance score. Reduced-motion/no-JavaScript have source/SSR evidence, and hidden/context-loss/late-load/resource cleanup have deterministic tests; this pass does not claim OS preference, scripting-disable or live GPU-failure emulation. The supplied generated model is illustrative, not manufacturer CAD, proof of equipment ownership or inspection results. Owner visual acceptance and existing publication gates remain open. No deployment, upload, commit or message.
+
+Next task: Ishe reviews the supplied Phantom and its motion at http://localhost:3006/services/external-inspections/.

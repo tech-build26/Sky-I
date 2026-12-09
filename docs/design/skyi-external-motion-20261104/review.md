@@ -1,0 +1,34 @@
+# External inspections: 3D flight review
+
+4 November 2026. Local review: http://localhost:3006/services/external-inspections/.
+
+## Current owner direction
+
+The owner approved implementation and page-flow changes, then rejected the layered photograph prototype. The subsequent instruction explicitly authorises reconstructing the supplied outdoor quadcopter as real 3D components, visible camera sides, flight lighting and broader left/right travel. The latest correction rejects the flat-topped reconstruction, requests the same aircraft as the Home service/hero artwork, a larger drone and stronger whole-aircraft pointer response.
+
+The original reference is `external-drone.png`, also used by `skyi-solutions.ts`. It shows the white quadcopter with a raised rounded canopy, four silver motors, exposed white blades, forward sensor pair, splayed white landing gear and a square underslung gimbal camera. These features guide the final native geometry. The supplied original and served original remain byte-identical, SHA256 `67fb881174532d36c3d78d988c6abee96242341f61ff964dd216dabf573d305e`.
+
+## Implemented composition
+
+- Actual Three.js meshes for the rounded canopy, four curved substantial arms, motor collars/caps, four separately rotating two-blade propellers, landing gear, gimbal bearings/yokes, camera housing and layered glass lens. Camera yaw/pitch use separate physical pivot groups; this is no longer a transformed image. Front red/rear green inset emissive lenses illuminate on flight startup and remain steady.
+- The final correction replaces the broad flat shell loft with a raised ellipsoidal canopy and four separate curved arm surfaces. The front sensor pair sits visibly outside the nose. Desktop opening slot is approximately 478px at 1440px, increased from approximately 420px. Cruise model grows to a 480px cap, with responsive clearance; phone cruise grows to 175px. Whole-aircraft pointer response adds yaw, pitch and bank, plus a small proximity lift/approach. Camera limits are approximately 40 degrees yaw / 26 degrees pitch, independently damped.
+- Alternating editorial columns create open air on both sides. A continuous time/scroll field travels through the actual free space derived from content bounds; it has no authored dock coordinates, arrival stops or trapped scroll. Page gaps allow crossings. Native asset choices, film, FAQs, Contact and related service links remain functional. The social rail is allowed clearance. Phone uses a compact moving upper strip; short landscape returns to hero-only flight.
+- `SkyIReveals` remains the lifecycle owner. The renderer has no independent animation loop. Pause/resume freezes flight time, props and lights; menu/hidden state suspends; offscreen flight stops scheduling. Renderer import happens only after finding the external canvas. Chunk/WebGL/context-loss failures preserve or restore the supplied image. Unmount releases geometries, materials, lighting targets, environment and renderer. Reduced motion/shared pause avoids constructing the flight; server/no-JavaScript markup contains the original and native content.
+
+Three.js and its types are pinned to 0.187.0. Next.js stays 16.3.8. Geometry is an editable visual reconstruction from one supplied front view, not manufacturer CAD; unseen surfaces are inferred under the owner's explicit 3D instruction. No reference-site model/code, stock or generated aircraft was used. The earlier Gemini source-layer handoff is superseded by this code-native reconstruction; no callable Gemini was available and no source cutout was produced.
+
+## Validation
+
+Final zero-warning ESLint, TypeScript (standalone and production build), isolated Next.js 16.3.8 build and whitespace checks pass. All 37 deterministic tests pass, including ten external tests: time-based damping/continuous wander, eight camera directions, single-clock pause/suspension/cleanup, wide left/right travel, stronger whole-body response, failed import/first GPU draw/context loss, late import after unmount, reachable footer cutoff, phone/short-landscape clearance and actual volumetric model hierarchy/outward normals. The first-draw and duplicate-frame defects caught during development are fixed. A footer shorter than the viewport exposed an unreachable fade endpoint; the final cutoff now finishes as the footer enters, with a regression test at the actual reachable document bottom.
+
+Production HTTP audit on port 3018 passes 11 destinations and 18 mapped links, canonical, external Contact handoff, sitemap, server fallback and route isolation. Home/Internal/Washing contain no external canvas. Original image remains available. `http-checks.json` records the result. The historical Internal page smoke script has an unrelated obsolete external-enquiry expectation; the focused external audit checks the current standalone Contact route instead.
+
+Native browser observations cover 1440x900, 1024x768, 768x1024, 430x932, 320x740 and 844x390. No horizontal page overflow was observed. Final rounded-model opening/reading/closing views have clearance; tablet asset labels retain 80px summaries. Native Pause, keyboard Resume, keyboard asset/FAQ selection, Menu/Escape suspension/resume and Contact service selection were checked during the 3D pass. Menu hides the canvas; returning resumes flight. Short landscape reaches actual `offscreen`/opacity 0. Following the final exit correction, native keyboard focus at the footer on the normal 720px-high local preview reaches `offscreen`/opacity 0 with main-bottom at approximately 175px; Back to top restores the opening. Deterministic tests confirm cancellation of the clock. Captured production warnings/errors are empty. `browser-checks.json` distinguishes earlier interaction/fade checks from the final shape/size and footer corrections.
+
+Current screenshots: `3d-desktop-opening.png`, `3d-desktop-reading.png`, `3d-desktop-enquiry.png`, `3d-phone-opening.png`, `3d-phone-reading.png`. Unprefixed screenshots in this directory are historical 2.5D prototype evidence and are superseded.
+
+## Limits and next review
+
+This is desktop browser viewport testing, not a physical phone/GPU matrix. Reduced-motion/no-JavaScript/hidden/failure paths have source/SSR and deterministic lifecycle evidence; this pass did not toggle browser scripting, OS preferences or force a live GPU reset. No Lighthouse/FPS score, exact manufacturer geometry or operational-lighting accuracy is claimed. The original reference-site observations and source links remain in `proposal.md`.
+
+Next: Ishe reviews the final rounded silhouette against the supplied hero drone, larger scale, aircraft/gimbal mouse response and continuous crossings at the local URL. Owner visual acceptance and existing integrated/SMTP/legal/hosting/release gates remain open. No commit, deployment, upload or message was sent; sister application and original assets remain untouched.

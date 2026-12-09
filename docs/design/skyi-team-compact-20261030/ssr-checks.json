@@ -1,0 +1,22 @@
+{
+  "names": [
+    "Vuyo Mabaso",
+    "Tremaine Woods",
+    "Natalie Woods",
+    "Adrian Woods",
+    "Beata Woods"
+  ],
+  "roles": 5,
+  "images": 0,
+  "contactHref": "/contact/#contact",
+  "sectionOrder": [
+    "opening",
+    "about-identity",
+    "about-perspective",
+    "about-equipment",
+    "about-team",
+    "about-partnership",
+    "about-questions",
+    "about-enquiry"
+  ]
+}

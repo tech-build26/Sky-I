@@ -1,0 +1,43 @@
+{
+  "method": "Production HTML and compiled CSS selector matching; compare every footer element and its ordered matching visual/layout declarations, retaining all media conditions and normalising interaction/vendor/pseudo-element selectors. Excludes transition, animation and scroll declarations. This checks CSS parity, not rendered pixel heights or live browser states.",
+  "baseline": "/home/",
+  "routes": {
+    "/home/": {
+      "footerCount": 1,
+      "elements": 72,
+      "links": 19,
+      "sameStructureAndOrderedMatchingCssAsHome": true
+    },
+    "/about/": {
+      "footerCount": 1,
+      "elements": 72,
+      "links": 19,
+      "sameStructureAndOrderedMatchingCssAsHome": true
+    },
+    "/contact/": {
+      "footerCount": 1,
+      "elements": 72,
+      "links": 19,
+      "sameStructureAndOrderedMatchingCssAsHome": true
+    },
+    "/services/internal-inspections/": {
+      "footerCount": 1,
+      "elements": 72,
+      "links": 19,
+      "sameStructureAndOrderedMatchingCssAsHome": true
+    },
+    "/services/external-inspections/": {
+      "footerCount": 1,
+      "elements": 72,
+      "links": 19,
+      "sameStructureAndOrderedMatchingCssAsHome": true
+    },
+    "/services/window-washing/": {
+      "footerCount": 1,
+      "elements": 72,
+      "links": 19,
+      "sameStructureAndOrderedMatchingCssAsHome": true
+    }
+  },
+  "companySelectionHasNoFooter": true
+}

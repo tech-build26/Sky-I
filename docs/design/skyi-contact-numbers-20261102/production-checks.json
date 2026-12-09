@@ -1,0 +1,37 @@
+[
+  {
+    "route": "/home/",
+    "new_numbers_present": true,
+    "old_number_absent": true
+  },
+  {
+    "route": "/about/",
+    "new_numbers_present": true,
+    "old_number_absent": true
+  },
+  {
+    "route": "/contact/",
+    "new_numbers_present": true,
+    "old_number_absent": true
+  },
+  {
+    "route": "/safety/",
+    "new_numbers_present": true,
+    "old_number_absent": true
+  },
+  {
+    "route": "/services/internal-inspections/",
+    "new_numbers_present": true,
+    "old_number_absent": true
+  },
+  {
+    "route": "/services/external-inspections/",
+    "new_numbers_present": true,
+    "old_number_absent": true
+  },
+  {
+    "route": "/services/window-washing/",
+    "new_numbers_present": true,
+    "old_number_absent": true
+  }
+]

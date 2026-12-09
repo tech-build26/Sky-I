@@ -1,0 +1,168 @@
+{
+  "date": "2026-10-30",
+  "origin": "http://localhost:3006/about/",
+  "notes": "Early offscreen transforms are preserved in clippedContent; these are entrance poses, not settled horizontal layout defects. No horizontal page overflow in any measured viewport. Live preference/document-hidden emulation not performed.",
+  "viewports": [
+    {
+      "brokenChapterAnchors": 0,
+      "entrances": [
+        {
+          "kind": "left",
+          "state": "complete"
+        },
+        {
+          "kind": "about-question",
+          "state": "complete"
+        },
+        {
+          "kind": "right",
+          "state": "complete"
+        },
+        {
+          "kind": "left",
+          "state": "complete"
+        },
+        {
+          "kind": "about-field",
+          "state": "complete"
+        },
+        {
+          "kind": "about-lines",
+          "state": "complete"
+        },
+        {
+          "kind": "about-rule",
+          "state": "complete"
+        },
+        {
+          "kind": "right",
+          "state": "complete"
+        },
+        {
+          "kind": "about-rule",
+          "state": "complete"
+        },
+        {
+          "kind": "right",
+          "state": "complete"
+        },
+        {
+          "kind": "contact-fade",
+          "state": "complete"
+        }
+      ],
+      "heading": "See the structure.Focus on what matters.",
+      "height": 1000,
+      "imageLoaded": true,
+      "overflow": 0,
+      "removedSections": 0,
+      "sectionHeight": 914.3125,
+      "width": 1440
+    },
+    {
+      "actionHeight": 48,
+      "brokenChapterAnchors": 0,
+      "caption": "Illustrative industrial setting",
+      "clippedContent": [],
+      "height": 932,
+      "imageLoaded": true,
+      "overflow": 0,
+      "removedSections": 0,
+      "sectionHeight": 1142.1875,
+      "width": 430
+    },
+    {
+      "actionHeight": 48,
+      "brokenChapterAnchors": 0,
+      "caption": "Illustrative industrial setting",
+      "clippedContent": [
+        "P",
+        "P",
+        "H3",
+        "P",
+        "H3",
+        "P"
+      ],
+      "height": 844,
+      "imageLoaded": true,
+      "overflow": 0,
+      "removedSections": 0,
+      "sectionHeight": 1303.984375,
+      "width": 320
+    },
+    {
+      "actionHeight": 48,
+      "brokenChapterAnchors": 0,
+      "caption": "Illustrative industrial setting",
+      "clippedContent": [],
+      "height": 390,
+      "imageLoaded": true,
+      "overflow": 0,
+      "removedSections": 0,
+      "sectionHeight": 885.84375,
+      "width": 844
+    },
+    {
+      "actionHeight": 48,
+      "brokenChapterAnchors": 0,
+      "caption": "Illustrative industrial setting",
+      "clippedContent": [],
+      "height": 768,
+      "imageLoaded": true,
+      "overflow": 0,
+      "removedSections": 0,
+      "sectionHeight": 828.453125,
+      "width": 1024
+    },
+    {
+      "actionHeight": 48,
+      "brokenChapterAnchors": 0,
+      "caption": "Illustrative industrial setting",
+      "clippedContent": [
+        "P",
+        "P"
+      ],
+      "height": 844,
+      "imageLoaded": true,
+      "overflow": 0,
+      "removedSections": 0,
+      "sectionHeight": 1303.984375,
+      "width": 320,
+      "stage": "after native reading scroll"
+    },
+    {
+      "actionHeight": 48,
+      "brokenChapterAnchors": 0,
+      "caption": "Illustrative industrial setting",
+      "clippedContent": [],
+      "height": 844,
+      "imageLoaded": true,
+      "overflow": 0,
+      "removedSections": 0,
+      "sectionHeight": 1303.984375,
+      "width": 320,
+      "stage": "settled narrow-phone top"
+    },
+    {
+      "actionHeight": 48,
+      "brokenChapterAnchors": 0,
+      "caption": "Illustrative industrial setting",
+      "clippedContent": [],
+      "height": 1000,
+      "imageLoaded": true,
+      "overflow": 0,
+      "removedSections": 0,
+      "sectionHeight": 830.109375,
+      "width": 1200,
+      "stage": "final desktop capture"
+    }
+  ],
+  "keyboard": {
+    "tab": "Purpose action immediately focused and settled",
+    "outline": "2px solid rgb(1,176,252)",
+    "enterDestination": "http://localhost:3006/home/#services",
+    "back": "http://localhost:3006/about/#about-perspective"
+  },
+  "menu": "Open and Escape restored Menu focus; subsequent click during exit transition reached Contact. Further review uses a settled menu.",
+  "capture": "desktop.png uses 1200×1000 viewport; larger layout measurements are DOM-only because the available browser surface clips wider screenshots."
+}

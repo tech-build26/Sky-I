@@ -1,0 +1,23 @@
+{
+  "keyboard": "Tab reaches the next summary with visible focus; Enter opens Ground; Space opens Plan; exclusive native opening verified",
+  "menuEscape": "motion properties remain identical during Menu; Escape closes and restores Menu focus",
+  "briefHandoff": {
+    "briefTop": 100.4375,
+    "hash": "#washing-brief"
+  },
+  "developmentTransientErrors": [
+    {
+      "level": "error",
+      "message": "./src/components/skyi/SkyIWashingStudy.tsx:3:1\nError: Module not found: Can't resolve './SkyIWashingStudy.module.css'\n  1 | import { ArrowUpRight, Plus } from \"lucide-react\";\n  2 | import { windowWashing as content } from \"@/content/skyi-window-washing\";\n> 3 | import styles from \"./SkyIWashingStudy.module.css\";\n    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  4 |\n  5 | type StudyView = typeof content.considerations[number][\"id\"];\n  6 |\n\nImport trace:\n  Server Component:\n    ./src/components/skyi/SkyIWashingStudy.tsx\n    ./src/components/skyi/SkyIWindowWashing.tsx\n    ./src/app/services/window-washing/page.tsx\n\nhttps://nextjs.org/docs/messages/module-not-found",
+      "timestamp": "2026-10-29T07:43:54.261Z",
+      "url": "http://localhost:3006/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js"
+    },
+    {
+      "level": "error",
+      "message": "./src/components/skyi/SkyIWashingStudy.tsx:3:1\nError: Module not found: Can't resolve './SkyIWashingStudy.module.css'\n  1 | import { ArrowUpRight, Plus } from \"lucide-react\";\n  2 | import { windowWashing as content } from \"@/content/skyi-window-washing\";\n> 3 | import styles from \"./SkyIWashingStudy.module.css\";\n    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  4 |\n  5 | type StudyView = typeof content.considerations[number][\"id\"];\n  6 |\n\nImport trace:\n  Server Component:\n    ./src/components/skyi/SkyIWashingStudy.tsx\n    ./src/components/skyi/SkyIWindowWashing.tsx\n    ./src/app/services/window-washing/page.tsx\n\nhttps://nextjs.org/docs/messages/module-not-found",
+      "timestamp": "2026-10-29T07:43:54.358Z",
+      "url": "http://localhost:3006/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js"
+    }
+  ],
+  "productionConsoleErrors": []
+}

@@ -1,0 +1,53 @@
+{
+  "desktop": {
+    "gradient": "linear-gradient(90deg, rgba(17, 27, 32, 0.99) 0%, rgba(17, 27, 32, 0.96) 34%, rgba(17, 27, 32, 0.93) 57%, rgba(17, 27, 32, 0.85) 79%, rgba(17, 27, 32, 0.72) 100%), linear-gradient(rgb(17, 27, 32) 0%, rgba(17, 27, 32, 0.44) 22%, rgba(17, 27, 32, 0.35) 67%, rgb(17, 27, 32) 100%)",
+    "headingsFit": true,
+    "height": 1000,
+    "loaded": true,
+    "objectPosition": "78% 50%",
+    "overflow": false,
+    "rows": 4,
+    "sectionHeight": 944.53125,
+    "sectionY": 2139.71875,
+    "viewport": 1440
+  },
+  "phone": {
+    "gradient": "linear-gradient(90deg, rgba(17, 27, 32, 0.96), rgba(17, 27, 32, 0.89)), linear-gradient(rgb(17, 27, 32) 0%, rgba(17, 27, 32, 0.44) 22%, rgba(17, 27, 32, 0.44) 78%, rgb(17, 27, 32) 100%)",
+    "headingsFit": true,
+    "height": 932,
+    "loaded": true,
+    "objectPosition": "78% 50%",
+    "overflow": false,
+    "rows": 4,
+    "sectionHeight": 1392.109375,
+    "sectionY": 2464.25,
+    "viewport": 430
+  },
+  "additionalSizes": [
+    {
+      "gradient": "linear-gradient(90deg, rgba(17, 27, 32, 0.96), rgba(17, 27, 32, 0.89)), linear-gradient(rgb(17, 27, 32) 0%, rgba(17, 27, 32, 0.44) 22%, rgba(17, 27, 32, 0.44) 78%, rgb(17, 27, 32) 100%)",
+      "headingsFit": true,
+      "height": 720,
+      "loaded": true,
+      "objectPosition": "78% 50%",
+      "overflow": false,
+      "rows": 4,
+      "sectionHeight": 1688.5,
+      "sectionY": 2610.546875,
+      "viewport": 320
+    },
+    {
+      "gradient": "linear-gradient(90deg, rgba(17, 27, 32, 0.99) 0%, rgba(17, 27, 32, 0.96) 34%, rgba(17, 27, 32, 0.93) 57%, rgba(17, 27, 32, 0.85) 79%, rgba(17, 27, 32, 0.72) 100%), linear-gradient(rgb(17, 27, 32) 0%, rgba(17, 27, 32, 0.44) 22%, rgba(17, 27, 32, 0.35) 67%, rgb(17, 27, 32) 100%)",
+      "headingsFit": true,
+      "height": 390,
+      "loaded": true,
+      "objectPosition": "78% 50%",
+      "overflow": false,
+      "rows": 4,
+      "sectionHeight": 1074.671875,
+      "sectionY": 1974.515625,
+      "viewport": 844
+    }
+  ],
+  "limits": "Local Chromium development layouts. Reduced/no-JavaScript/menu/hidden/offscreen/failed-media paths source-reviewed, not newly emulated."
+}

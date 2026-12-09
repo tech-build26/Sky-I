@@ -1,0 +1,55 @@
+{
+  "menuOpenCheck": {
+    "mainInert": true,
+    "open": "true"
+  },
+  "menuClosedCheck": {
+    "focus": "Menu☰",
+    "mainInert": false,
+    "open": "false"
+  },
+  "vectorTrace": {
+    "state": "complete",
+    "strokeDashoffset": "0px",
+    "normalisedBuildingPaths": 3,
+    "visibleSceneImageLoaded": true
+  },
+  "nativeFaqs": [
+    {
+      "answerVisible": true,
+      "open": [
+        "Which external assets can we discuss?"
+      ]
+    },
+    {
+      "answerVisible": true,
+      "open": [
+        "Can an inspection go ahead in any conditions?"
+      ]
+    },
+    {
+      "answerVisible": true,
+      "open": [
+        "Is thermal imagery included?"
+      ]
+    },
+    {
+      "answerVisible": true,
+      "open": [
+        "Does a visual inspection replace physical testing?"
+      ]
+    },
+    {
+      "answerVisible": true,
+      "open": [
+        "What should we send with an enquiry?"
+      ]
+    }
+  ],
+  "journey": {
+    "homeHeroPointer": true,
+    "externalEnquiryKeyboardSelected": "External inspections",
+    "relatedInternalKeyboard": true
+  },
+  "limits": "Native in-app browser checks; no form submitted, hidden/reduced/no-JavaScript emulation not claimed."
+}

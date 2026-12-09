@@ -1,0 +1,416 @@
+{
+  "internal": [
+    {
+      "choices": [
+        {
+          "height": 184.078125,
+          "width": 124.5
+        },
+        {
+          "height": 158.171875,
+          "width": 124.5
+        }
+      ],
+      "initialMedia": [
+        {
+          "paused": true,
+          "ready": 0,
+          "time": 0
+        },
+        {
+          "paused": true,
+          "ready": 0,
+          "time": 0
+        }
+      ],
+      "overflow": false,
+      "video": {
+        "fit": "contain",
+        "right": 284,
+        "width": 255,
+        "x": 29
+      },
+      "viewport": [
+        320,
+        740
+      ]
+    },
+    {
+      "choices": [
+        {
+          "height": 161.078125,
+          "width": 159.5
+        },
+        {
+          "height": 161.078125,
+          "width": 159.5
+        }
+      ],
+      "initialMedia": [
+        {
+          "paused": true,
+          "ready": 0,
+          "time": 0
+        },
+        {
+          "paused": true,
+          "ready": 0,
+          "time": 0
+        }
+      ],
+      "overflow": false,
+      "video": {
+        "fit": "contain",
+        "right": 354,
+        "width": 325,
+        "x": 29
+      },
+      "viewport": [
+        390,
+        844
+      ]
+    },
+    {
+      "choices": [
+        {
+          "height": 146.453125,
+          "width": 324.09375
+        },
+        {
+          "height": 140,
+          "width": 324.09375
+        }
+      ],
+      "initialMedia": [
+        {
+          "paused": true,
+          "ready": 0,
+          "time": 0
+        },
+        {
+          "paused": true,
+          "ready": 0,
+          "time": 0
+        }
+      ],
+      "overflow": false,
+      "video": {
+        "fit": "contain",
+        "right": 713.59375,
+        "width": 662.1875,
+        "x": 51.40625
+      },
+      "viewport": [
+        768,
+        1024
+      ]
+    },
+    {
+      "choices": [
+        {
+          "height": 148,
+          "width": 242.375
+        },
+        {
+          "height": 148,
+          "width": 242.375
+        }
+      ],
+      "initialMedia": [
+        {
+          "paused": true,
+          "ready": 0,
+          "time": 0
+        },
+        {
+          "paused": true,
+          "ready": 0,
+          "time": 0
+        }
+      ],
+      "overflow": false,
+      "video": {
+        "fit": "contain",
+        "right": 956.796875,
+        "width": 609.265625,
+        "x": 347.53125
+      },
+      "viewport": [
+        1024,
+        768
+      ]
+    },
+    {
+      "choices": [
+        {
+          "height": 151.984375,
+          "width": 342.546875
+        },
+        {
+          "height": 148,
+          "width": 342.546875
+        }
+      ],
+      "initialMedia": [
+        {
+          "paused": true,
+          "ready": 0,
+          "time": 0
+        },
+        {
+          "paused": true,
+          "ready": 0,
+          "time": 0
+        }
+      ],
+      "overflow": false,
+      "video": {
+        "fit": "contain",
+        "right": 1352,
+        "width": 866.859375,
+        "x": 485.140625
+      },
+      "viewport": [
+        1440,
+        900
+      ]
+    },
+    {
+      "choices": [
+        {
+          "height": 170.671875,
+          "width": 385.265625
+        },
+        {
+          "height": 148,
+          "width": 385.265625
+        }
+      ],
+      "initialMedia": [
+        {
+          "paused": true,
+          "ready": 0,
+          "time": 0
+        },
+        {
+          "paused": true,
+          "ready": 0,
+          "time": 0
+        }
+      ],
+      "overflow": false,
+      "video": {
+        "fit": "contain",
+        "right": 1671.5,
+        "width": 976.734375,
+        "x": 694.765625
+      },
+      "viewport": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "choices": [
+        {
+          "height": 146.453125,
+          "width": 358.296875
+        },
+        {
+          "height": 140,
+          "width": 358.296875
+        }
+      ],
+      "initialMedia": [
+        {
+          "paused": true,
+          "ready": 0,
+          "time": 0
+        },
+        {
+          "paused": true,
+          "ready": 0,
+          "time": 0
+        }
+      ],
+      "overflow": false,
+      "video": {
+        "fit": "contain",
+        "right": 785.796875,
+        "width": 730.59375,
+        "x": 55.203125
+      },
+      "viewport": [
+        844,
+        390
+      ]
+    }
+  ],
+  "external": [
+    {
+      "overflow": false,
+      "paused": true,
+      "ready": 0,
+      "video": {
+        "fit": "contain",
+        "height": 154.375,
+        "right": 276,
+        "width": 247,
+        "x": 29
+      },
+      "viewport": [
+        320,
+        740
+      ]
+    },
+    {
+      "overflow": false,
+      "paused": true,
+      "ready": 0,
+      "video": {
+        "fit": "contain",
+        "height": 198.125,
+        "right": 346,
+        "width": 317,
+        "x": 29
+      },
+      "viewport": [
+        390,
+        844
+      ]
+    },
+    {
+      "overflow": false,
+      "paused": true,
+      "ready": 0,
+      "video": {
+        "fit": "contain",
+        "height": 405.109375,
+        "right": 700.59375,
+        "width": 648.1875,
+        "x": 52.40625
+      },
+      "viewport": [
+        768,
+        1024
+      ]
+    },
+    {
+      "overflow": false,
+      "paused": true,
+      "ready": 0,
+      "video": {
+        "fit": "contain",
+        "height": 549.109375,
+        "right": 943.796875,
+        "width": 878.59375,
+        "x": 65.203125
+      },
+      "viewport": [
+        1024,
+        768
+      ]
+    },
+    {
+      "overflow": false,
+      "paused": true,
+      "ready": 0,
+      "video": {
+        "fit": "contain",
+        "height": 783.125,
+        "right": 1339,
+        "width": 1253,
+        "x": 86
+      },
+      "viewport": [
+        1440,
+        900
+      ]
+    },
+    {
+      "overflow": false,
+      "paused": true,
+      "ready": 0,
+      "video": {
+        "fit": "contain",
+        "height": 882.5,
+        "right": 1658.5,
+        "width": 1412,
+        "x": 246.5
+      },
+      "viewport": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "overflow": false,
+      "paused": true,
+      "ready": 0,
+      "video": {
+        "fit": "contain",
+        "height": 447.859375,
+        "right": 772.796875,
+        "width": 716.59375,
+        "x": 56.203125
+      },
+      "viewport": [
+        844,
+        390
+      ]
+    }
+  ],
+  "finalNarrow": [
+    {
+      "choices": [
+        184.078125,
+        184.078125
+      ],
+      "overflow": false,
+      "viewport": [
+        320,
+        740
+      ]
+    },
+    {
+      "choices": [
+        161.078125,
+        161.078125
+      ],
+      "overflow": false,
+      "viewport": [
+        390,
+        844
+      ]
+    }
+  ],
+  "interactions": {
+    "nativeArrowSelection": true,
+    "internalPlayback": true,
+    "flightPlayback": true,
+    "externalPlayback": true,
+    "menuPause": true,
+    "escapeFocus": true,
+    "offscreenPause": true,
+    "homeWatch": true,
+    "backUrl": "http://localhost:3017/home/#services",
+    "forwardUrl": "http://localhost:3017/services/internal-inspections/#inspection-films",
+    "refresh": true,
+    "staticProxy": {
+      "scripts": 0,
+      "nativeSelection": true,
+      "nativePlayback": true
+    },
+    "failureProxy": {
+      "status": 503,
+      "readableError": true,
+      "directLink": true,
+      "enquiry": true
+    }
+  },
+  "limits": [
+    "Static proxy strips scripts and promotes noscript; browser scripting setting unchanged",
+    "Reduced-motion and hidden-document guards source-reviewed",
+    "Audio not transcribed; physical devices, other engines and actual host not checked"
+  ]
+}

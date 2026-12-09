@@ -1,0 +1,173 @@
+{
+  "date": "2026-10-30",
+  "page": "http://localhost:3006/about/",
+  "checks": [
+    {
+      "actions": [
+        {
+          "height": 58,
+          "href": "#about-perspective",
+          "text": "Our approach"
+        },
+        {
+          "height": 58,
+          "href": "http://localhost:3000/",
+          "text": "Meet Skyriders"
+        },
+        {
+          "height": 63.21875,
+          "href": "/home/#services",
+          "text": ""
+        }
+      ],
+      "background": {
+        "alt": "",
+        "gradient": "linear-gradient(90deg, rgb(17, 27, 32) 0%, rgba(17, 27, 32, 0.93) 30%, rgba(17, 27, 32, 0.72) 52%, rgba(17, 27, 32, 0.35) 78%, rgba(17, 27, 32, 0.2) 100%), linear-gradient(rgba(17, 27, 32, 0.55), rgba(0, 0, 0, 0) 25%, rgba(0, 0, 0, 0) 62%, rgb(17, 27, 32) 100%)",
+        "loaded": true,
+        "pointerEvents": "none",
+        "position": "70% 50%",
+        "source": "/_next/image/?url=%2Fimages%2Fhero-bg.jpg&w=3840&q=90"
+      },
+      "collageImages": 3,
+      "heading": "A clearer perspective on industrial access.",
+      "height": 900,
+      "heroHeight": 813,
+      "overflow": 0,
+      "width": 1200
+    },
+    {
+      "actions": [
+        {
+          "height": 50,
+          "href": "#about-perspective",
+          "text": "Our approach"
+        },
+        {
+          "height": 50,
+          "href": "http://localhost:3000/",
+          "text": "Meet Skyriders"
+        },
+        {
+          "height": 52.078125,
+          "href": "/home/#services",
+          "text": ""
+        }
+      ],
+      "background": {
+        "alt": "",
+        "gradient": "linear-gradient(90deg, rgba(17, 27, 32, 0.96) 0%, rgba(17, 27, 32, 0.85) 40%, rgba(17, 27, 32, 0.6) 72%, rgba(17, 27, 32, 0.5) 100%), linear-gradient(rgba(17, 27, 32, 0.35), rgba(0, 0, 0, 0) 35%, rgba(17, 27, 32, 0.2) 65%, rgb(17, 27, 32) 100%)",
+        "loaded": true,
+        "pointerEvents": "none",
+        "position": "70% 50%",
+        "source": "/_next/image/?url=%2Fimages%2Fhero-bg.jpg&w=3840&q=90"
+      },
+      "collageImages": 3,
+      "heading": "A clearer perspective on industrial access.",
+      "height": 932,
+      "heroHeight": 1216.703125,
+      "overflow": 0,
+      "width": 430
+    },
+    {
+      "actions": [
+        {
+          "height": 50,
+          "href": "#about-perspective",
+          "text": "Our approach"
+        },
+        {
+          "height": 50,
+          "href": "http://localhost:3000/",
+          "text": "Meet Skyriders"
+        },
+        {
+          "height": 43.39208984375,
+          "href": "/home/#services",
+          "text": ""
+        }
+      ],
+      "background": {
+        "alt": "",
+        "gradient": "linear-gradient(90deg, rgba(17, 27, 32, 0.96) 0%, rgba(17, 27, 32, 0.85) 40%, rgba(17, 27, 32, 0.6) 72%, rgba(17, 27, 32, 0.5) 100%), linear-gradient(rgba(17, 27, 32, 0.35), rgba(0, 0, 0, 0) 35%, rgba(17, 27, 32, 0.2) 65%, rgb(17, 27, 32) 100%)",
+        "loaded": true,
+        "pointerEvents": "none",
+        "position": "70% 50%",
+        "source": "/_next/image/?url=%2Fimages%2Fhero-bg.jpg&w=3840&q=90"
+      },
+      "collageImages": 3,
+      "heading": "A clearer perspective on industrial access.",
+      "height": 844,
+      "heroHeight": 1339.828125,
+      "overflow": 0,
+      "width": 320
+    },
+    {
+      "actions": [
+        {
+          "height": 58,
+          "href": "#about-perspective",
+          "text": "Our approach"
+        },
+        {
+          "height": 58,
+          "href": "http://localhost:3000/",
+          "text": "Meet Skyriders"
+        },
+        {
+          "height": 82.823974609375,
+          "href": "/home/#services",
+          "text": ""
+        }
+      ],
+      "background": {
+        "alt": "",
+        "gradient": "linear-gradient(90deg, rgba(17, 27, 32, 0.96) 0%, rgba(17, 27, 32, 0.85) 40%, rgba(17, 27, 32, 0.6) 72%, rgba(17, 27, 32, 0.5) 100%), linear-gradient(rgba(17, 27, 32, 0.35), rgba(0, 0, 0, 0) 35%, rgba(17, 27, 32, 0.2) 65%, rgb(17, 27, 32) 100%)",
+        "loaded": false,
+        "pointerEvents": "none",
+        "position": "70% 50%",
+        "source": "/_next/image/?url=%2Fimages%2Fhero-bg.jpg&w=3840&q=90"
+      },
+      "collageImages": 3,
+      "heading": "A clearer perspective on industrial access.",
+      "height": 390,
+      "heroHeight": 1353.28125,
+      "overflow": 0,
+      "width": 844
+    },
+    {
+      "actions": [
+        {
+          "height": 58,
+          "href": "#about-perspective",
+          "text": "Our approach"
+        },
+        {
+          "height": 58,
+          "href": "http://localhost:3000/",
+          "text": "Meet Skyriders"
+        },
+        {
+          "height": 82.823974609375,
+          "href": "/home/#services",
+          "text": ""
+        }
+      ],
+      "background": {
+        "alt": "",
+        "gradient": "linear-gradient(90deg, rgba(17, 27, 32, 0.96) 0%, rgba(17, 27, 32, 0.85) 40%, rgba(17, 27, 32, 0.6) 72%, rgba(17, 27, 32, 0.5) 100%), linear-gradient(rgba(17, 27, 32, 0.35), rgba(0, 0, 0, 0) 35%, rgba(17, 27, 32, 0.2) 65%, rgb(17, 27, 32) 100%)",
+        "loaded": true,
+        "pointerEvents": "none",
+        "position": "70% 50%",
+        "source": "/_next/image/?url=%2Fimages%2Fhero-bg.jpg&w=3840&q=90"
+      },
+      "collageImages": 3,
+      "heading": "A clearer perspective on industrial access.",
+      "height": 390,
+      "heroHeight": 1353.28125,
+      "overflow": 0,
+      "width": 844,
+      "stage": "settled landscape"
+    }
+  ],
+  "limits": "Responsive DOM and desktop/phone visuals only. Reduced/no-JS/hidden/offscreen/Menu paths source-reviewed; no new device, engine or performance test."
+}

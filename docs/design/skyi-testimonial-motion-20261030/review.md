@@ -1,0 +1,24 @@
+# Testimonial panorama and timed flips — 30 October 2026
+
+Review: http://localhost:3006/about/#about-partnership
+
+The owner accepts the existing composition and requests three refinements: a relevant panoramic aerial-style background with a gradient, a faster client strip, and automatic testimonial changes that become manual on hover and resume after another interval when the pointer leaves.
+
+The existing authorised `web/public/images/skyi/inspection-infrastructure.png` gives an elevated industrial perspective. It is reused as a decorative, responsive image under stationary charcoal gradients, with a visible “Illustrative industrial setting” caption. Its original is unchanged; `static-audit.json` records the source SHA-256. No new stock/generated image or equipment/real-project claim is introduced. Other compositions, quotes, logos, restricted-mark exclusions and source originals are preserved.
+
+The client strip increases from **28 to 46px/s**, retaining the same seamless groups, phase handling, manual dragging and hover/focus/lifecycle guards. A browser transform/time sample measures approximately **46.01px/s**; this is a local timing sample, not a frame-rate/performance benchmark.
+
+One **6500ms idle deadline** invokes the same **720ms** leftward card-turn function used by dragging. The next card’s settled render arms the next deadline. Hover, keyboard focus, dragging, a turn already in progress, Menu, hidden document, reduced motion or insufficient viewport exposure prevent it. At least 60% of the deck must be visible. Hover during an automatic turn cancels it at the previous readable card; manual animation remains available while hovered. Pointer browsing resumes after leaving even if the mouse click left focus on the deck. Keyboard focus continues to hold until departure. Every return grants a complete reading interval, with no queued catch-up flips. Automatic changes keep the live region off; deliberate manual turns announce politely.
+
+No profile image, video, review metric, pause button or new animation dependency is added. All ten quotes retain their sample disclosures. Static HTML exposes all ten quotes and the native client strip. Reduced motion keeps manual card selection, immediate changes and still client scrolling; automatic motion stays disabled.
+
+## Verification
+
+- Changed-source ESLint passes with zero warnings. The isolated **Next.js 16.3.8 production build and TypeScript pass**. Only this build’s generated tsconfig includes are removed; previous includes and unrelated work remain. Whitespace checks pass. Earlier full-project warnings in About Identity are outside this change.
+- **27 deterministic tests pass**, including five new fake-clock scenarios: full reading delay, fresh interval after holding/interaction, one timer despite observer updates, suspension, and destruction/late callbacks. Existing gesture, flight and enquiry-brief tests remain green.
+- `static-audit.json`: final production SSR exposes ten quotes before hydration, starts live announcements off, retains sample/illustration labels, includes the panorama and excludes section buttons/video/restricted marks. The optimised image endpoint returns 200. The original PNG is unchanged. This is source/SSR verification of reduced/no-script access, not live preference or JavaScript-disable emulation.
+- Live hover holds one card for more than 24 seconds, keyboard focus holds the first card for more than 55 seconds, a stable Menu session holds a card for more than 17 seconds, and scrolling the deck fully offscreen holds it for more than 96 seconds. After pointer departure, three automatic advances occur over approximately 24.8 seconds, consistent with the configured reading-plus-turn cadence. Manual phone-width swipes still work both directions. Early probes interrupted by development reloads were discarded and repeated against stable source.
+- Desktop **1440×1000**, phone **390×844 / 320×700**, and short landscape **740×390** fit without document horizontal overflow; the background loads. The deck may sit below the first landscape viewport until the visitor scrolls to it, keeping autoplay suspended until enough of it is visible. Captures and exact geometry/timing records are in `browser-checks.json` and the adjacent PNGs. Larger overridden viewport captures have the same soft rasterisation noted in the earlier review; use them for composition, not pixel-level type QA.
+- Real hover/focus/menu/manual/timer behaviour was checked in the in-app browser. Reduced-motion/no-JS/hidden-document lifecycle paths were inspected in source and SSR; no OS preference emulation, physical touch device, other engine, field performance or final publication acceptance is claimed. No enquiry/mail, commit or deployment.
+
+Next: owner reviews the panorama, client speed and timed/manual interaction. Real replacement testimonials and existing integrated/release gates remain pending.

@@ -1,0 +1,43 @@
+{
+  "source": "Owner-supplied Phantom folder; original files retained",
+  "sourceAnimation": "phantom/src/PhantomDrone.tsx",
+  "sourceAnimationSha256": "a89b4eb96598b7778a0c3d7070272aa0c363cae32e54e8816f350ef39ea42269",
+  "animationVerification": "Execute original useFrame callback and compare all motion transforms/material channels to native-clock adapter; hover/rest, several refresh rates, long-frame cap, gimbal clamps and paused delta.",
+  "runtime": {
+    "next": "16.3.8",
+    "three": "0.187.0",
+    "newDependencies": false,
+    "displayScale": 0.9
+  },
+  "assets": [
+    {
+      "original": "phantom/src/phantom-model.mjs",
+      "integrated": "web/src/components/skyi/phantom/phantom-model.mjs",
+      "bytes": 17836,
+      "sha256": "d20858f341901b2efe5f8b3a5af5cf9a18bbf6b8bbde71f87344994f66885c4f",
+      "identical": true
+    },
+    {
+      "original": "phantom/src/phantom-model.d.mts",
+      "integrated": "web/src/components/skyi/phantom/phantom-model.d.mts",
+      "bytes": 472,
+      "sha256": "f4e46267038351c3f4113a9921cf4f91bdcd7e4e8a8be0cabc08e20be9ee1ce9",
+      "identical": true
+    },
+    {
+      "original": "phantom/public/drone-assets/phantom/textures/phantom-badge.png",
+      "integrated": "web/public/drone-assets/phantom/textures/phantom-badge.png",
+      "bytes": 9008,
+      "sha256": "dafa575f49c23985346f845c2f338825b6193ab6c5d0f34e328af3d1a48da864",
+      "identical": true
+    },
+    {
+      "original": "phantom/reference/phantom-perspective.png",
+      "integrated": "web/public/drone-assets/phantom/reference/phantom-perspective.png",
+      "bytes": 230620,
+      "sha256": "d81e92ddb57be6a5d39000bb012ed2d5ea1fb4fa509d9aa06ba028d477ef3444",
+      "identical": true
+    }
+  ],
+  "glb": "Original 10,095,064-byte GLB preserved in phantom/public; native supplied geometry used at runtime, not a second redundant model download."
+}

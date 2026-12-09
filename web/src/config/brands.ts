@@ -40,17 +40,18 @@ export function getSiteBrand(): (typeof brands)[BrandId] {
 
 export function getSiteUrl(brand: BrandId): URL {
   const url = new URL(process.env.SITE_URL || brands[brand].domain);
-  if (url.protocol !== "https:" && url.hostname !== "localhost") {
+  const local = process.env.NODE_ENV === "development" && url.protocol === "http:" && ["localhost", "127.0.0.1"].includes(url.hostname);
+  if (url.protocol !== "https:" && !local) {
     throw new Error("SITE_URL must use HTTPS outside localhost");
   }
-  return url;
+  return new URL(url.origin);
 }
 
 export function homeHref(site: BrandId, destination: BrandId): string {
   if (site === destination) return "/home/";
-  const override = destination === "skyriders"
-    ? process.env.SKYRIDERS_SITE_URL
-    : process.env.SKYI_SITE_URL;
+  const override = process.env.NODE_ENV === "development"
+    ? destination === "skyriders" ? process.env.SKYRIDERS_SITE_URL : process.env.SKYI_SITE_URL
+    : undefined;
   const url = new URL("/", override || brands[destination].domain);
   if (url.protocol !== "https:" && url.hostname !== "localhost" && url.hostname !== "127.0.0.1") {
     throw new Error(`${destination} destination must use HTTPS outside localhost`);

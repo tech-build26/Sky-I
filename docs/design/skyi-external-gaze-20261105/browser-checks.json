@@ -1,0 +1,236 @@
+{
+  "origin": "http://localhost:3000",
+  "checks": [
+    {
+      "enhanced": "true",
+      "height": 900,
+      "overflow": false,
+      "readings": [
+        {
+          "copy": [],
+          "rect": {
+            "bottom": 786.546875,
+            "height": 636.546875,
+            "left": 63.359375,
+            "right": 843.234375,
+            "top": 150,
+            "width": 779.875,
+            "x": 63.359375,
+            "y": 150
+          },
+          "section": "opening"
+        },
+        {
+          "copy": [
+            {
+              "bottom": 1688.28125,
+              "height": 253.171875,
+              "left": 111.359375,
+              "right": 736.53125,
+              "top": 1435.109375,
+              "width": 625.171875,
+              "x": 111.359375,
+              "y": 1435.109375
+            },
+            {
+              "bottom": 0,
+              "height": 0,
+              "left": 0,
+              "right": 0,
+              "top": 0,
+              "width": 0,
+              "x": 0,
+              "y": 0
+            },
+            {
+              "bottom": 0,
+              "height": 0,
+              "left": 0,
+              "right": 0,
+              "top": 0,
+              "width": 0,
+              "x": 0,
+              "y": 0
+            }
+          ],
+          "rect": {
+            "bottom": 1846.640625,
+            "height": 944.09375,
+            "left": 63.359375,
+            "right": 1361.625,
+            "top": 902.546875,
+            "width": 1298.265625,
+            "x": 63.359375,
+            "y": 902.546875
+          },
+          "section": "external-assets"
+        },
+        {
+          "copy": [],
+          "rect": {
+            "bottom": 4252.5,
+            "height": 2175.859375,
+            "left": 581.75,
+            "right": 1361.625,
+            "top": 2076.640625,
+            "width": 779.875,
+            "x": 581.75,
+            "y": 2076.640625
+          },
+          "section": "external-perspective"
+        },
+        {
+          "copy": [
+            {
+              "bottom": 4992.5,
+              "height": 500,
+              "left": 777.484375,
+              "right": 1361.625,
+              "top": 4492.5,
+              "width": 584.140625,
+              "x": 777.484375,
+              "y": 4492.5
+            }
+          ],
+          "rect": {
+            "bottom": 5093.5,
+            "height": 601,
+            "left": 63.359375,
+            "right": 1361.625,
+            "top": 4492.5,
+            "width": 1298.265625,
+            "x": 63.359375,
+            "y": 4492.5
+          },
+          "section": "external-planning"
+        },
+        {
+          "copy": [],
+          "rect": {
+            "bottom": 5984.0625,
+            "height": 660.5625,
+            "left": 581.75,
+            "right": 1361.625,
+            "top": 5323.5,
+            "width": 779.875,
+            "x": 581.75,
+            "y": 5323.5
+          },
+          "section": "external-questions"
+        },
+        {
+          "copy": [],
+          "rect": {
+            "bottom": 6823.5625,
+            "height": 539.5,
+            "left": 63.359375,
+            "right": 843.234375,
+            "top": 6284.0625,
+            "width": 779.875,
+            "x": 63.359375,
+            "y": 6284.0625
+          },
+          "section": "external-enquiry"
+        }
+      ],
+      "view": "hero",
+      "width": 1440
+    },
+    {
+      "airspace": {
+        "bottom": 704.5,
+        "height": 260,
+        "left": 63.359375,
+        "right": 652.15625,
+        "top": 444.5,
+        "width": 588.796875,
+        "x": 63.359375,
+        "y": 444.5
+      },
+      "copy": {
+        "bottom": 709.5,
+        "height": 500,
+        "left": 777.484375,
+        "right": 1361.625,
+        "top": 209.5,
+        "width": 584.140625,
+        "x": 777.484375,
+        "y": 209.5
+      },
+      "flight": "flying",
+      "scrollY": 4283,
+      "view": "planning"
+    },
+    {
+      "copy": {
+        "bottom": 930.0625,
+        "height": 660.5625,
+        "left": 581.75,
+        "right": 1361.625,
+        "top": 269.5,
+        "width": 779.875,
+        "x": 581.75,
+        "y": 269.5
+      },
+      "flight": "flying",
+      "overflow": false,
+      "scrollY": 5054,
+      "view": "questions"
+    },
+    {
+      "flight": "flying",
+      "height": 932,
+      "overflow": false,
+      "slot": {
+        "bottom": 572.140625,
+        "height": 215.96875,
+        "left": 21.5,
+        "right": 393.5,
+        "top": 356.171875,
+        "width": 372,
+        "x": 21.5,
+        "y": 356.171875
+      },
+      "view": "phone",
+      "width": 430
+    },
+    {
+      "flight": "suspended",
+      "view": "menu",
+      "visibility": "hidden"
+    },
+    {
+      "flight": "offscreen",
+      "height": 390,
+      "opacity": "0",
+      "overflow": false,
+      "view": "short-landscape",
+      "width": 844
+    },
+    {
+      "view": "mouse-override",
+      "observation": "Native rightward drag over blank hero area turns the aircraft right; idle screenshot returns left."
+    }
+  ],
+  "consoleWarningsErrors": [
+    {
+      "level": "warn",
+      "message": "Image with src \"/images/skyi/sectors/facilities-20261014.png\" was detected as the Largest Contentful Paint (LCP). Please add the `loading=\"eager\"` property if this image is above the fold.\nRead more: https://nextjs.org/docs/app/api-reference/components/image#loading",
+      "timestamp": "2026-11-05T16:09:15.099Z",
+      "url": "http://localhost:3000/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js"
+    },
+    {
+      "level": "warn",
+      "message": "[Fast Refresh] performing full reload\n\nFast Refresh will perform a full reload when you edit a file that's imported by modules outside of the React rendering tree.\nYou might have a file which exports a React component but also exports a value that is imported by a non-React component file.\nConsider migrating the non-React component export to a separate file and importing it into both files.\n\nIt is also possible the parent component of the component you edited is a class component, which disables Fast Refresh.\nFast Refresh requires at least one parent function component in your React tree.",
+      "timestamp": "2026-11-05T16:09:19.486Z",
+      "url": "http://localhost:3000/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js"
+    },
+    {
+      "level": "warn",
+      "message": "Image with src \"/images/skyi/sectors/facilities-20261014.png\" was detected as the Largest Contentful Paint (LCP). Please add the `loading=\"eager\"` property if this image is above the fold.\nRead more: https://nextjs.org/docs/app/api-reference/components/image#loading",
+      "timestamp": "2026-11-05T16:09:29.843Z",
+      "url": "http://localhost:3000/_next/static/chunks/node_modules_next_dist_1e8vcs8._.js"
+    }
+  ],
+  "limits": "Browser viewport observations and visual direction checks; no physical-device testing or live reduced-motion/JavaScript-disable emulation. Pointer handoff, reverse travel and fallback lifecycle also covered by deterministic tests."
+}

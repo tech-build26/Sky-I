@@ -1,0 +1,717 @@
+{
+  "records": [
+    {
+      "width": 1440,
+      "height": 812.875,
+      "title": "Power generation",
+      "heading": "Boilers, ducting & stacks",
+      "description": "Document internal surfaces and elevated structures to help plan maintenance.",
+      "overflow": false,
+      "panelFits": true,
+      "links": [
+        {
+          "href": "/services/internal-inspections/",
+          "height": 44
+        },
+        {
+          "href": "/services/external-inspections/",
+          "height": 44
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 812.875,
+      "title": "Mining",
+      "heading": "Silos & processing structures",
+      "description": "Inspect silo interiors and elevated steelwork for visible areas of concern.",
+      "overflow": false,
+      "panelFits": true,
+      "links": [
+        {
+          "href": "/services/internal-inspections/",
+          "height": 44
+        },
+        {
+          "href": "/services/external-inspections/",
+          "height": 44
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 838.875,
+      "title": "Petroleum & petrochemical",
+      "heading": "Storage tanks & infrastructure",
+      "description": "Inspect tank surfaces inside and out, subject to contents, site conditions and permissions.",
+      "overflow": false,
+      "panelFits": true,
+      "links": [
+        {
+          "href": "/services/internal-inspections/",
+          "height": 44
+        },
+        {
+          "href": "/services/external-inspections/",
+          "height": 44
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 812.875,
+      "title": "Construction",
+      "heading": "Roofs, facades & structural elements",
+      "description": "Get closer views of building surfaces and connections for review.",
+      "overflow": false,
+      "panelFits": true,
+      "links": [
+        {
+          "href": "/services/external-inspections/",
+          "height": 44
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 838.875,
+      "title": "Facilities maintenance",
+      "heading": "Building exteriors & windows",
+      "description": "Review roof and facade condition, or discuss window washing as a separate service.",
+      "overflow": false,
+      "panelFits": true,
+      "links": [
+        {
+          "href": "/services/external-inspections/",
+          "height": 44
+        },
+        {
+          "href": "/services/window-washing/",
+          "height": 44
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 812.875,
+      "title": "Municipal infrastructure",
+      "heading": "Reservoirs & water towers",
+      "description": "Document visible surfaces to support your maintenance review.",
+      "overflow": false,
+      "panelFits": true,
+      "links": [
+        {
+          "href": "/services/internal-inspections/",
+          "height": 44
+        },
+        {
+          "href": "/services/external-inspections/",
+          "height": 44
+        }
+      ]
+    },
+    {
+      "width": 1024,
+      "height": 672.78125,
+      "title": "Power generation",
+      "heading": "Boilers, ducting & stacks",
+      "description": "Document internal surfaces and elevated structures to help plan maintenance.",
+      "overflow": false,
+      "panelFits": true,
+      "links": [
+        {
+          "href": "/services/internal-inspections/",
+          "height": 44
+        },
+        {
+          "href": "/services/external-inspections/",
+          "height": 44
+        }
+      ]
+    },
+    {
+      "width": 1024,
+      "height": 672.78125,
+      "title": "Mining",
+      "heading": "Silos & processing structures",
+      "description": "Inspect silo interiors and elevated steelwork for visible areas of concern.",
+      "overflow": false,
+      "panelFits": true,
+      "links": [
+        {
+          "href": "/services/internal-inspections/",
+          "height": 44
+        },
+        {
+          "href": "/services/external-inspections/",
+          "height": 44
+        }
+      ]
+    },
+    {
+      "width": 1024,
+      "height": 698.78125,
+      "title": "Petroleum & petrochemical",
+      "heading": "Storage tanks & infrastructure",
+      "description": "Inspect tank surfaces inside and out, subject to contents, site conditions and permissions.",
+      "overflow": false,
+      "panelFits": true,
+      "links": [
+        {
+          "href": "/services/internal-inspections/",
+          "height": 44
+        },
+        {
+          "href": "/services/external-inspections/",
+          "height": 44
+        }
+      ]
+    },
+    {
+      "width": 1024,
+      "height": 672.78125,
+      "title": "Construction",
+      "heading": "Roofs, facades & structural elements",
+      "description": "Get closer views of building surfaces and connections for review.",
+      "overflow": false,
+      "panelFits": true,
+      "links": [
+        {
+          "href": "/services/external-inspections/",
+          "height": 44
+        }
+      ]
+    },
+    {
+      "width": 1024,
+      "height": 698.78125,
+      "title": "Facilities maintenance",
+      "heading": "Building exteriors & windows",
+      "description": "Review roof and facade condition, or discuss window washing as a separate service.",
+      "overflow": false,
+      "panelFits": true,
+      "links": [
+        {
+          "href": "/services/external-inspections/",
+          "height": 44
+        },
+        {
+          "href": "/services/window-washing/",
+          "height": 44
+        }
+      ]
+    },
+    {
+      "width": 1024,
+      "height": 672.78125,
+      "title": "Municipal infrastructure",
+      "heading": "Reservoirs & water towers",
+      "description": "Document visible surfaces to support your maintenance review.",
+      "overflow": false,
+      "panelFits": true,
+      "links": [
+        {
+          "href": "/services/internal-inspections/",
+          "height": 44
+        },
+        {
+          "href": "/services/external-inspections/",
+          "height": 44
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "height": 1159.671875,
+      "title": "Power generation",
+      "heading": "Boilers, ducting & stacks",
+      "description": "Document internal surfaces and elevated structures to help plan maintenance.",
+      "overflow": false,
+      "panelFits": true,
+      "links": [
+        {
+          "href": "/services/internal-inspections/",
+          "height": 44
+        },
+        {
+          "href": "/services/external-inspections/",
+          "height": 44
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "height": 1159.671875,
+      "title": "Mining",
+      "heading": "Silos & processing structures",
+      "description": "Inspect silo interiors and elevated steelwork for visible areas of concern.",
+      "overflow": false,
+      "panelFits": true,
+      "links": [
+        {
+          "href": "/services/internal-inspections/",
+          "height": 44
+        },
+        {
+          "href": "/services/external-inspections/",
+          "height": 44
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "height": 1185.265625,
+      "title": "Petroleum & petrochemical",
+      "heading": "Storage tanks & infrastructure",
+      "description": "Inspect tank surfaces inside and out, subject to contents, site conditions and permissions.",
+      "overflow": false,
+      "panelFits": true,
+      "links": [
+        {
+          "href": "/services/internal-inspections/",
+          "height": 44
+        },
+        {
+          "href": "/services/external-inspections/",
+          "height": 44
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "height": 1159.671875,
+      "title": "Construction",
+      "heading": "Roofs, facades & structural elements",
+      "description": "Get closer views of building surfaces and connections for review.",
+      "overflow": false,
+      "panelFits": true,
+      "links": [
+        {
+          "href": "/services/external-inspections/",
+          "height": 44
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "height": 1185.265625,
+      "title": "Facilities maintenance",
+      "heading": "Building exteriors & windows",
+      "description": "Review roof and facade condition, or discuss window washing as a separate service.",
+      "overflow": false,
+      "panelFits": true,
+      "links": [
+        {
+          "href": "/services/external-inspections/",
+          "height": 44
+        },
+        {
+          "href": "/services/window-washing/",
+          "height": 44
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "height": 1159.671875,
+      "title": "Municipal infrastructure",
+      "heading": "Reservoirs & water towers",
+      "description": "Document visible surfaces to support your maintenance review.",
+      "overflow": false,
+      "panelFits": true,
+      "links": [
+        {
+          "href": "/services/internal-inspections/",
+          "height": 44
+        },
+        {
+          "href": "/services/external-inspections/",
+          "height": 44
+        }
+      ]
+    },
+    {
+      "width": 430,
+      "height": 1087.71875,
+      "title": "Power generation",
+      "heading": "Boilers, ducting & stacks",
+      "description": "Document internal surfaces and elevated structures to help plan maintenance.",
+      "overflow": false,
+      "panelFits": true,
+      "links": [
+        {
+          "href": "/services/internal-inspections/",
+          "height": 44
+        },
+        {
+          "href": "/services/external-inspections/",
+          "height": 44
+        }
+      ]
+    },
+    {
+      "width": 430,
+      "height": 1087.71875,
+      "title": "Mining",
+      "heading": "Silos & processing structures",
+      "description": "Inspect silo interiors and elevated steelwork for visible areas of concern.",
+      "overflow": false,
+      "panelFits": true,
+      "links": [
+        {
+          "href": "/services/internal-inspections/",
+          "height": 44
+        },
+        {
+          "href": "/services/external-inspections/",
+          "height": 44
+        }
+      ]
+    },
+    {
+      "width": 430,
+      "height": 1087.71875,
+      "title": "Petroleum & petrochemical",
+      "heading": "Storage tanks & infrastructure",
+      "description": "Inspect tank surfaces inside and out, subject to contents, site conditions and permissions.",
+      "overflow": false,
+      "panelFits": true,
+      "links": [
+        {
+          "href": "/services/internal-inspections/",
+          "height": 44
+        },
+        {
+          "href": "/services/external-inspections/",
+          "height": 44
+        }
+      ]
+    },
+    {
+      "width": 430,
+      "height": 1087.71875,
+      "title": "Construction",
+      "heading": "Roofs, facades & structural elements",
+      "description": "Get closer views of building surfaces and connections for review.",
+      "overflow": false,
+      "panelFits": true,
+      "links": [
+        {
+          "href": "/services/external-inspections/",
+          "height": 44
+        }
+      ]
+    },
+    {
+      "width": 430,
+      "height": 1087.71875,
+      "title": "Facilities maintenance",
+      "heading": "Building exteriors & windows",
+      "description": "Review roof and facade condition, or discuss window washing as a separate service.",
+      "overflow": false,
+      "panelFits": true,
+      "links": [
+        {
+          "href": "/services/external-inspections/",
+          "height": 44
+        },
+        {
+          "href": "/services/window-washing/",
+          "height": 44
+        }
+      ]
+    },
+    {
+      "width": 430,
+      "height": 1087.71875,
+      "title": "Municipal infrastructure",
+      "heading": "Reservoirs & water towers",
+      "description": "Document visible surfaces to support your maintenance review.",
+      "overflow": false,
+      "panelFits": true,
+      "links": [
+        {
+          "href": "/services/internal-inspections/",
+          "height": 44
+        },
+        {
+          "href": "/services/external-inspections/",
+          "height": 44
+        }
+      ]
+    },
+    {
+      "width": 320,
+      "height": 1170.65625,
+      "title": "Power generation",
+      "heading": "Boilers, ducting & stacks",
+      "description": "Document internal surfaces and elevated structures to help plan maintenance.",
+      "overflow": false,
+      "panelFits": true,
+      "links": [
+        {
+          "href": "/services/internal-inspections/",
+          "height": 44
+        },
+        {
+          "href": "/services/external-inspections/",
+          "height": 44
+        }
+      ]
+    },
+    {
+      "width": 320,
+      "height": 1201.9375,
+      "title": "Mining",
+      "heading": "Silos & processing structures",
+      "description": "Inspect silo interiors and elevated steelwork for visible areas of concern.",
+      "overflow": false,
+      "panelFits": true,
+      "links": [
+        {
+          "href": "/services/internal-inspections/",
+          "height": 44
+        },
+        {
+          "href": "/services/external-inspections/",
+          "height": 44
+        }
+      ]
+    },
+    {
+      "width": 320,
+      "height": 1225.9375,
+      "title": "Petroleum & petrochemical",
+      "heading": "Storage tanks & infrastructure",
+      "description": "Inspect tank surfaces inside and out, subject to contents, site conditions and permissions.",
+      "overflow": false,
+      "panelFits": true,
+      "links": [
+        {
+          "href": "/services/internal-inspections/",
+          "height": 44
+        },
+        {
+          "href": "/services/external-inspections/",
+          "height": 44
+        }
+      ]
+    },
+    {
+      "width": 320,
+      "height": 1155.9375,
+      "title": "Construction",
+      "heading": "Roofs, facades & structural elements",
+      "description": "Get closer views of building surfaces and connections for review.",
+      "overflow": false,
+      "panelFits": true,
+      "links": [
+        {
+          "href": "/services/external-inspections/",
+          "height": 44
+        }
+      ]
+    },
+    {
+      "width": 320,
+      "height": 1225.9375,
+      "title": "Facilities maintenance",
+      "heading": "Building exteriors & windows",
+      "description": "Review roof and facade condition, or discuss window washing as a separate service.",
+      "overflow": false,
+      "panelFits": true,
+      "links": [
+        {
+          "href": "/services/external-inspections/",
+          "height": 44
+        },
+        {
+          "href": "/services/window-washing/",
+          "height": 44
+        }
+      ]
+    },
+    {
+      "width": 320,
+      "height": 1170.65625,
+      "title": "Municipal infrastructure",
+      "heading": "Reservoirs & water towers",
+      "description": "Document visible surfaces to support your maintenance review.",
+      "overflow": false,
+      "panelFits": true,
+      "links": [
+        {
+          "href": "/services/internal-inspections/",
+          "height": 44
+        },
+        {
+          "href": "/services/external-inspections/",
+          "height": 44
+        }
+      ]
+    },
+    {
+      "width": 844,
+      "height": 1188.5625,
+      "title": "Power generation",
+      "heading": "Boilers, ducting & stacks",
+      "description": "Document internal surfaces and elevated structures to help plan maintenance.",
+      "overflow": false,
+      "panelFits": true,
+      "links": [
+        {
+          "href": "/services/internal-inspections/",
+          "height": 44
+        },
+        {
+          "href": "/services/external-inspections/",
+          "height": 44
+        }
+      ]
+    },
+    {
+      "width": 844,
+      "height": 1188.5625,
+      "title": "Mining",
+      "heading": "Silos & processing structures",
+      "description": "Inspect silo interiors and elevated steelwork for visible areas of concern.",
+      "overflow": false,
+      "panelFits": true,
+      "links": [
+        {
+          "href": "/services/internal-inspections/",
+          "height": 44
+        },
+        {
+          "href": "/services/external-inspections/",
+          "height": 44
+        }
+      ]
+    },
+    {
+      "width": 844,
+      "height": 1214.15625,
+      "title": "Petroleum & petrochemical",
+      "heading": "Storage tanks & infrastructure",
+      "description": "Inspect tank surfaces inside and out, subject to contents, site conditions and permissions.",
+      "overflow": false,
+      "panelFits": true,
+      "links": [
+        {
+          "href": "/services/internal-inspections/",
+          "height": 44
+        },
+        {
+          "href": "/services/external-inspections/",
+          "height": 44
+        }
+      ]
+    },
+    {
+      "width": 844,
+      "height": 1188.5625,
+      "title": "Construction",
+      "heading": "Roofs, facades & structural elements",
+      "description": "Get closer views of building surfaces and connections for review.",
+      "overflow": false,
+      "panelFits": true,
+      "links": [
+        {
+          "href": "/services/external-inspections/",
+          "height": 44
+        }
+      ]
+    },
+    {
+      "width": 844,
+      "height": 1214.15625,
+      "title": "Facilities maintenance",
+      "heading": "Building exteriors & windows",
+      "description": "Review roof and facade condition, or discuss window washing as a separate service.",
+      "overflow": false,
+      "panelFits": true,
+      "links": [
+        {
+          "href": "/services/external-inspections/",
+          "height": 44
+        },
+        {
+          "href": "/services/window-washing/",
+          "height": 44
+        }
+      ]
+    },
+    {
+      "width": 844,
+      "height": 1188.5625,
+      "title": "Municipal infrastructure",
+      "heading": "Reservoirs & water towers",
+      "description": "Document visible surfaces to support your maintenance review.",
+      "overflow": false,
+      "panelFits": true,
+      "links": [
+        {
+          "href": "/services/internal-inspections/",
+          "height": 44
+        },
+        {
+          "href": "/services/external-inspections/",
+          "height": 44
+        }
+      ]
+    }
+  ],
+  "keyboard": {
+    "focus": {
+      "opacity": "1",
+      "transform": "none"
+    },
+    "serviceEnterBack": true
+  },
+  "normalMotion": {
+    "settled": [
+      {
+        "kind": "left",
+        "opacity": "1",
+        "animations": 0
+      },
+      {
+        "kind": "sector-scene",
+        "opacity": "1",
+        "animations": 0
+      },
+      {
+        "kind": "sector-lines",
+        "opacity": "1",
+        "animations": 0
+      },
+      {
+        "kind": "sector-drone",
+        "opacity": "1",
+        "animations": 0
+      },
+      {
+        "kind": "sector-lines",
+        "opacity": "1",
+        "animations": 0
+      },
+      {
+        "kind": "sector-detail",
+        "opacity": "1",
+        "animations": 0
+      },
+      {
+        "kind": "sector-fade",
+        "opacity": "1",
+        "animations": 0
+      }
+    ]
+  },
+  "noJavaScript": {
+    "selected": "Building exteriors & windows",
+    "overflow": false,
+    "panelBottom": 898.640625,
+    "sectionBottom": 945.890625
+  },
+  "pageErrors": []
+}

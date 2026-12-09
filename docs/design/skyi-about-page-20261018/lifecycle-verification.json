@@ -1,0 +1,17 @@
+[
+  {
+    "menuInterruption": true
+  },
+  {
+    "simulatedHiddenPause": true
+  },
+  {
+    "offscreenPauseAndResume": true
+  },
+  {
+    "skipSettlesHeading": true
+  },
+  {
+    "immediateActionFocus": true
+  }
+]

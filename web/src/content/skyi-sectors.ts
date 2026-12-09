@@ -1,23 +1,81 @@
-// Application contexts: supplied 2026 profile, physical page 8, and research/findings.md.
-// Enquiry contexts, not named clients or completed projects.
-export const skyISectors = [
-  { title: "Power generation", word: "Plant.", assets: "Boilers · ducting · stacks", question: "Which areas need attention before maintenance?", context: "Visual documentation of furnace walls, ducting and elevated structures can support discussions about where closer investigation is needed.", brief: "Area of concern, plant operating status and maintenance window." },
-  { title: "Mining", word: "Scale.", assets: "Structures · silos · enclosed spaces", question: "Which structure or enclosed area needs investigation?", context: "Document the visible condition of elevated surfaces or asset interiors so the site team can discuss further access and investigation.", brief: "Asset location, surface of concern and access constraints." },
-  { title: "Petroleum & petrochemical", word: "Storage.", assets: "Tanks · industrial infrastructure", question: "What do the tank’s visible surfaces reveal?", context: "Agree the internal or external surfaces to document. Contents, operating conditions and the site’s permissions determine whether and how an inspection can proceed.", brief: "Asset contents, operating status and inspection objective." },
-  { title: "Construction", word: "Structure.", assets: "Buildings · roofs · structural elements", question: "Which building details need a closer examination?", context: "Bring roof surfaces, facades and elevated elements into the project conversation. Agree the views needed to review visible condition or an area of concern.", brief: "Building element, construction activity and views required." },
-  { title: "Facilities maintenance", word: "Upkeep.", assets: "Exteriors · roofing · windows", question: "Is the next task inspection or cleaning?", context: "A roof or exterior survey documents visible condition. Window washing addresses a separate cleaning requirement, with access and surrounding activity assessed for each.", brief: "Building location, inspection or cleaning requirement and site activity." },
-  { title: "Municipal infrastructure", word: "Systems.", assets: "Reservoirs · towers · public structures", question: "Which asset views will support your maintenance review?", context: "Discuss surfaces of reservoirs, towers or other structures that are difficult to see from the ground. Agree the coverage needed for your engineering or maintenance team.", brief: "Asset, area of concern and responsible site contact." },
-] as const;
+import { externalInspectionHref } from "./skyi-external-inspections";
+import { internalInspectionHref } from "./skyi-internal-inspections";
 
-// Owner-authorised fictional settings; supplied aircraft remain separate assets.
-// Drawings describe asset context, never inspection findings.
-export const skyISectorVisuals = [
-  { id: "power", image: "/images/skyi/sectors/power-20261014.png", alt: "Illustrative boiler hall with furnace walls, boiler tubes and elevated ductwork", setting: "Boiler hall", detail: "Furnace walls / ducting", drone: "/images/elios_3.png", kind: "boiler", position: "58% 48%" },
-  { id: "mining", image: "/images/skyi/sectors/mining-20261014.png", alt: "Illustrative mine processing silo, conveyor tower and steel access structure", setting: "Processing structures", detail: "Silos / elevated access", drone: "/images/external-drone.png", kind: "silo", position: "60% 45%" },
-  { id: "petroleum", image: "/images/skyi/sectors/petroleum-20261014.png", alt: "Illustrative storage tank with welded steel surfaces and external access stairs", setting: "Storage tank", detail: "Tank shell / access systems", drone: "/images/external-drone.png", kind: "tank", position: "62% 48%" },
-  { id: "construction", image: "/images/skyi/sectors/construction-20261014.png", alt: "Illustrative building frame with concrete, steel connections and unfinished roof edges", setting: "Building structure", detail: "Connections / roof edges", drone: "/images/external-drone.png", kind: "frame", position: "58% 45%" },
-  { id: "facilities", image: "/images/skyi/sectors/facilities-20261014.png", alt: "Illustrative building exterior with glazing, roof equipment and a maintenance walkway", setting: "Building exterior", detail: "Glazing / roof surfaces", drone: "/images/window-washing.png", kind: "building", position: "60% 45%" },
-  { id: "municipal", image: "/images/skyi/sectors/municipal-20261014.png", alt: "Illustrative water reservoir, elevated water tower and exterior access stairs", setting: "Water infrastructure", detail: "Reservoirs / towers", drone: "/images/external-drone.png", kind: "tower", position: "62% 48%" },
-] as const;
+export const sectorsHref = "/sectors/";
 
-export type SkyISectorVisual = (typeof skyISectorVisuals)[number];
+// Application examples from the supplied company profile and the official
+// drone-inspection inventory. See docs/research/findings.md for scope and sources.
+export const skyISectors = {
+  title: "Industrial Drone Inspections by Sector | Sky I",
+  description: "Explore Sky I drone inspections for power generation, mining and petroleum assets in South Africa, and what to confirm about site isolation before a flight.",
+  industries: [
+    {
+      id: "power-generation",
+      number: "01",
+      title: "Power generation",
+      label: "Boilers, ducting & stacks",
+      description: "During a planned outage, a visual flight can document agreed areas of furnace walls, burner banks and back-pass ducting. Exterior views can give the maintenance team a closer look at elevated surfaces on stacks and cooling towers.",
+      brief: "Share the unit, the areas you need to see and the available outage window.",
+      image: {
+        src: "/images/skyi/sectors/power-20261014.png",
+        alt: "Boiler hall with tall tube banks and elevated ductwork",
+        caption: "Boiler hall",
+        position: "50% 50%",
+      },
+      services: [
+        { href: internalInspectionHref, label: "Internal inspections" },
+        { href: externalInspectionHref, label: "External inspections" },
+      ],
+    },
+    {
+      id: "mining",
+      number: "02",
+      title: "Mining",
+      label: "Silos, shafts & processing structures",
+      description: "Inside a silo or access shaft, footage can show visible build-up or wear in agreed areas. Outside, aerial views can place elevated steelwork and conveyor structures in context for the maintenance team.",
+      brief: "Identify the part of the plant, the areas of concern and any restrictions around operating equipment.",
+      image: {
+        src: "/images/skyi/sectors/mining-20261014.png",
+        alt: "Mine processing silo beside a conveyor tower and steel access structure",
+        caption: "Mine processing plant",
+        position: "60% 45%",
+      },
+      services: [
+        { href: internalInspectionHref, label: "Internal inspections" },
+        { href: externalInspectionHref, label: "External inspections" },
+      ],
+    },
+    {
+      id: "petroleum",
+      number: "03",
+      title: "Petroleum",
+      label: "Storage tanks & flare stacks",
+      description: "External footage can put close views of tank shells, roof fittings and flare structures in context. For a prepared tank, an internal visual inspection can document agreed surfaces and details where site conditions permit a flight.",
+      brief: "Share the tank type, current or previous contents, target surfaces and site restrictions.",
+      image: {
+        src: "/images/skyi/sectors/petroleum-20261014.png",
+        alt: "Industrial storage tanks with external access stairs and roof rails",
+        caption: "Bulk storage terminal",
+        position: "62% 48%",
+      },
+      services: [
+        { href: externalInspectionHref, label: "External inspections" },
+        { href: internalInspectionHref, label: "Internal inspections" },
+      ],
+    },
+  ],
+  isolation: {
+    id: "isolation",
+    number: "04",
+    title: "Isolation",
+    label: "Before the flight",
+    description: "Isolation is part of preparing an asset for inspection. The site’s authorised team determines and verifies the required isolation. Sky I uses the confirmed site conditions to assess whether a drone inspection is suitable.",
+    discussion: [
+      { title: "Asset and operating status", description: "Which equipment is in scope, and what nearby systems remain in operation?" },
+      { title: "Site requirements", description: "What isolation, permits and atmosphere checks does the site require?" },
+      { title: "Handover and changes", description: "Who confirms readiness, and how will the flight team be told if conditions change?" },
+    ],
+  },
+} as const;
+
+export type SkyIIndustry = (typeof skyISectors.industries)[number];

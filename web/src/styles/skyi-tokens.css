@@ -1,4 +1,6 @@
 /* ===== Sky I: Skyriders family palette, existing self-hosted fonts ===== */
+/* Keep actions above adjacent entering copy when focus settles their opacity. */
+.sky-i-foundation [data-skyi-reveal="contact-fade"] { isolation:isolate; }
 .sky-i-foundation {
   --void: #111b20;
   --graphite: #111b20;
@@ -11,6 +13,7 @@
   --focus: #d8af7b;
   --danger: #ff4d5e;
   --gutter: clamp(20px, 5vw, 80px);
+  --content-width: min(calc(100% - 2 * var(--gutter)), 1440px);
   --sky-display: var(--font-cormorant), Georgia, serif;
   --sky-body: var(--font-jost), Arial, sans-serif;
   --sky-mono: var(--font-jost), Arial, sans-serif;

@@ -1,0 +1,345 @@
+{
+  "origin": "http://localhost:3016",
+  "routes": [
+    "/",
+    "/home/",
+    "/about/",
+    "/services/internal-inspections/",
+    "/services/external-inspections/",
+    "/services/window-washing/"
+  ],
+  "linkChecks": 62,
+  "records": [
+    {
+      "route": "/",
+      "href": "/favicon.ico?favicon.2vob68tjqpejf.ico",
+      "status": 200
+    },
+    {
+      "route": "/",
+      "href": "/home/",
+      "status": 200
+    },
+    {
+      "route": "/home/",
+      "href": "/favicon.ico?favicon.2vob68tjqpejf.ico",
+      "status": 200
+    },
+    {
+      "route": "/home/",
+      "href": "/",
+      "status": 200
+    },
+    {
+      "route": "/home/",
+      "href": "/about/",
+      "status": 200
+    },
+    {
+      "route": "/home/",
+      "href": "/services/internal-inspections/",
+      "status": 200
+    },
+    {
+      "route": "/home/",
+      "href": "/services/external-inspections/",
+      "status": 200
+    },
+    {
+      "route": "/home/",
+      "href": "/services/window-washing/",
+      "status": 200
+    },
+    {
+      "route": "/about/",
+      "href": "/favicon.ico?favicon.2vob68tjqpejf.ico",
+      "status": 200
+    },
+    {
+      "route": "/about/",
+      "href": "/",
+      "status": 200
+    },
+    {
+      "route": "/about/",
+      "href": "/home/#opening",
+      "status": 200
+    },
+    {
+      "route": "/about/",
+      "href": "/about/",
+      "status": 200
+    },
+    {
+      "route": "/about/",
+      "href": "/services/internal-inspections/",
+      "status": 200
+    },
+    {
+      "route": "/about/",
+      "href": "/services/external-inspections/",
+      "status": 200
+    },
+    {
+      "route": "/about/",
+      "href": "/services/window-washing/",
+      "status": 200
+    },
+    {
+      "route": "/about/",
+      "href": "/home/#services",
+      "status": 200
+    },
+    {
+      "route": "/about/",
+      "href": "/home/#industries",
+      "status": 200
+    },
+    {
+      "route": "/about/",
+      "href": "/home/#safety",
+      "status": 200
+    },
+    {
+      "route": "/about/",
+      "href": "/home/#contact",
+      "status": 200
+    },
+    {
+      "route": "/about/",
+      "href": "/home/#enquiry-privacy",
+      "status": 200
+    },
+    {
+      "route": "/services/internal-inspections/",
+      "href": "/favicon.ico?favicon.2vob68tjqpejf.ico",
+      "status": 200
+    },
+    {
+      "route": "/services/internal-inspections/",
+      "href": "/",
+      "status": 200
+    },
+    {
+      "route": "/services/internal-inspections/",
+      "href": "/home/#opening",
+      "status": 200
+    },
+    {
+      "route": "/services/internal-inspections/",
+      "href": "/about/",
+      "status": 200
+    },
+    {
+      "route": "/services/internal-inspections/",
+      "href": "/services/internal-inspections/",
+      "status": 200
+    },
+    {
+      "route": "/services/internal-inspections/",
+      "href": "/services/external-inspections/",
+      "status": 200
+    },
+    {
+      "route": "/services/internal-inspections/",
+      "href": "/services/window-washing/",
+      "status": 200
+    },
+    {
+      "route": "/services/internal-inspections/",
+      "href": "/home/#services",
+      "status": 200
+    },
+    {
+      "route": "/services/internal-inspections/",
+      "href": "/home/#industries",
+      "status": 200
+    },
+    {
+      "route": "/services/internal-inspections/",
+      "href": "/home/#safety",
+      "status": 200
+    },
+    {
+      "route": "/services/internal-inspections/",
+      "href": "/home/#contact",
+      "status": 200
+    },
+    {
+      "route": "/services/internal-inspections/",
+      "href": "/home/",
+      "status": 200
+    },
+    {
+      "route": "/services/internal-inspections/",
+      "href": "/home/?service=internal-inspections#contact",
+      "status": 200
+    },
+    {
+      "route": "/services/internal-inspections/",
+      "href": "/home/#enquiry-privacy",
+      "status": 200
+    },
+    {
+      "route": "/services/external-inspections/",
+      "href": "/favicon.ico?favicon.2vob68tjqpejf.ico",
+      "status": 200
+    },
+    {
+      "route": "/services/external-inspections/",
+      "href": "/",
+      "status": 200
+    },
+    {
+      "route": "/services/external-inspections/",
+      "href": "/home/#opening",
+      "status": 200
+    },
+    {
+      "route": "/services/external-inspections/",
+      "href": "/about/",
+      "status": 200
+    },
+    {
+      "route": "/services/external-inspections/",
+      "href": "/services/internal-inspections/",
+      "status": 200
+    },
+    {
+      "route": "/services/external-inspections/",
+      "href": "/services/external-inspections/",
+      "status": 200
+    },
+    {
+      "route": "/services/external-inspections/",
+      "href": "/services/window-washing/",
+      "status": 200
+    },
+    {
+      "route": "/services/external-inspections/",
+      "href": "/home/#services",
+      "status": 200
+    },
+    {
+      "route": "/services/external-inspections/",
+      "href": "/home/#industries",
+      "status": 200
+    },
+    {
+      "route": "/services/external-inspections/",
+      "href": "/home/#safety",
+      "status": 200
+    },
+    {
+      "route": "/services/external-inspections/",
+      "href": "/home/#contact",
+      "status": 200
+    },
+    {
+      "route": "/services/external-inspections/",
+      "href": "/home/",
+      "status": 200
+    },
+    {
+      "route": "/services/external-inspections/",
+      "href": "/home/?service=external-inspections#contact",
+      "status": 200
+    },
+    {
+      "route": "/services/external-inspections/",
+      "href": "/home/#enquiry-privacy",
+      "status": 200
+    },
+    {
+      "route": "/services/window-washing/",
+      "href": "/favicon.ico?favicon.2vob68tjqpejf.ico",
+      "status": 200
+    },
+    {
+      "route": "/services/window-washing/",
+      "href": "/",
+      "status": 200
+    },
+    {
+      "route": "/services/window-washing/",
+      "href": "/home/#opening",
+      "status": 200
+    },
+    {
+      "route": "/services/window-washing/",
+      "href": "/about/",
+      "status": 200
+    },
+    {
+      "route": "/services/window-washing/",
+      "href": "/services/internal-inspections/",
+      "status": 200
+    },
+    {
+      "route": "/services/window-washing/",
+      "href": "/services/external-inspections/",
+      "status": 200
+    },
+    {
+      "route": "/services/window-washing/",
+      "href": "/services/window-washing/",
+      "status": 200
+    },
+    {
+      "route": "/services/window-washing/",
+      "href": "/home/#services",
+      "status": 200
+    },
+    {
+      "route": "/services/window-washing/",
+      "href": "/home/#industries",
+      "status": 200
+    },
+    {
+      "route": "/services/window-washing/",
+      "href": "/home/#safety",
+      "status": 200
+    },
+    {
+      "route": "/services/window-washing/",
+      "href": "/home/#contact",
+      "status": 200
+    },
+    {
+      "route": "/services/window-washing/",
+      "href": "/home/",
+      "status": 200
+    },
+    {
+      "route": "/services/window-washing/",
+      "href": "/home/?service=window-washing#contact",
+      "status": 200
+    },
+    {
+      "route": "/services/window-washing/",
+      "href": "/home/#enquiry-privacy",
+      "status": 200
+    }
+  ],
+  "media": [
+    {
+      "path": "/services/window-washing/opengraph-image",
+      "status": 200,
+      "type": "image/png",
+      "bytes": 227452
+    },
+    {
+      "path": "/_next/image?url=%2Fimages%2Fwindow-washing.png&w=1080&q=90",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": 151786
+    },
+    {
+      "path": "/_next/image?url=%2Fimages%2Fskyi%2Fwindow-washing-cinematic-20261006.webp&w=1920&q=90",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": 274822
+    }
+  ],
+  "staticChecks": "SSR headings, native form, three selects, five FAQs, illustration caption, public canonical/schema, home link, sitemap, no localhost/restricted clients"
+}

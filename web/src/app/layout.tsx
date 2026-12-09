@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import localFont from "next/font/local";
-import { getSiteBrand, getSiteUrl } from "@/config/brands";
+import { getSiteUrl } from "@/config/brands";
+import { skyISite } from "@/config/site";
 import "./globals.css";
 import { BrandEntry } from "@/components/prelanding/BrandEntry";
 
@@ -8,12 +9,10 @@ const jost = localFont({ src: "../fonts/jost.woff2", variable: "--font-jost", di
 const cormorant = localFont({ src: "../fonts/cormorant.woff2", variable: "--font-cormorant", display: "swap", weight: "300 700" });
 
 export function generateMetadata(): Metadata {
-  const site = getSiteBrand();
   return {
-    metadataBase: getSiteUrl(site.id),
-    title: `${site.name} | Critical reach. Advanced inspection.`,
-    description: `Critical reach. Advanced inspection. ${site.description}`,
-    alternates: { canonical: "/" },
+    metadataBase: getSiteUrl("skyi"),
+    title: "Page not found | Sky I",
+    ...(skyISite.searchVerification ? { verification: { google: skyISite.searchVerification } } : {}),
   };
 }
 
@@ -24,7 +23,6 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
       suppressHydrationWarning
       className={`${jost.variable} ${cormorant.variable}`}
     >
-      <head><script dangerouslySetInnerHTML={{ __html: "try{if(location.pathname.replace(/\\/$/,'')==='/home'&&!matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.dataset.heroPending='true';const e=new URLSearchParams(location.search).get('_entry');if(e==='skyriders'||e==='skyi')document.documentElement.dataset.brandEntry=e}}catch{}" }} /></head>
       <body suppressHydrationWarning>{children}<BrandEntry /></body>
     </html>
   );

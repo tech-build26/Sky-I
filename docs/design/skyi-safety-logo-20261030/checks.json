@@ -1,0 +1,74 @@
+[
+  {
+    "background": "rgb(255, 255, 255)",
+    "height": 76,
+    "href": "/",
+    "image": "/_next/image/?url=%2Fimages%2Fsky-i-logo-20261005.png&w=3840&q=75",
+    "overflow": false,
+    "padding": "6px",
+    "radius": "50%",
+    "url": "/about/",
+    "viewport": 1440,
+    "width": 76
+  },
+  {
+    "background": "rgb(255, 255, 255)",
+    "height": 76,
+    "href": "/",
+    "image": "/_next/image/?url=%2Fimages%2Fsky-i-logo-20261005.png&w=3840&q=75",
+    "overflow": false,
+    "padding": "6px",
+    "radius": "50%",
+    "url": "/safety/",
+    "viewport": 1440,
+    "width": 76
+  },
+  {
+    "background": "rgb(255, 255, 255)",
+    "height": 64,
+    "href": "/",
+    "image": "/_next/image/?url=%2Fimages%2Fsky-i-logo-20261005.png&w=3840&q=75",
+    "overflow": false,
+    "padding": "5px",
+    "radius": "50%",
+    "url": "/about/",
+    "viewport": 430,
+    "width": 64
+  },
+  {
+    "background": "rgb(255, 255, 255)",
+    "height": 64,
+    "href": "/",
+    "image": "/_next/image/?url=%2Fimages%2Fsky-i-logo-20261005.png&w=3840&q=75",
+    "overflow": false,
+    "padding": "5px",
+    "radius": "50%",
+    "url": "/safety/",
+    "viewport": 430,
+    "width": 64
+  },
+  {
+    "background": "rgb(255, 255, 255)",
+    "height": 56,
+    "href": "/",
+    "image": "/_next/image/?url=%2Fimages%2Fsky-i-logo-20261005.png&w=3840&q=75",
+    "overflow": false,
+    "padding": "5px",
+    "radius": "50%",
+    "url": "/safety/",
+    "viewport": 320,
+    "width": 56
+  },
+  {
+    "background": "rgb(255, 255, 255)",
+    "height": 64,
+    "href": "/",
+    "image": "/_next/image/?url=%2Fimages%2Fsky-i-logo-20261005.png&w=3840&q=75",
+    "overflow": false,
+    "padding": "5px",
+    "radius": "50%",
+    "url": "/safety/",
+    "viewport": 844,
+    "width": 64
+  }
+]

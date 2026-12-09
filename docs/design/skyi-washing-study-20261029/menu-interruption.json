@@ -1,0 +1,83 @@
+{
+  "before": {
+    "drawings": [
+      {
+        "opacity": "1",
+        "role": "washing-right",
+        "transform": "none"
+      },
+      {
+        "opacity": "0.562054",
+        "role": "washing-left",
+        "transform": "matrix(1, 0, 0, 1, -28.0285, 0)"
+      },
+      {
+        "opacity": "0.419341",
+        "role": "washing-study",
+        "transform": "matrix3d(0.955462, 0, 0.13648, -7.92481e-05, 0, 0.96516, 0, 0, -0.141406, 0, 0.989952, -0.000574824, 0, 17.4198, 0, 1)"
+      },
+      {
+        "opacity": "0.378967",
+        "role": "washing-study",
+        "transform": "matrix3d(0.951675, 0, 0.145532, -9.03804e-05, 0, 0.962738, 0, 0, -0.151165, 0, 0.988509, -0.000613896, 0, 18.631, 0, 1)"
+      },
+      {
+        "opacity": "0.0394218",
+        "role": "washing-trace",
+        "transform": "none"
+      },
+      {
+        "opacity": "0",
+        "role": "washing-rise",
+        "transform": "matrix(1, 0, 0, 1, 0, 55)"
+      },
+      {
+        "opacity": "0.378967",
+        "role": "washing-rise",
+        "transform": "matrix(1, 0, 0, 1, 0, 34.1568)"
+      }
+    ],
+    "menu": "true"
+  },
+  "after": {
+    "drawings": [
+      {
+        "opacity": "1",
+        "role": "washing-right",
+        "transform": "none"
+      },
+      {
+        "opacity": "0.562054",
+        "role": "washing-left",
+        "transform": "matrix(1, 0, 0, 1, -28.0285, 0)"
+      },
+      {
+        "opacity": "0.419341",
+        "role": "washing-study",
+        "transform": "matrix3d(0.955462, 0, 0.13648, -7.92481e-05, 0, 0.96516, 0, 0, -0.141406, 0, 0.989952, -0.000574824, 0, 17.4198, 0, 1)"
+      },
+      {
+        "opacity": "0.378967",
+        "role": "washing-study",
+        "transform": "matrix3d(0.951675, 0, 0.145532, -9.03804e-05, 0, 0.962738, 0, 0, -0.151165, 0, 0.988509, -0.000613896, 0, 18.631, 0, 1)"
+      },
+      {
+        "opacity": "0.0394218",
+        "role": "washing-trace",
+        "transform": "none"
+      },
+      {
+        "opacity": "0",
+        "role": "washing-rise",
+        "transform": "matrix(1, 0, 0, 1, 0, 55)"
+      },
+      {
+        "opacity": "0.378967",
+        "role": "washing-rise",
+        "transform": "matrix(1, 0, 0, 1, 0, 34.1568)"
+      }
+    ],
+    "menu": "true"
+  },
+  "pausedUnchanged": true
+}

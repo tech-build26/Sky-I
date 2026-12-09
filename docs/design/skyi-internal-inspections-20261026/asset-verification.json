@@ -1,0 +1,27 @@
+{
+  "assets": [
+    {
+      "path": "web/public/images/skyi/internal-tank-illustration-20261026.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 2512917,
+      "sha256": "eee024be42d0573e977f66ae71cd160ab70e523cefd83cb49457df7bd5380add"
+    },
+    {
+      "path": "web/public/images/skyi/internal-boiler-illustration-20261026.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 2723839,
+      "sha256": "5b910d412372830e90c4f07a11dc5f6093dfd1cf11fee9300c2f787ff2389396"
+    },
+    {
+      "path": "web/public/images/skyi/internal-duct-illustration-20261026.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 2535019,
+      "sha256": "24ae43488e81ba99df94a74775c099832f61e644984a2af0d77b4bf3566d5fc8"
+    }
+  ],
+  "originalEliosPreserved": true,
+  "originalEliosSha256": "73dd954eb18461d33e4e8412f61e87237e95b822dec57691f12352eebdc15ead"
+}

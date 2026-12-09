@@ -2,8 +2,12 @@
 
 import { useEffect, useRef } from "react";
 import Image from "next/image";
+import { SkyIRouteLink } from "./SkyIRouteLink";
+import { internalInspectionHref } from "@/content/skyi-internal-inspections";
+import { internalFootageHref } from "@/content/skyi-inspection-films";
+import { externalInspectionHref } from "@/content/skyi-external-inspections";
 import type { CSSProperties } from "react";
-import { ArrowUpRight, Plus } from "lucide-react";
+import { ArrowUpRight, Play } from "lucide-react";
 import { skyIServicePreview } from "@/content/skyi-service-preview";
 import { skyIFieldPhotography } from "@/content/skyi-field-photography";
 import { SkyISketchFrame } from "./SkyISketchFrame";
@@ -127,27 +131,11 @@ export function SkyIServices() {
                 <p className={styles.description}>{service.body}</p>
                 <ul className={styles.scope} aria-label="Inspection applications">{service.areas.map(area => <li key={area}>{area}</li>)}</ul>
                 <p className={styles.evidence}><span>Evidence to agree</span>Photographs or video of the areas in scope, with the coverage and handover format agreed before inspection.</p>
-                <a href="#contact" className={styles.action}>Discuss your inspection <ArrowUpRight aria-hidden="true" size={21} strokeWidth={1.3} /></a>
+                {service.id === "internal-inspections" && <a href={internalFootageHref} className={styles.watch}><Play size={15} aria-hidden="true" />Watch an internal inspection<span aria-hidden="true">0:50</span></a>}
+                {service.id === "internal-inspections" ? <SkyIRouteLink href={internalInspectionHref} className={styles.action}>Explore internal inspections <ArrowUpRight aria-hidden="true" size={21} strokeWidth={1.3} /></SkyIRouteLink> : service.id === "external-inspections" || service.id === "buildings-and-roofs" ? <SkyIRouteLink href={externalInspectionHref} className={styles.action}>Explore external inspections <ArrowUpRight aria-hidden="true" size={21} strokeWidth={1.3} /></SkyIRouteLink> : <a href="/contact/" className={styles.action}>Discuss your inspection <ArrowUpRight aria-hidden="true" size={21} strokeWidth={1.3} /></a>}
               </div>
             </div>
           </details>)}
-        </div>
-      </div>
-      <div className={styles.closing}>
-        <div className={styles.invitation}>
-          <p className={styles.eyebrow}>The starting point</p>
-          <p className={styles.closingTitle}>Tell us the asset.<br /><em>Tell us what you need to understand.</em></p>
-          <a className={styles.action} href="#contact">Discuss your inspection <ArrowUpRight aria-hidden="true" size={20} /></a>
-        </div>
-        <div className={styles.faq} aria-label="Inspection questions">
-          <p className={styles.eyebrow}>Before your inspection</p>
-          <details><summary><span>Can we inspect while the plant is operating?</span><Plus aria-hidden="true" size={18} /></summary><p>It depends on the asset, operating conditions and access requirements. Discuss these with the team before agreeing an inspection window.</p></details>
-          <details><summary><span>Is thermal imagery included?</span><Plus aria-hidden="true" size={18} /></summary><p>No standard thermal scope is assumed. Discuss the question you need answered; equipment availability, conditions and suitability must be agreed for that brief.</p></details>
-          <details id="window-washing" className={styles.cleaning}>
-            <summary><span>Looking for window washing?</span><Plus aria-hidden="true" size={18} /></summary>
-            <p>Share the glazing, building height and cleaning requirement so we can discuss site conditions and access.</p>
-            <a className={styles.action} href="#contact">Discuss your building <ArrowUpRight aria-hidden="true" size={20} /></a>
-          </details>
         </div>
       </div>
     </div>

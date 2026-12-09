@@ -4,7 +4,6 @@ import { brands, homeHref, type BrandId } from "@/config/brands";
 import { choices } from "@/content/prelanding";
 import { SocialRail } from "../ui/social-rail";
 import { IndustryStrip } from "./IndustryStrip";
-import { RotatingIntro } from "./RotatingIntro";
 import { SubjectInteractions } from "./SubjectInteractions";
 
 function BrandMark({ brand }: { brand: BrandId }) {
@@ -17,7 +16,7 @@ function BrandMark({ brand }: { brand: BrandId }) {
       width={company.logoWidth}
       height={company.logoHeight}
       sizes={brand === "skyriders" ? "(max-width: 800px) 105px, 164px" : "(max-width: 800px) 88px, 137px"}
-      priority
+      loading="eager"
     />
   );
 }
@@ -26,6 +25,7 @@ export function Prelanding({ site }: { site: BrandId }) {
   const order: BrandId[] = site === "skyriders" ? ["skyriders", "skyi"] : ["skyi", "skyriders"];
   return (
     <main className={`prelanding prelanding--${site}`}>
+      <h1 className="sr-only">Sky I and Skyriders industrial drone inspection and rope access</h1>
       <div className="scene-backdrop" aria-hidden="true" />
       <header className="brandbar" aria-label="Company sites">
         {order.map((brand) => (
@@ -36,7 +36,6 @@ export function Prelanding({ site }: { site: BrandId }) {
       </header>
       <span className="vertical-label" aria-hidden="true">{brands[site].verticalLabel}</span>
       <SocialRail />
-      <RotatingIntro />
       <nav className="choices" aria-label="Choose a company">
         {order.map((brand) => {
           const company = brands[brand];
@@ -51,7 +50,7 @@ export function Prelanding({ site }: { site: BrandId }) {
                   width={brand === "skyriders" ? 1122 : 1600}
                   height={brand === "skyriders" ? 1402 : 1000}
                   sizes={brand === "skyriders" ? "(max-width: 800px) 300px, 35vw" : "(max-width: 800px) 420px, 45vw"}
-                  priority
+                  loading="eager"
                 />
               </span>
               <span className="destination-caption">

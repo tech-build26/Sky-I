@@ -2,6 +2,12 @@
 
 These rules apply throughout the Ropeaccess / Skyriders and Sky I project.
 
+## 5 November local port override
+
+Owner now requires this Sky I application at `http://localhost:3000/`. Both `npm run dev` and `npm run start` use port 3000. This supersedes older Sky I port 3006 references below and in historical review records. The ignored development environment points Sky I to 3000 and Skyriders to its public root `https://ropeaccess.co.za/` so sister links cannot loop back to Sky I. Do not change the sister repository or assign it another local port without an explicit request.
+
+The 6 November production review updates this workspace to Next.js and eslint-config-next 16.4.5 to resolve published security advisories against the previous baseline. The independent Skyriders repository is outside this change.
+
 ## Response style and token conservation
 
 Strictly conserve tokens and deliver only high-signal responses.

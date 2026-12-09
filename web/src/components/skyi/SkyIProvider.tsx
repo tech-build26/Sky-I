@@ -9,7 +9,7 @@ import styles from "./SkyI.module.css";
 const MotionContext = createContext<{ paused: boolean; menuOpen: boolean; setMenuOpen: (value: boolean) => void }>({ paused: false, menuOpen: false, setMenuOpen: () => {} });
 export const useSkyIMotion = () => useContext(MotionContext);
 
-export function SkyIProvider({ children, className }: { children: React.ReactNode; className: string }) {
+export function SkyIProvider({ children, className, nativeScroll = false }: { children: React.ReactNode; className: string; nativeScroll?: boolean }) {
   const reduced = useReducedMotion();
   const ready = useClientReady();
   const [menuOpen, setMenuOpen] = useState(false);
@@ -18,7 +18,7 @@ export function SkyIProvider({ children, className }: { children: React.ReactNod
 
   // ===== GSAP / Lenis lifecycle, scoped to Sky I home =====
   useEffect(() => {
-    if (reduced || menuOpen) return;
+    if (nativeScroll || reduced || menuOpen) return;
     let disposed = false;
     let cleanup = () => {};
     void Promise.all([import("gsap"), import("gsap/ScrollTrigger"), import("lenis")]).then(([{ gsap }, { ScrollTrigger }, { default: Lenis }]) => {
@@ -47,7 +47,7 @@ export function SkyIProvider({ children, className }: { children: React.ReactNod
       };
     }).catch(() => { /* Native scrolling remains available if the optional runtime fails. */ });
     return () => { disposed = true; cleanup(); };
-  }, [reduced, menuOpen]);
+  }, [nativeScroll, reduced, menuOpen]);
 
   // ===== Fine-pointer cursor and magnetic controls =====
   useEffect(() => {

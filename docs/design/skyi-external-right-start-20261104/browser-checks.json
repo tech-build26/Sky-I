@@ -1,0 +1,85 @@
+{
+  "records": [
+    {
+      "flight": "flying",
+      "heading": {
+        "bottom": 456.8125,
+        "height": 219.71875,
+        "left": 63.359375,
+        "right": 843.234375,
+        "top": 237.09375,
+        "width": 779.875,
+        "x": 63.359375,
+        "y": 237.09375
+      },
+      "height": 900,
+      "overflow": 0,
+      "slot": {
+        "bottom": 547.75,
+        "height": 277.75,
+        "left": 842.59375,
+        "right": 1320.984375,
+        "top": 270,
+        "width": 478.390625,
+        "x": 842.59375,
+        "y": 270
+      },
+      "view": "1440 opening",
+      "width": 1440
+    },
+    {
+      "flight": "flying",
+      "scroll": 693,
+      "view": "1440 asset handoff"
+    },
+    {
+      "height": 768,
+      "overflow": 0,
+      "slot": {
+        "bottom": 453.53125,
+        "height": 133.53125,
+        "left": 675,
+        "right": 905,
+        "top": 320,
+        "width": 230,
+        "x": 675,
+        "y": 320
+      },
+      "view": "1024 opening",
+      "width": 1024
+    },
+    {
+      "height": 932,
+      "overflow": 0,
+      "slot": {
+        "bottom": 572.140625,
+        "height": 215.96875,
+        "left": 21.5,
+        "right": 393.5,
+        "top": 356.171875,
+        "width": 372,
+        "x": 21.5,
+        "y": 356.171875
+      },
+      "view": "430 opening",
+      "width": 430
+    },
+    {
+      "height": 1024,
+      "overflow": 0,
+      "slot": {
+        "bottom": 453.53125,
+        "height": 133.53125,
+        "left": 495,
+        "right": 725,
+        "top": 320,
+        "width": 230,
+        "x": 495,
+        "y": 320
+      },
+      "view": "768 opening",
+      "width": 768
+    }
+  ],
+  "limits": "Desktop viewport review; no physical-device, OS reduced-motion or script-disabled emulation in this CSS-only pass. The static image shares the right-side slot; flight lifecycle code is unchanged."
+}

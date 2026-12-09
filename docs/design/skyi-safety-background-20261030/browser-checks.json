@@ -1,0 +1,45 @@
+{
+  "desktop": {
+    "height": 701.375,
+    "imageLoaded": true,
+    "overflow": false,
+    "paragraphRemoved": true,
+    "scrollY": 3712,
+    "viewport": 1440,
+    "width": 1281,
+    "x": 72,
+    "y": 3736.421875
+  },
+  "phone": {
+    "ctaHeight": 95,
+    "height": 898,
+    "imageLoaded": true,
+    "overflow": false,
+    "paragraphRemoved": true,
+    "scrollY": 5081,
+    "viewport": 430,
+    "width": 372,
+    "x": 21.5,
+    "y": 4776.078125
+  },
+  "additionalBackgroundSizesBeforeParagraphRemoval": [
+    {
+      "ctaHeight": 95,
+      "headingsFit": true,
+      "height": 720,
+      "imageLoaded": true,
+      "overflow": false,
+      "width": 320
+    },
+    {
+      "ctaHeight": 85,
+      "headingsFit": true,
+      "height": 390,
+      "imageLoaded": true,
+      "overflow": false,
+      "width": 844
+    }
+  ],
+  "contact": "Navigation-awaited pointer activation verified http://localhost:3006/contact/#contact; Back returned to Safety.",
+  "limits": "In-app Chromium. Desktop/430px observations refreshed after paragraph removal. Reduced/no-JavaScript/hidden/menu/offscreen/failed-media source-reviewed, not live-emulated."
+}

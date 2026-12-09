@@ -1,0 +1,4446 @@
+{
+  "layouts": [
+    {
+      "viewport": [
+        320,
+        740
+      ],
+      "samples": 6,
+      "allVisible": true,
+      "allNoOverflow": true,
+      "transit": [
+        {
+          "scroll": 314,
+          "x": 237,
+          "y": 437,
+          "w": 60
+        },
+        {
+          "scroll": 627,
+          "x": 235,
+          "y": 415,
+          "w": 59
+        },
+        {
+          "scroll": 941,
+          "x": 236,
+          "y": 313,
+          "w": 56
+        },
+        {
+          "scroll": 627,
+          "x": 238,
+          "y": 416,
+          "w": 59
+        }
+      ]
+    },
+    {
+      "viewport": [
+        768,
+        1024
+      ],
+      "samples": 6,
+      "allVisible": true,
+      "allNoOverflow": true,
+      "transit": [
+        {
+          "scroll": 199,
+          "x": 660,
+          "y": 414,
+          "w": 81
+        },
+        {
+          "scroll": 397,
+          "x": 658,
+          "y": 392,
+          "w": 79
+        },
+        {
+          "scroll": 596,
+          "x": 659,
+          "y": 373,
+          "w": 77
+        },
+        {
+          "scroll": 397,
+          "x": 666,
+          "y": 389,
+          "w": 79
+        }
+      ]
+    },
+    {
+      "viewport": [
+        1200,
+        500
+      ],
+      "samples": 6,
+      "allVisible": true,
+      "allNoOverflow": true,
+      "transit": [
+        {
+          "scroll": 164,
+          "x": 684,
+          "y": 142,
+          "w": 261
+        },
+        {
+          "scroll": 327,
+          "x": 487,
+          "y": 121,
+          "w": 264
+        },
+        {
+          "scroll": 491,
+          "x": 273,
+          "y": 129,
+          "w": 268
+        },
+        {
+          "scroll": 327,
+          "x": 499,
+          "y": 120,
+          "w": 264
+        }
+      ]
+    },
+    {
+      "viewport": [
+        1200,
+        900
+      ],
+      "samples": 6,
+      "allVisible": true,
+      "allNoOverflow": true,
+      "transit": [
+        {
+          "scroll": 109,
+          "x": 633,
+          "y": 212,
+          "w": 296
+        },
+        {
+          "scroll": 217,
+          "x": 429,
+          "y": 231,
+          "w": 317
+        },
+        {
+          "scroll": 326,
+          "x": 230,
+          "y": 281,
+          "w": 329
+        },
+        {
+          "scroll": 217,
+          "x": 439,
+          "y": 227,
+          "w": 317
+        }
+      ]
+    },
+    {
+      "viewport": [
+        960,
+        720
+      ],
+      "samples": 6,
+      "allVisible": true,
+      "allNoOverflow": true
+    },
+    {
+      "viewport": [
+        1920,
+        1080
+      ],
+      "samples": 6,
+      "allVisible": true,
+      "allNoOverflow": true
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "samples": 6,
+      "allVisible": true,
+      "allNoOverflow": true
+    }
+  ],
+  "allNativeScrollSamples": [
+    {
+      "clientWidth": 375,
+      "dock": "opening",
+      "documentWidth": 375,
+      "globeStates": [
+        {
+          "motion": "running",
+          "near": "near"
+        },
+        {
+          "motion": "paused",
+          "near": "away"
+        }
+      ],
+      "hover": "running",
+      "phase": "docked",
+      "rect": {
+        "h": 228.876708984375,
+        "w": 271.07293701171875,
+        "x": 51.96354675292969,
+        "y": 494.182861328125
+      },
+      "scroll": 0,
+      "state": "settled",
+      "targets": [
+        {
+          "time": 144.42374999999993
+        },
+        {
+          "time": 1205.3546875
+        }
+      ],
+      "viewport": [
+        390,
+        844
+      ],
+      "visibility": "visible"
+    },
+    {
+      "clientWidth": 375,
+      "dock": "opening",
+      "documentWidth": 375,
+      "globeStates": [
+        {
+          "motion": "paused",
+          "near": "away"
+        },
+        {
+          "motion": "paused",
+          "near": "away"
+        }
+      ],
+      "hover": "running",
+      "phase": "travelling",
+      "rect": {
+        "h": 56.5159912109375,
+        "w": 66.32467651367188,
+        "x": 300.4510498046875,
+        "y": 517.9759521484375
+      },
+      "scroll": 421,
+      "state": "settled",
+      "targets": [
+        {
+          "time": 144.42374999999993
+        },
+        {
+          "time": 1205.3546875
+        }
+      ],
+      "viewport": [
+        390,
+        844
+      ],
+      "visibility": "visible"
+    },
+    {
+      "clientWidth": 375,
+      "dock": "opening",
+      "documentWidth": 375,
+      "globeStates": [
+        {
+          "motion": "paused",
+          "near": "away"
+        },
+        {
+          "motion": "paused",
+          "near": "away"
+        }
+      ],
+      "hover": "running",
+      "phase": "travelling",
+      "rect": {
+        "h": 55.641693115234375,
+        "w": 65.61386108398438,
+        "x": 297.5440368652344,
+        "y": 470.2978820800781
+      },
+      "scroll": 603,
+      "state": "settled",
+      "targets": [
+        {
+          "time": 144.42374999999993
+        },
+        {
+          "time": 1205.3546875
+        }
+      ],
+      "viewport": [
+        390,
+        844
+      ],
+      "visibility": "visible"
+    },
+    {
+      "clientWidth": 375,
+      "dock": "inside-the-asset",
+      "documentWidth": 375,
+      "globeStates": [
+        {
+          "motion": "paused",
+          "near": "away"
+        },
+        {
+          "motion": "paused",
+          "near": "away"
+        }
+      ],
+      "hover": "running",
+      "phase": "travelling",
+      "rect": {
+        "h": 52.047698974609375,
+        "w": 62.677459716796875,
+        "x": 299.0924072265625,
+        "y": 355.74676513671875
+      },
+      "scroll": 904,
+      "state": "settled",
+      "targets": [
+        {
+          "time": 144.42374999999993
+        },
+        {
+          "time": 1205.3546875
+        }
+      ],
+      "viewport": [
+        390,
+        844
+      ],
+      "visibility": "visible"
+    },
+    {
+      "clientWidth": 375,
+      "dock": "inside-the-asset",
+      "documentWidth": 375,
+      "globeStates": [
+        {
+          "motion": "paused",
+          "near": "away"
+        },
+        {
+          "motion": "running",
+          "near": "near"
+        }
+      ],
+      "hover": "running",
+      "phase": "docked",
+      "rect": {
+        "h": 236.2408142089844,
+        "w": 276.5527648925781,
+        "x": 46.122806549072266,
+        "y": 348.6505432128906
+      },
+      "scroll": 1205,
+      "state": "settled",
+      "targets": [
+        {
+          "time": 144.42374999999993
+        },
+        {
+          "time": 1205.3546875
+        }
+      ],
+      "viewport": [
+        390,
+        844
+      ],
+      "visibility": "visible"
+    },
+    {
+      "clientWidth": 375,
+      "dock": "opening",
+      "documentWidth": 375,
+      "globeStates": [
+        {
+          "motion": "paused",
+          "near": "away"
+        },
+        {
+          "motion": "paused",
+          "near": "away"
+        }
+      ],
+      "hover": "running",
+      "phase": "travelling",
+      "rect": {
+        "h": 55.64166259765625,
+        "w": 65.62130737304688,
+        "x": 301.2601623535156,
+        "y": 471.9039916992187
+      },
+      "scroll": 603,
+      "state": "settled",
+      "targets": [
+        {
+          "time": 144.42374999999993
+        },
+        {
+          "time": 1205.3546875
+        }
+      ],
+      "viewport": [
+        390,
+        844
+      ],
+      "visibility": "visible"
+    },
+    {
+      "clientWidth": 375,
+      "dock": "opening",
+      "documentWidth": 375,
+      "globeStates": [
+        {
+          "motion": "running",
+          "near": "near"
+        },
+        {
+          "motion": "paused",
+          "near": "away"
+        }
+      ],
+      "hover": "running",
+      "phase": "docked",
+      "rect": {
+        "h": 228.8775634765625,
+        "w": 271.0428771972656,
+        "x": 48.78040313720703,
+        "y": 493.97222900390625
+      },
+      "scroll": 0,
+      "state": "settled",
+      "targets": [
+        {
+          "time": 144.42374999999993
+        },
+        {
+          "time": 1205.3546875
+        }
+      ],
+      "viewport": [
+        390,
+        844
+      ],
+      "visibility": "visible"
+    },
+    {
+      "clientWidth": 305,
+      "dock": "opening",
+      "documentWidth": 305,
+      "globeStates": [
+        {
+          "motion": "running",
+          "near": "near"
+        },
+        {
+          "motion": "paused",
+          "near": "away"
+        }
+      ],
+      "hover": "running",
+      "phase": "docked",
+      "rect": {
+        "h": 181.0462646484375,
+        "w": 214.42431640625,
+        "x": 45.287845611572266,
+        "y": 476.89117431640625
+      },
+      "scroll": 0,
+      "state": "settled",
+      "targets": [
+        {
+          "time": 160.41687499999995
+        },
+        {
+          "time": 1254.1484375
+        }
+      ],
+      "viewport": [
+        320,
+        740
+      ],
+      "visibility": "visible"
+    },
+    {
+      "clientWidth": 305,
+      "dock": "opening",
+      "documentWidth": 305,
+      "globeStates": [
+        {
+          "motion": "paused",
+          "near": "away"
+        },
+        {
+          "motion": "paused",
+          "near": "away"
+        }
+      ],
+      "hover": "running",
+      "phase": "travelling",
+      "rect": {
+        "h": 51.083709716796875,
+        "w": 60.05072021484375,
+        "x": 236.62368774414065,
+        "y": 436.60211181640625
+      },
+      "scroll": 314,
+      "state": "settled",
+      "targets": [
+        {
+          "time": 160.41687499999995
+        },
+        {
+          "time": 1254.1484375
+        }
+      ],
+      "viewport": [
+        320,
+        740
+      ],
+      "visibility": "visible"
+    },
+    {
+      "clientWidth": 305,
+      "dock": "opening",
+      "documentWidth": 305,
+      "globeStates": [
+        {
+          "motion": "paused",
+          "near": "away"
+        },
+        {
+          "motion": "paused",
+          "near": "away"
+        }
+      ],
+      "hover": "running",
+      "phase": "travelling",
+      "rect": {
+        "h": 49.981658935546875,
+        "w": 58.92475891113281,
+        "x": 234.88145446777344,
+        "y": 415.307861328125
+      },
+      "scroll": 627,
+      "state": "settled",
+      "targets": [
+        {
+          "time": 160.41687499999995
+        },
+        {
+          "time": 1254.1484375
+        }
+      ],
+      "viewport": [
+        320,
+        740
+      ],
+      "visibility": "visible"
+    },
+    {
+      "clientWidth": 305,
+      "dock": "inside-the-asset",
+      "documentWidth": 305,
+      "globeStates": [
+        {
+          "motion": "paused",
+          "near": "away"
+        },
+        {
+          "motion": "paused",
+          "near": "away"
+        }
+      ],
+      "hover": "running",
+      "phase": "travelling",
+      "rect": {
+        "h": 46.654937744140625,
+        "w": 56.20637512207031,
+        "x": 236.29747009277344,
+        "y": 312.5062255859375
+      },
+      "scroll": 941,
+      "state": "settled",
+      "targets": [
+        {
+          "time": 160.41687499999995
+        },
+        {
+          "time": 1254.1484375
+        }
+      ],
+      "viewport": [
+        320,
+        740
+      ],
+      "visibility": "visible"
+    },
+    {
+      "clientWidth": 305,
+      "dock": "inside-the-asset",
+      "documentWidth": 305,
+      "globeStates": [
+        {
+          "motion": "paused",
+          "near": "away"
+        },
+        {
+          "motion": "running",
+          "near": "near"
+        }
+      ],
+      "hover": "running",
+      "phase": "docked",
+      "rect": {
+        "h": 186.88668823242188,
+        "w": 218.78335571289065,
+        "x": 40.63509750366211,
+        "y": 316.5601501464844
+      },
+      "scroll": 1254,
+      "state": "settled",
+      "targets": [
+        {
+          "time": 160.41687499999995
+        },
+        {
+          "time": 1254.1484375
+        }
+      ],
+      "viewport": [
+        320,
+        740
+      ],
+      "visibility": "visible"
+    },
+    {
+      "clientWidth": 305,
+      "dock": "opening",
+      "documentWidth": 305,
+      "globeStates": [
+        {
+          "motion": "paused",
+          "near": "away"
+        },
+        {
+          "motion": "paused",
+          "near": "away"
+        }
+      ],
+      "hover": "running",
+      "phase": "travelling",
+      "rect": {
+        "h": 49.98162841796875,
+        "w": 58.92872619628906,
+        "x": 237.7874298095703,
+        "y": 416.3611145019531
+      },
+      "scroll": 627,
+      "state": "settled",
+      "targets": [
+        {
+          "time": 160.41687499999995
+        },
+        {
+          "time": 1254.1484375
+        }
+      ],
+      "viewport": [
+        320,
+        740
+      ],
+      "visibility": "visible"
+    },
+    {
+      "clientWidth": 305,
+      "dock": "opening",
+      "documentWidth": 305,
+      "globeStates": [
+        {
+          "motion": "running",
+          "near": "near"
+        },
+        {
+          "motion": "paused",
+          "near": "away"
+        }
+      ],
+      "hover": "running",
+      "phase": "docked",
+      "rect": {
+        "h": 181.0464782714844,
+        "w": 214.40997314453125,
+        "x": 42.74816131591797,
+        "y": 477.5799255371094
+      },
+      "scroll": 0,
+      "state": "settled",
+      "targets": [
+        {
+          "time": 160.41687499999995
+        },
+        {
+          "time": 1254.1484375
+        }
+      ],
+      "viewport": [
+        320,
+        740
+      ],
+      "visibility": "visible"
+    },
+    {
+      "clientWidth": 753,
+      "dock": "opening",
+      "documentWidth": 753,
+      "globeStates": [
+        {
+          "motion": "running",
+          "near": "near"
+        },
+        {
+          "motion": "paused",
+          "near": "away"
+        }
+      ],
+      "hover": "running",
+      "phase": "docked",
+      "rect": {
+        "h": 224.1676788330078,
+        "w": 265.4956970214844,
+        "x": 430.1662292480469,
+        "y": 173.03550720214844
+      },
+      "scroll": 0,
+      "state": "settled",
+      "targets": [
+        {
+          "time": 0
+        },
+        {
+          "time": 794.253125
+        }
+      ],
+      "viewport": [
+        768,
+        1024
+      ],
+      "visibility": "visible"
+    },
+    {
+      "clientWidth": 753,
+      "dock": "opening",
+      "documentWidth": 753,
+      "globeStates": [
+        {
+          "motion": "paused",
+          "near": "away"
+        },
+        {
+          "motion": "paused",
+          "near": "away"
+        }
+      ],
+      "hover": "running",
+      "phase": "travelling",
+      "rect": {
+        "h": 68.83883666992188,
+        "w": 80.7689208984375,
+        "x": 660.174560546875,
+        "y": 414.3722534179687
+      },
+      "scroll": 199,
+      "state": "moving",
+      "targets": [
+        {
+          "time": 0
+        },
+        {
+          "time": 794.253125
+        }
+      ],
+      "viewport": [
+        768,
+        1024
+      ],
+      "visibility": "visible"
+    },
+    {
+      "clientWidth": 753,
+      "dock": "opening",
+      "documentWidth": 753,
+      "globeStates": [
+        {
+          "motion": "paused",
+          "near": "away"
+        },
+        {
+          "motion": "paused",
+          "near": "away"
+        }
+      ],
+      "hover": "running",
+      "phase": "travelling",
+      "rect": {
+        "h": 66.86688232421875,
+        "w": 79.146484375,
+        "x": 657.567626953125,
+        "y": 391.75250244140625
+      },
+      "scroll": 397,
+      "state": "settled",
+      "targets": [
+        {
+          "time": 0
+        },
+        {
+          "time": 794.253125
+        }
+      ],
+      "viewport": [
+        768,
+        1024
+      ],
+      "visibility": "visible"
+    },
+    {
+      "clientWidth": 753,
+      "dock": "inside-the-asset",
+      "documentWidth": 753,
+      "globeStates": [
+        {
+          "motion": "paused",
+          "near": "away"
+        },
+        {
+          "motion": "paused",
+          "near": "away"
+        }
+      ],
+      "hover": "running",
+      "phase": "travelling",
+      "rect": {
+        "h": 64.19659423828125,
+        "w": 76.9658203125,
+        "x": 658.7405395507812,
+        "y": 373.2249755859375
+      },
+      "scroll": 596,
+      "state": "settled",
+      "targets": [
+        {
+          "time": 0
+        },
+        {
+          "time": 794.253125
+        }
+      ],
+      "viewport": [
+        768,
+        1024
+      ],
+      "visibility": "visible"
+    },
+    {
+      "clientWidth": 753,
+      "dock": "inside-the-asset",
+      "documentWidth": 753,
+      "globeStates": [
+        {
+          "motion": "paused",
+          "near": "away"
+        },
+        {
+          "motion": "running",
+          "near": "near"
+        }
+      ],
+      "hover": "running",
+      "phase": "docked",
+      "rect": {
+        "h": 373.7716979980469,
+        "w": 437.3494262695313,
+        "x": 151.6326141357422,
+        "y": 379.3252258300781
+      },
+      "scroll": 794,
+      "state": "settled",
+      "targets": [
+        {
+          "time": 0
+        },
+        {
+          "time": 794.253125
+        }
+      ],
+      "viewport": [
+        768,
+        1024
+      ],
+      "visibility": "visible"
+    },
+    {
+      "clientWidth": 753,
+      "dock": "opening",
+      "documentWidth": 753,
+      "globeStates": [
+        {
+          "motion": "paused",
+          "near": "away"
+        },
+        {
+          "motion": "paused",
+          "near": "away"
+        }
+      ],
+      "hover": "running",
+      "phase": "travelling",
+      "rect": {
+        "h": 66.86679077148438,
+        "w": 79.1934814453125,
+        "x": 665.7838134765625,
+        "y": 389.4727478027344
+      },
+      "scroll": 397,
+      "state": "settled",
+      "targets": [
+        {
+          "time": 0
+        },
+        {
+          "time": 794.253125
+        }
+      ],
+      "viewport": [
+        768,
+        1024
+      ],
+      "visibility": "visible"
+    },
+    {
+      "clientWidth": 753,
+      "dock": "opening",
+      "documentWidth": 753,
+      "globeStates": [
+        {
+          "motion": "running",
+          "near": "near"
+        },
+        {
+          "motion": "paused",
+          "near": "away"
+        }
+      ],
+      "hover": "running",
+      "phase": "docked",
+      "rect": {
+        "h": 224.1717834472656,
+        "w": 265.3382873535156,
+        "x": 422.8276672363281,
+        "y": 174.09722900390625
+      },
+      "scroll": 0,
+      "state": "settled",
+      "targets": [
+        {
+          "time": 0
+        },
+        {
+          "time": 794.253125
+        }
+      ],
+      "viewport": [
+        768,
+        1024
+      ],
+      "visibility": "visible"
+    },
+    {
+      "clientWidth": 1185,
+      "dock": "opening",
+      "documentWidth": 1185,
+      "globeStates": [
+        {
+          "motion": "running",
+          "near": "near"
+        },
+        {
+          "motion": "paused",
+          "near": "away"
+        }
+      ],
+      "hover": "running",
+      "phase": "docked",
+      "rect": {
+        "h": 282.85791015625,
+        "w": 335.00616455078125,
+        "x": 710.1375122070312,
+        "y": 179.937255859375
+      },
+      "scroll": 0,
+      "state": "settled",
+      "targets": [
+        {
+          "time": 46.36874999999998
+        },
+        {
+          "time": 654.125
+        }
+      ],
+      "viewport": [
+        1200,
+        500
+      ],
+      "visibility": "visible"
+    },
+    {
+      "clientWidth": 1185,
+      "dock": "opening",
+      "documentWidth": 1185,
+      "globeStates": [
+        {
+          "motion": "running",
+          "near": "near"
+        },
+        {
+          "motion": "paused",
+          "near": "away"
+        }
+      ],
+      "hover": "running",
+      "phase": "travelling",
+      "rect": {
+        "h": 219.2032928466797,
+        "w": 261.4283447265625,
+        "x": 684.4755249023438,
+        "y": 141.88722229003906
+      },
+      "scroll": 164,
+      "state": "settled",
+      "targets": [
+        {
+          "time": 46.36874999999998
+        },
+        {
+          "time": 654.125
+        }
+      ],
+      "viewport": [
+        1200,
+        500
+      ],
+      "visibility": "visible"
+    },
+    {
+      "clientWidth": 1185,
+      "dock": "opening",
+      "documentWidth": 1185,
+      "globeStates": [
+        {
+          "motion": "paused",
+          "near": "away"
+        },
+        {
+          "motion": "paused",
+          "near": "away"
+        }
+      ],
+      "hover": "running",
+      "phase": "travelling",
+      "rect": {
+        "h": 228.4571228027344,
+        "w": 263.8088073730469,
+        "x": 487.3587341308594,
+        "y": 120.83374786376952
+      },
+      "scroll": 327,
+      "state": "settled",
+      "targets": [
+        {
+          "time": 46.36874999999998
+        },
+        {
+          "time": 654.125
+        }
+      ],
+      "viewport": [
+        1200,
+        500
+      ],
+      "visibility": "visible"
+    },
+    {
+      "clientWidth": 1185,
+      "dock": "inside-the-asset",
+      "documentWidth": 1185,
+      "globeStates": [
+        {
+          "motion": "paused",
+          "near": "away"
+        },
+        {
+          "motion": "running",
+          "near": "near"
+        }
+      ],
+      "hover": "running",
+      "phase": "travelling",
+      "rect": {
+        "h": 233.26670837402344,
+        "w": 267.6194152832031,
+        "x": 272.5773620605469,
+        "y": 128.8281707763672
+      },
+      "scroll": 491,
+      "state": "settled",
+      "targets": [
+        {
+          "time": 46.36874999999998
+        },
+        {
+          "time": 654.125
+        }
+      ],
+      "viewport": [
+        1200,
+        500
+      ],
+      "visibility": "visible"
+    },
+    {
+      "clientWidth": 1185,
+      "dock": "inside-the-asset",
+      "documentWidth": 1185,
+      "globeStates": [
+        {
+          "motion": "paused",
+          "near": "away"
+        },
+        {
+          "motion": "running",
+          "near": "near"
+        }
+      ],
+      "hover": "running",
+      "phase": "docked",
+      "rect": {
+        "h": 345.9595031738281,
+        "w": 404.92919921875,
+        "x": 106.76068878173828,
+        "y": 102.94200897216795
+      },
+      "scroll": 654,
+      "state": "settled",
+      "targets": [
+        {
+          "time": 46.36874999999998
+        },
+        {
+          "time": 654.125
+        }
+      ],
+      "viewport": [
+        1200,
+        500
+      ],
+      "visibility": "visible"
+    },
+    {
+      "clientWidth": 1185,
+      "dock": "opening",
+      "documentWidth": 1185,
+      "globeStates": [
+        {
+          "motion": "paused",
+          "near": "away"
+        },
+        {
+          "motion": "paused",
+          "near": "away"
+        }
+      ],
+      "hover": "running",
+      "phase": "travelling",
+      "rect": {
+        "h": 228.45828247070312,
+        "w": 263.7513122558594,
+        "x": 499.0443420410156,
+        "y": 119.65704345703124
+      },
+      "scroll": 327,
+      "state": "settled",
+      "targets": [
+        {
+          "time": 46.36874999999998
+        },
+        {
+          "time": 654.125
+        }
+      ],
+      "viewport": [
+        1200,
+        500
+      ],
+      "visibility": "visible"
+    },
+    {
+      "clientWidth": 1185,
+      "dock": "opening",
+      "documentWidth": 1185,
+      "globeStates": [
+        {
+          "motion": "running",
+          "near": "near"
+        },
+        {
+          "motion": "paused",
+          "near": "away"
+        }
+      ],
+      "hover": "running",
+      "phase": "docked",
+      "rect": {
+        "h": 282.85797119140625,
+        "w": 335.00433349609375,
+        "x": 709.4480590820312,
+        "y": 181.67723083496097
+      },
+      "scroll": 0,
+      "state": "settled",
+      "targets": [
+        {
+          "time": 46.36874999999998
+        },
+        {
+          "time": 654.125
+        }
+      ],
+      "viewport": [
+        1200,
+        500
+      ],
+      "visibility": "visible"
+    },
+    {
+      "clientWidth": 1185,
+      "dock": "opening",
+      "documentWidth": 1185,
+      "globeStates": [
+        {
+          "motion": "running",
+          "near": "near"
+        },
+        {
+          "motion": "paused",
+          "near": "away"
+        }
+      ],
+      "hover": "running",
+      "phase": "docked",
+      "rect": {
+        "h": 314.28656005859375,
+        "w": 372.22906494140625,
+        "x": 691.5260620117188,
+        "y": 161.82293701171875
+      },
+      "scroll": 0,
+      "state": "settled",
+      "targets": [
+        {
+          "time": 0
+        },
+        {
+          "time": 434.12499999999994
+        }
+      ],
+      "viewport": [
+        1200,
+        900
+      ],
+      "visibility": "visible"
+    },
+    {
+      "clientWidth": 1185,
+      "dock": "opening",
+      "documentWidth": 1185,
+      "globeStates": [
+        {
+          "motion": "running",
+          "near": "near"
+        },
+        {
+          "motion": "paused",
+          "near": "away"
+        }
+      ],
+      "hover": "running",
+      "phase": "travelling",
+      "rect": {
+        "h": 250.6551971435547,
+        "w": 296.33245849609375,
+        "x": 633.0661010742188,
+        "y": 212.17039489746097
+      },
+      "scroll": 109,
+      "state": "settled",
+      "targets": [
+        {
+          "time": 0
+        },
+        {
+          "time": 434.12499999999994
+        }
+      ],
+      "viewport": [
+        1200,
+        900
+      ],
+      "visibility": "visible"
+    },
+    {
+      "clientWidth": 1185,
+      "dock": "opening",
+      "documentWidth": 1185,
+      "globeStates": [
+        {
+          "motion": "paused",
+          "near": "away"
+        },
+        {
+          "motion": "paused",
+          "near": "away"
+        }
+      ],
+      "hover": "running",
+      "phase": "travelling",
+      "rect": {
+        "h": 275.57073974609375,
+        "w": 317.4022216796875,
+        "x": 428.8497924804687,
+        "y": 230.7722930908203
+      },
+      "scroll": 217,
+      "state": "settled",
+      "targets": [
+        {
+          "time": 0
+        },
+        {
+          "time": 434.12499999999994
+        }
+      ],
+      "viewport": [
+        1200,
+        900
+      ],
+      "visibility": "visible"
+    },
+    {
+      "clientWidth": 1185,
+      "dock": "inside-the-asset",
+      "documentWidth": 1185,
+      "globeStates": [
+        {
+          "motion": "paused",
+          "near": "away"
+        },
+        {
+          "motion": "running",
+          "near": "near"
+        }
+      ],
+      "hover": "running",
+      "phase": "travelling",
+      "rect": {
+        "h": 287.0179748535156,
+        "w": 329.477294921875,
+        "x": 229.630859375,
+        "y": 280.6440734863281
+      },
+      "scroll": 326,
+      "state": "settled",
+      "targets": [
+        {
+          "time": 0
+        },
+        {
+          "time": 434.12499999999994
+        }
+      ],
+      "viewport": [
+        1200,
+        900
+      ],
+      "visibility": "visible"
+    },
+    {
+      "clientWidth": 1185,
+      "dock": "inside-the-asset",
+      "documentWidth": 1185,
+      "globeStates": [
+        {
+          "motion": "paused",
+          "near": "away"
+        },
+        {
+          "motion": "running",
+          "near": "near"
+        }
+      ],
+      "hover": "running",
+      "phase": "docked",
+      "rect": {
+        "h": 345.97113037109375,
+        "w": 404.9274291992187,
+        "x": 107.00679779052734,
+        "y": 322.7603759765625
+      },
+      "scroll": 434,
+      "state": "settled",
+      "targets": [
+        {
+          "time": 0
+        },
+        {
+          "time": 434.12499999999994
+        }
+      ],
+      "viewport": [
+        1200,
+        900
+      ],
+      "visibility": "visible"
+    },
+    {
+      "clientWidth": 1185,
+      "dock": "opening",
+      "documentWidth": 1185,
+      "globeStates": [
+        {
+          "motion": "paused",
+          "near": "away"
+        },
+        {
+          "motion": "paused",
+          "near": "away"
+        }
+      ],
+      "hover": "running",
+      "phase": "travelling",
+      "rect": {
+        "h": 275.5733642578125,
+        "w": 317.3102722167969,
+        "x": 439.3586120605469,
+        "y": 226.6945343017578
+      },
+      "scroll": 217,
+      "state": "settled",
+      "targets": [
+        {
+          "time": 0
+        },
+        {
+          "time": 434.12499999999994
+        }
+      ],
+      "viewport": [
+        1200,
+        900
+      ],
+      "visibility": "visible"
+    },
+    {
+      "clientWidth": 1185,
+      "dock": "opening",
+      "documentWidth": 1185,
+      "globeStates": [
+        {
+          "motion": "running",
+          "near": "near"
+        },
+        {
+          "motion": "paused",
+          "near": "away"
+        }
+      ],
+      "hover": "running",
+      "phase": "docked",
+      "rect": {
+        "h": 314.28656005859375,
+        "w": 372.22900390625,
+        "x": 691.5513916015625,
+        "y": 164.52581787109375
+      },
+      "scroll": 0,
+      "state": "settled",
+      "targets": [
+        {
+          "time": 0
+        },
+        {
+          "time": 434.12499999999994
+        }
+      ],
+      "viewport": [
+        1200,
+        900
+      ],
+      "visibility": "visible"
+    },
+    {
+      "clientWidth": 945,
+      "dock": "opening",
+      "documentWidth": 945,
+      "globeStates": [
+        {
+          "motion": "running",
+          "near": "near"
+        },
+        {
+          "motion": "paused",
+          "near": "away"
+        }
+      ],
+      "hover": "running",
+      "phase": "docked",
+      "rect": {
+        "h": 291.43072509765625,
+        "w": 345.159423828125,
+        "x": 527.2484130859375,
+        "y": 170.2821044921875
+      },
+      "scroll": 0,
+      "state": "settled",
+      "targets": [
+        {
+          "time": 0
+        },
+        {
+          "time": 542.609375
+        }
+      ],
+      "viewport": [
+        960,
+        720
+      ],
+      "visibility": "visible"
+    },
+    {
+      "clientWidth": 945,
+      "dock": "opening",
+      "documentWidth": 945,
+      "globeStates": [
+        {
+          "motion": "running",
+          "near": "near"
+        },
+        {
+          "motion": "paused",
+          "near": "away"
+        }
+      ],
+      "hover": "running",
+      "phase": "travelling",
+      "rect": {
+        "h": 227.97390747070312,
+        "w": 269.58087158203125,
+        "x": 489.2106323242187,
+        "y": 195.6792907714844
+      },
+      "scroll": 136,
+      "state": "settled",
+      "targets": [
+        {
+          "time": 0
+        },
+        {
+          "time": 542.609375
+        }
+      ],
+      "viewport": [
+        960,
+        720
+      ],
+      "visibility": "visible"
+    },
+    {
+      "clientWidth": 945,
+      "dock": "opening",
+      "documentWidth": 945,
+      "globeStates": [
+        {
+          "motion": "paused",
+          "near": "away"
+        },
+        {
+          "motion": "paused",
+          "near": "away"
+        }
+      ],
+      "hover": "running",
+      "phase": "travelling",
+      "rect": {
+        "h": 240.24627685546875,
+        "w": 276.741943359375,
+        "x": 333.133544921875,
+        "y": 197.2088623046875
+      },
+      "scroll": 271,
+      "state": "settled",
+      "targets": [
+        {
+          "time": 0
+        },
+        {
+          "time": 542.609375
+        }
+      ],
+      "viewport": [
+        960,
+        720
+      ],
+      "visibility": "visible"
+    },
+    {
+      "clientWidth": 945,
+      "dock": "inside-the-asset",
+      "documentWidth": 945,
+      "globeStates": [
+        {
+          "motion": "paused",
+          "near": "away"
+        },
+        {
+          "motion": "running",
+          "near": "near"
+        }
+      ],
+      "hover": "running",
+      "phase": "travelling",
+      "rect": {
+        "h": 239.71075439453125,
+        "w": 275.1640625,
+        "x": 182.0214080810547,
+        "y": 229.4624938964844
+      },
+      "scroll": 407,
+      "state": "settled",
+      "targets": [
+        {
+          "time": 0
+        },
+        {
+          "time": 542.609375
+        }
+      ],
+      "viewport": [
+        960,
+        720
+      ],
+      "visibility": "visible"
+    },
+    {
+      "clientWidth": 945,
+      "dock": "inside-the-asset",
+      "documentWidth": 945,
+      "globeStates": [
+        {
+          "motion": "paused",
+          "near": "away"
+        },
+        {
+          "motion": "running",
+          "near": "near"
+        }
+      ],
+      "hover": "running",
+      "phase": "docked",
+      "rect": {
+        "h": 283.56048583984375,
+        "w": 331.90728759765625,
+        "x": 86.57420349121094,
+        "y": 256.17767333984375
+      },
+      "scroll": 543,
+      "state": "settled",
+      "targets": [
+        {
+          "time": 0
+        },
+        {
+          "time": 542.609375
+        }
+      ],
+      "viewport": [
+        960,
+        720
+      ],
+      "visibility": "visible"
+    },
+    {
+      "clientWidth": 945,
+      "dock": "opening",
+      "documentWidth": 945,
+      "globeStates": [
+        {
+          "motion": "paused",
+          "near": "away"
+        },
+        {
+          "motion": "paused",
+          "near": "away"
+        }
+      ],
+      "hover": "running",
+      "phase": "travelling",
+      "rect": {
+        "h": 240.2473297119141,
+        "w": 276.6929931640625,
+        "x": 341.6480712890625,
+        "y": 194.89683532714844
+      },
+      "scroll": 271,
+      "state": "settled",
+      "targets": [
+        {
+          "time": 0
+        },
+        {
+          "time": 542.609375
+        }
+      ],
+      "viewport": [
+        960,
+        720
+      ],
+      "visibility": "visible"
+    },
+    {
+      "clientWidth": 945,
+      "dock": "opening",
+      "documentWidth": 945,
+      "globeStates": [
+        {
+          "motion": "running",
+          "near": "near"
+        },
+        {
+          "motion": "paused",
+          "near": "away"
+        }
+      ],
+      "hover": "running",
+      "phase": "docked",
+      "rect": {
+        "h": 291.43072509765625,
+        "w": 345.15948486328125,
+        "x": 527.2381591796875,
+        "y": 173.33396911621094
+      },
+      "scroll": 0,
+      "state": "settled",
+      "targets": [
+        {
+          "time": 0
+        },
+        {
+          "time": 542.609375
+        }
+      ],
+      "viewport": [
+        960,
+        720
+      ],
+      "visibility": "visible"
+    },
+    {
+      "clientWidth": 1905,
+      "dock": "opening",
+      "documentWidth": 1905,
+      "globeStates": [
+        {
+          "motion": "running",
+          "near": "near"
+        },
+        {
+          "motion": "paused",
+          "near": "away"
+        }
+      ],
+      "hover": "running",
+      "phase": "docked",
+      "rect": {
+        "h": 337.85809326171875,
+        "w": 400.146240234375,
+        "x": 1138.2862548828125,
+        "y": 182.73719787597656
+      },
+      "scroll": 0,
+      "state": "settled",
+      "targets": [
+        {
+          "time": 0
+        },
+        {
+          "time": 492.4375
+        }
+      ],
+      "viewport": [
+        1920,
+        1080
+      ],
+      "visibility": "visible"
+    },
+    {
+      "clientWidth": 1905,
+      "dock": "opening",
+      "documentWidth": 1905,
+      "globeStates": [
+        {
+          "motion": "running",
+          "near": "near"
+        },
+        {
+          "motion": "paused",
+          "near": "away"
+        }
+      ],
+      "hover": "running",
+      "phase": "travelling",
+      "rect": {
+        "h": 281.01434326171875,
+        "w": 332.124755859375,
+        "x": 1042.856689453125,
+        "y": 245.905517578125
+      },
+      "scroll": 123,
+      "state": "settled",
+      "targets": [
+        {
+          "time": 0
+        },
+        {
+          "time": 492.4375
+        }
+      ],
+      "viewport": [
+        1920,
+        1080
+      ],
+      "visibility": "visible"
+    },
+    {
+      "clientWidth": 1905,
+      "dock": "opening",
+      "documentWidth": 1905,
+      "globeStates": [
+        {
+          "motion": "paused",
+          "near": "away"
+        },
+        {
+          "motion": "paused",
+          "near": "away"
+        }
+      ],
+      "hover": "running",
+      "phase": "travelling",
+      "rect": {
+        "h": 336.00323486328125,
+        "w": 386.73101806640625,
+        "x": 750.4618530273438,
+        "y": 266.135498046875
+      },
+      "scroll": 246,
+      "state": "settled",
+      "targets": [
+        {
+          "time": 0
+        },
+        {
+          "time": 492.4375
+        }
+      ],
+      "viewport": [
+        1920,
+        1080
+      ],
+      "visibility": "visible"
+    },
+    {
+      "clientWidth": 1905,
+      "dock": "inside-the-asset",
+      "documentWidth": 1905,
+      "globeStates": [
+        {
+          "motion": "paused",
+          "near": "away"
+        },
+        {
+          "motion": "running",
+          "near": "near"
+        }
+      ],
+      "hover": "running",
+      "phase": "travelling",
+      "rect": {
+        "h": 376.781005859375,
+        "w": 432.28515625,
+        "x": 464.459716796875,
+        "y": 317.44769287109375
+      },
+      "scroll": 369,
+      "state": "settled",
+      "targets": [
+        {
+          "time": 0
+        },
+        {
+          "time": 492.4375
+        }
+      ],
+      "viewport": [
+        1920,
+        1080
+      ],
+      "visibility": "visible"
+    },
+    {
+      "clientWidth": 1905,
+      "dock": "inside-the-asset",
+      "documentWidth": 1905,
+      "globeStates": [
+        {
+          "motion": "paused",
+          "near": "away"
+        },
+        {
+          "motion": "running",
+          "near": "near"
+        }
+      ],
+      "hover": "running",
+      "phase": "docked",
+      "rect": {
+        "h": 469.1528625488281,
+        "w": 549.1923217773438,
+        "x": 289.9173583984375,
+        "y": 359.1686096191406
+      },
+      "scroll": 492,
+      "state": "settled",
+      "targets": [
+        {
+          "time": 0
+        },
+        {
+          "time": 492.4375
+        }
+      ],
+      "viewport": [
+        1920,
+        1080
+      ],
+      "visibility": "visible"
+    },
+    {
+      "clientWidth": 1905,
+      "dock": "opening",
+      "documentWidth": 1905,
+      "globeStates": [
+        {
+          "motion": "paused",
+          "near": "away"
+        },
+        {
+          "motion": "paused",
+          "near": "away"
+        }
+      ],
+      "hover": "running",
+      "phase": "travelling",
+      "rect": {
+        "h": 335.9888916015625,
+        "w": 387.05621337890625,
+        "x": 760.4597778320312,
+        "y": 260.61773681640625
+      },
+      "scroll": 246,
+      "state": "settled",
+      "targets": [
+        {
+          "time": 0
+        },
+        {
+          "time": 492.4375
+        }
+      ],
+      "viewport": [
+        1920,
+        1080
+      ],
+      "visibility": "visible"
+    },
+    {
+      "clientWidth": 1905,
+      "dock": "opening",
+      "documentWidth": 1905,
+      "globeStates": [
+        {
+          "motion": "running",
+          "near": "near"
+        },
+        {
+          "motion": "paused",
+          "near": "away"
+        }
+      ],
+      "hover": "running",
+      "phase": "docked",
+      "rect": {
+        "h": 337.87060546875,
+        "w": 399.943359375,
+        "x": 1132.1072998046875,
+        "y": 183.1253204345703
+      },
+      "scroll": 0,
+      "state": "settled",
+      "targets": [
+        {
+          "time": 0
+        },
+        {
+          "time": 492.4375
+        }
+      ],
+      "viewport": [
+        1920,
+        1080
+      ],
+      "visibility": "visible"
+    },
+    {
+      "clientWidth": 829,
+      "dock": "opening",
+      "documentWidth": 829,
+      "globeStates": [
+        {
+          "motion": "running",
+          "near": "near"
+        },
+        {
+          "motion": "paused",
+          "near": "away"
+        }
+      ],
+      "hover": "running",
+      "phase": "docked",
+      "rect": {
+        "h": 247.70111083984375,
+        "w": 293.3677978515625,
+        "x": 472.5270385742187,
+        "y": 166.128173828125
+      },
+      "scroll": 0,
+      "state": "settled",
+      "targets": [
+        {
+          "time": 75.48124999999996
+        },
+        {
+          "time": 1152.65625
+        }
+      ],
+      "viewport": [
+        844,
+        390
+      ],
+      "visibility": "visible"
+    },
+    {
+      "clientWidth": 829,
+      "dock": "opening",
+      "documentWidth": 829,
+      "globeStates": [
+        {
+          "motion": "paused",
+          "near": "away"
+        },
+        {
+          "motion": "paused",
+          "near": "away"
+        }
+      ],
+      "hover": "running",
+      "phase": "travelling",
+      "rect": {
+        "h": 68.75701904296875,
+        "w": 80.7000732421875,
+        "x": 735.7546997070312,
+        "y": 216.24398803710935
+      },
+      "scroll": 288,
+      "state": "settled",
+      "targets": [
+        {
+          "time": 75.48124999999996
+        },
+        {
+          "time": 1152.65625
+        }
+      ],
+      "viewport": [
+        844,
+        390
+      ],
+      "visibility": "visible"
+    },
+    {
+      "clientWidth": 829,
+      "dock": "opening",
+      "documentWidth": 829,
+      "globeStates": [
+        {
+          "motion": "paused",
+          "near": "away"
+        },
+        {
+          "motion": "paused",
+          "near": "away"
+        }
+      ],
+      "hover": "running",
+      "phase": "travelling",
+      "rect": {
+        "h": 67.36813354492188,
+        "w": 79.54046630859375,
+        "x": 732.4391479492188,
+        "y": 189.41265869140625
+      },
+      "scroll": 576,
+      "state": "settled",
+      "targets": [
+        {
+          "time": 75.48124999999996
+        },
+        {
+          "time": 1152.65625
+        }
+      ],
+      "viewport": [
+        844,
+        390
+      ],
+      "visibility": "visible"
+    },
+    {
+      "clientWidth": 829,
+      "dock": "inside-the-asset",
+      "documentWidth": 829,
+      "globeStates": [
+        {
+          "motion": "paused",
+          "near": "away"
+        },
+        {
+          "motion": "paused",
+          "near": "away"
+        }
+      ],
+      "hover": "running",
+      "phase": "travelling",
+      "rect": {
+        "h": 63.76683044433594,
+        "w": 76.60052490234375,
+        "x": 734.0020751953125,
+        "y": 144.51547241210938
+      },
+      "scroll": 864,
+      "state": "settled",
+      "targets": [
+        {
+          "time": 75.48124999999996
+        },
+        {
+          "time": 1152.65625
+        }
+      ],
+      "viewport": [
+        844,
+        390
+      ],
+      "visibility": "visible"
+    },
+    {
+      "clientWidth": 829,
+      "dock": "inside-the-asset",
+      "documentWidth": 829,
+      "globeStates": [
+        {
+          "motion": "paused",
+          "near": "away"
+        },
+        {
+          "motion": "running",
+          "near": "near"
+        }
+      ],
+      "hover": "running",
+      "phase": "docked",
+      "rect": {
+        "h": 302.5118713378906,
+        "w": 353.91558837890625,
+        "x": 229.9880523681641,
+        "y": 65.6692886352539
+      },
+      "scroll": 1153,
+      "state": "settled",
+      "targets": [
+        {
+          "time": 75.48124999999996
+        },
+        {
+          "time": 1152.65625
+        }
+      ],
+      "viewport": [
+        844,
+        390
+      ],
+      "visibility": "visible"
+    },
+    {
+      "clientWidth": 829,
+      "dock": "opening",
+      "documentWidth": 829,
+      "globeStates": [
+        {
+          "motion": "paused",
+          "near": "away"
+        },
+        {
+          "motion": "paused",
+          "near": "away"
+        }
+      ],
+      "hover": "running",
+      "phase": "travelling",
+      "rect": {
+        "h": 67.36799621582031,
+        "w": 79.5994873046875,
+        "x": 741.6036987304688,
+        "y": 190.15394592285156
+      },
+      "scroll": 576,
+      "state": "settled",
+      "targets": [
+        {
+          "time": 75.48124999999996
+        },
+        {
+          "time": 1152.65625
+        }
+      ],
+      "viewport": [
+        844,
+        390
+      ],
+      "visibility": "visible"
+    },
+    {
+      "clientWidth": 829,
+      "dock": "opening",
+      "documentWidth": 829,
+      "globeStates": [
+        {
+          "motion": "running",
+          "near": "near"
+        },
+        {
+          "motion": "paused",
+          "near": "away"
+        }
+      ],
+      "hover": "running",
+      "phase": "docked",
+      "rect": {
+        "h": 247.70799255371097,
+        "w": 293.1520080566406,
+        "x": 464.4924621582031,
+        "y": 166.06517028808594
+      },
+      "scroll": 0,
+      "state": "settled",
+      "targets": [
+        {
+          "time": 75.48124999999996
+        },
+        {
+          "time": 1152.65625
+        }
+      ],
+      "viewport": [
+        844,
+        390
+      ],
+      "visibility": "visible"
+    },
+    {
+      "clientWidth": 375,
+      "dock": "opening",
+      "documentWidth": 375,
+      "globeStates": [
+        {
+          "motion": "paused",
+          "near": "away"
+        },
+        {
+          "motion": "paused",
+          "near": "away"
+        }
+      ],
+      "hover": "running",
+      "phase": "travelling",
+      "rect": {
+        "h": 56.518310546875,
+        "w": 66.32656860351562,
+        "x": 300.82330322265625,
+        "y": 517.9655151367188
+      },
+      "scroll": 398,
+      "state": "settled",
+      "targets": [
+        {
+          "time": 144.42374999999993
+        },
+        {
+          "time": 1205.3546875
+        }
+      ],
+      "viewport": [
+        390,
+        844
+      ],
+      "visibility": "visible"
+    },
+    {
+      "clientWidth": 375,
+      "dock": "inside-the-asset",
+      "documentWidth": 375,
+      "globeStates": [
+        {
+          "motion": "paused",
+          "near": "away"
+        },
+        {
+          "motion": "paused",
+          "near": "away"
+        }
+      ],
+      "hover": "running",
+      "phase": "travelling",
+      "rect": {
+        "h": 53.21282958984375,
+        "w": 63.6368408203125,
+        "x": 298.5222473144531,
+        "y": 381.1763000488281
+      },
+      "scroll": 796,
+      "state": "settled",
+      "targets": [
+        {
+          "time": 144.42374999999993
+        },
+        {
+          "time": 1205.3546875
+        }
+      ],
+      "viewport": [
+        390,
+        844
+      ],
+      "visibility": "visible"
+    },
+    {
+      "clientWidth": 375,
+      "dock": "inside-the-asset",
+      "documentWidth": 375,
+      "globeStates": [
+        {
+          "motion": "paused",
+          "near": "away"
+        },
+        {
+          "motion": "running",
+          "near": "near"
+        }
+      ],
+      "hover": "running",
+      "phase": "docked",
+      "rect": {
+        "h": 236.2408447265625,
+        "w": 276.55279541015625,
+        "x": 46.12488555908203,
+        "y": 348.129638671875
+      },
+      "scroll": 1205,
+      "state": "settled",
+      "targets": [
+        {
+          "time": 144.42374999999993
+        },
+        {
+          "time": 1205.3546875
+        }
+      ],
+      "viewport": [
+        390,
+        844
+      ],
+      "visibility": "visible"
+    },
+    {
+      "clientWidth": 375,
+      "dock": "inside-the-asset",
+      "documentWidth": 375,
+      "globeStates": [
+        {
+          "motion": "paused",
+          "near": "away"
+        },
+        {
+          "motion": "paused",
+          "near": "away"
+        }
+      ],
+      "hover": "running",
+      "phase": "travelling",
+      "rect": {
+        "h": 52.4925537109375,
+        "w": 63.05157470703125,
+        "x": 302.5450439453125,
+        "y": 512.7127075195312
+      },
+      "scroll": 1526,
+      "state": "settled",
+      "targets": [
+        {
+          "time": 144.42374999999993
+        },
+        {
+          "time": 1205.3546875
+        }
+      ],
+      "viewport": [
+        390,
+        844
+      ],
+      "visibility": "visible"
+    },
+    {
+      "clientWidth": 375,
+      "dock": "inspection-spaces",
+      "documentWidth": 375,
+      "globeStates": [
+        {
+          "motion": "paused",
+          "near": "away"
+        },
+        {
+          "motion": "paused",
+          "near": "away"
+        }
+      ],
+      "hover": "running",
+      "phase": "travelling",
+      "rect": {
+        "h": 57.034423828125,
+        "w": 66.73184204101562,
+        "x": 296.9741516113281,
+        "y": 363.79449462890625
+      },
+      "scroll": 1847,
+      "state": "settled",
+      "targets": [
+        {
+          "time": 144.42374999999993
+        },
+        {
+          "time": 1205.3546875
+        }
+      ],
+      "viewport": [
+        390,
+        844
+      ],
+      "visibility": "visible"
+    },
+    {
+      "clientWidth": 375,
+      "dock": "inspection-spaces",
+      "documentWidth": 375,
+      "globeStates": [
+        {
+          "motion": "paused",
+          "near": "away"
+        },
+        {
+          "motion": "paused",
+          "near": "away"
+        }
+      ],
+      "hover": "running",
+      "phase": "docked",
+      "rect": {
+        "h": 204.19845581054688,
+        "w": 240.3951416015625,
+        "x": 90.93749237060548,
+        "y": 364.0904235839844
+      },
+      "scroll": 2179,
+      "state": "settled",
+      "targets": [
+        {
+          "time": 144.42374999999993
+        },
+        {
+          "time": 1205.3546875
+        }
+      ],
+      "viewport": [
+        390,
+        844
+      ],
+      "visibility": "visible"
+    },
+    {
+      "clientWidth": 375,
+      "dock": "inspection-spaces",
+      "documentWidth": 375,
+      "globeStates": [
+        {
+          "motion": "paused",
+          "near": "away"
+        },
+        {
+          "motion": "paused",
+          "near": "away"
+        }
+      ],
+      "hover": "running",
+      "phase": "travelling",
+      "rect": {
+        "h": 57.60577392578125,
+        "w": 67.19451904296875,
+        "x": 299.806640625,
+        "y": 510.044677734375
+      },
+      "scroll": 2644,
+      "state": "settled",
+      "targets": [
+        {
+          "time": 144.42374999999993
+        },
+        {
+          "time": 1205.3546875
+        }
+      ],
+      "viewport": [
+        390,
+        844
+      ],
+      "visibility": "visible"
+    },
+    {
+      "clientWidth": 375,
+      "dock": "inspection-record",
+      "documentWidth": 375,
+      "globeStates": [
+        {
+          "motion": "paused",
+          "near": "away"
+        },
+        {
+          "motion": "paused",
+          "near": "away"
+        }
+      ],
+      "hover": "running",
+      "phase": "travelling",
+      "rect": {
+        "h": 54.251251220703125,
+        "w": 64.4862060546875,
+        "x": 298.112548828125,
+        "y": 364.9796142578125
+      },
+      "scroll": 3110,
+      "state": "settled",
+      "targets": [
+        {
+          "time": 144.42374999999993
+        },
+        {
+          "time": 1205.3546875
+        }
+      ],
+      "viewport": [
+        390,
+        844
+      ],
+      "visibility": "visible"
+    },
+    {
+      "clientWidth": 375,
+      "dock": "inspection-record",
+      "documentWidth": 375,
+      "globeStates": [
+        {
+          "motion": "paused",
+          "near": "away"
+        },
+        {
+          "motion": "paused",
+          "near": "away"
+        }
+      ],
+      "hover": "running",
+      "phase": "docked",
+      "rect": {
+        "h": 217.8658447265625,
+        "w": 258.0040588378906,
+        "x": 55.36016845703125,
+        "y": 357.209228515625
+      },
+      "scroll": 3590,
+      "state": "settled",
+      "targets": [
+        {
+          "time": 144.42374999999993
+        },
+        {
+          "time": 1205.3546875
+        }
+      ],
+      "viewport": [
+        390,
+        844
+      ],
+      "visibility": "visible"
+    },
+    {
+      "clientWidth": 375,
+      "dock": "inspection-spaces",
+      "documentWidth": 375,
+      "globeStates": [
+        {
+          "motion": "paused",
+          "near": "away"
+        },
+        {
+          "motion": "paused",
+          "near": "away"
+        }
+      ],
+      "hover": "running",
+      "phase": "docked",
+      "rect": {
+        "h": 204.2012634277344,
+        "w": 240.4242248535156,
+        "x": 94.34515380859376,
+        "y": 362.7907409667969
+      },
+      "scroll": 2178,
+      "state": "settled",
+      "targets": [
+        {
+          "time": 144.42374999999993
+        },
+        {
+          "time": 1205.3546875
+        }
+      ],
+      "viewport": [
+        390,
+        844
+      ],
+      "visibility": "visible"
+    },
+    {
+      "clientWidth": 375,
+      "dock": "inside-the-asset",
+      "documentWidth": 375,
+      "globeStates": [
+        {
+          "motion": "paused",
+          "near": "away"
+        },
+        {
+          "motion": "running",
+          "near": "near"
+        }
+      ],
+      "hover": "running",
+      "phase": "docked",
+      "rect": {
+        "h": 236.24008178710935,
+        "w": 276.5811767578125,
+        "x": 48.763031005859375,
+        "y": 346.8099670410156
+      },
+      "scroll": 1205,
+      "state": "settled",
+      "targets": [
+        {
+          "time": 144.42374999999993
+        },
+        {
+          "time": 1205.3546875
+        }
+      ],
+      "viewport": [
+        390,
+        844
+      ],
+      "visibility": "visible"
+    },
+    {
+      "clientWidth": 375,
+      "dock": "opening",
+      "documentWidth": 375,
+      "globeStates": [
+        {
+          "motion": "running",
+          "near": "near"
+        },
+        {
+          "motion": "paused",
+          "near": "away"
+        }
+      ],
+      "hover": "running",
+      "phase": "docked",
+      "rect": {
+        "h": 228.876708984375,
+        "w": 271.0727844238281,
+        "x": 52.14726638793945,
+        "y": 350.897216796875
+      },
+      "scroll": 144,
+      "state": "settled",
+      "targets": [
+        {
+          "time": 144.42374999999993
+        },
+        {
+          "time": 1205.3546875
+        }
+      ],
+      "viewport": [
+        390,
+        844
+      ],
+      "visibility": "visible"
+    },
+    {
+      "clientWidth": 1185,
+      "dock": "opening",
+      "documentWidth": 1185,
+      "globeStates": [
+        {
+          "motion": "running",
+          "near": "near"
+        },
+        {
+          "motion": "paused",
+          "near": "away"
+        }
+      ],
+      "hover": "running",
+      "phase": "travelling",
+      "rect": {
+        "h": 258.7384033203125,
+        "w": 302.743896484375,
+        "x": 579.1148071289062,
+        "y": 211.7219085693359
+      },
+      "scroll": 144,
+      "state": "settled",
+      "targets": [
+        {
+          "time": 0
+        },
+        {
+          "time": 434.12499999999994
+        }
+      ],
+      "viewport": [
+        1200,
+        900
+      ],
+      "visibility": "visible"
+    },
+    {
+      "clientWidth": 1185,
+      "dock": "inside-the-asset",
+      "documentWidth": 1185,
+      "globeStates": [
+        {
+          "motion": "paused",
+          "near": "away"
+        },
+        {
+          "motion": "paused",
+          "near": "away"
+        }
+      ],
+      "hover": "running",
+      "phase": "travelling",
+      "rect": {
+        "h": 283.747314453125,
+        "w": 325.20635986328125,
+        "x": 292.42462158203125,
+        "y": 260.1624755859375
+      },
+      "scroll": 287,
+      "state": "settled",
+      "targets": [
+        {
+          "time": 0
+        },
+        {
+          "time": 434.12499999999994
+        }
+      ],
+      "viewport": [
+        1200,
+        900
+      ],
+      "visibility": "visible"
+    },
+    {
+      "clientWidth": 1185,
+      "dock": "inside-the-asset",
+      "documentWidth": 1185,
+      "globeStates": [
+        {
+          "motion": "paused",
+          "near": "away"
+        },
+        {
+          "motion": "running",
+          "near": "near"
+        }
+      ],
+      "hover": "running",
+      "phase": "docked",
+      "rect": {
+        "h": 345.96844482421875,
+        "w": 404.97418212890625,
+        "x": 105.7466278076172,
+        "y": 323.40863037109375
+      },
+      "scroll": 434,
+      "state": "settled",
+      "targets": [
+        {
+          "time": 0
+        },
+        {
+          "time": 434.12499999999994
+        }
+      ],
+      "viewport": [
+        1200,
+        900
+      ],
+      "visibility": "visible"
+    },
+    {
+      "clientWidth": 1185,
+      "dock": "inside-the-asset",
+      "documentWidth": 1185,
+      "globeStates": [
+        {
+          "motion": "paused",
+          "near": "away"
+        },
+        {
+          "motion": "running",
+          "near": "near"
+        }
+      ],
+      "hover": "running",
+      "phase": "travelling",
+      "rect": {
+        "h": 268.3057556152344,
+        "w": 307.78497314453125,
+        "x": 300.0128173828125,
+        "y": 324.2730407714844
+      },
+      "scroll": 719,
+      "state": "settled",
+      "targets": [
+        {
+          "time": 0
+        },
+        {
+          "time": 434.12499999999994
+        }
+      ],
+      "viewport": [
+        1200,
+        900
+      ],
+      "visibility": "visible"
+    },
+    {
+      "clientWidth": 1185,
+      "dock": "inspection-spaces",
+      "documentWidth": 1185,
+      "globeStates": [
+        {
+          "motion": "paused",
+          "near": "away"
+        },
+        {
+          "motion": "paused",
+          "near": "away"
+        }
+      ],
+      "hover": "running",
+      "phase": "travelling",
+      "rect": {
+        "h": 217.3002014160156,
+        "w": 255.03887939453125,
+        "x": 590.483642578125,
+        "y": 350.2069396972656
+      },
+      "scroll": 1005,
+      "state": "settled",
+      "targets": [
+        {
+          "time": 0
+        },
+        {
+          "time": 434.12499999999994
+        }
+      ],
+      "viewport": [
+        1200,
+        900
+      ],
+      "visibility": "visible"
+    },
+    {
+      "clientWidth": 1185,
+      "dock": "inspection-spaces",
+      "documentWidth": 1185,
+      "globeStates": [
+        {
+          "motion": "paused",
+          "near": "away"
+        },
+        {
+          "motion": "paused",
+          "near": "away"
+        }
+      ],
+      "hover": "running",
+      "phase": "docked",
+      "rect": {
+        "h": 252.54400634765625,
+        "w": 297.3426513671875,
+        "x": 712.7351684570312,
+        "y": 369.2750244140625
+      },
+      "scroll": 1298,
+      "state": "settled",
+      "targets": [
+        {
+          "time": 0
+        },
+        {
+          "time": 434.12499999999994
+        }
+      ],
+      "viewport": [
+        1200,
+        900
+      ],
+      "visibility": "visible"
+    },
+    {
+      "clientWidth": 1185,
+      "dock": "inspection-spaces",
+      "documentWidth": 1185,
+      "globeStates": [
+        {
+          "motion": "paused",
+          "near": "away"
+        },
+        {
+          "motion": "paused",
+          "near": "away"
+        }
+      ],
+      "hover": "running",
+      "phase": "travelling",
+      "rect": {
+        "h": 210.59207153320312,
+        "w": 248.146240234375,
+        "x": 591.8861694335938,
+        "y": 354.0023498535156
+      },
+      "scroll": 1558,
+      "state": "settled",
+      "targets": [
+        {
+          "time": 0
+        },
+        {
+          "time": 434.12499999999994
+        }
+      ],
+      "viewport": [
+        1200,
+        900
+      ],
+      "visibility": "visible"
+    },
+    {
+      "clientWidth": 1185,
+      "dock": "inspection-record",
+      "documentWidth": 1185,
+      "globeStates": [
+        {
+          "motion": "paused",
+          "near": "away"
+        },
+        {
+          "motion": "paused",
+          "near": "away"
+        }
+      ],
+      "hover": "running",
+      "phase": "travelling",
+      "rect": {
+        "h": 252.11550903320312,
+        "w": 291.5416564941406,
+        "x": 307.1571960449219,
+        "y": 333.1070251464844
+      },
+      "scroll": 1818,
+      "state": "settled",
+      "targets": [
+        {
+          "time": 0
+        },
+        {
+          "time": 434.12499999999994
+        }
+      ],
+      "viewport": [
+        1200,
+        900
+      ],
+      "visibility": "visible"
+    },
+    {
+      "clientWidth": 1185,
+      "dock": "inspection-record",
+      "documentWidth": 1185,
+      "globeStates": [
+        {
+          "motion": "paused",
+          "near": "away"
+        },
+        {
+          "motion": "paused",
+          "near": "away"
+        }
+      ],
+      "hover": "running",
+      "phase": "docked",
+      "rect": {
+        "h": 319.0576477050781,
+        "w": 377.80810546875,
+        "x": 119.45623016357422,
+        "y": 335.7828674316406
+      },
+      "scroll": 2086,
+      "state": "settled",
+      "targets": [
+        {
+          "time": 0
+        },
+        {
+          "time": 434.12499999999994
+        }
+      ],
+      "viewport": [
+        1200,
+        900
+      ],
+      "visibility": "visible"
+    },
+    {
+      "clientWidth": 1185,
+      "dock": "inspection-spaces",
+      "documentWidth": 1185,
+      "globeStates": [
+        {
+          "motion": "paused",
+          "near": "away"
+        },
+        {
+          "motion": "paused",
+          "near": "away"
+        }
+      ],
+      "hover": "running",
+      "phase": "docked",
+      "rect": {
+        "h": 252.5477600097656,
+        "w": 297.22296142578125,
+        "x": 722.0415649414062,
+        "y": 369.2856140136719
+      },
+      "scroll": 1298,
+      "state": "settled",
+      "targets": [
+        {
+          "time": 0
+        },
+        {
+          "time": 434.12499999999994
+        }
+      ],
+      "viewport": [
+        1200,
+        900
+      ],
+      "visibility": "visible"
+    },
+    {
+      "clientWidth": 1185,
+      "dock": "inside-the-asset",
+      "documentWidth": 1185,
+      "globeStates": [
+        {
+          "motion": "paused",
+          "near": "away"
+        },
+        {
+          "motion": "running",
+          "near": "near"
+        }
+      ],
+      "hover": "running",
+      "phase": "docked",
+      "rect": {
+        "h": 345.97509765625,
+        "w": 404.8580322265625,
+        "x": 97.25050354003906,
+        "y": 322.9171142578125
+      },
+      "scroll": 434,
+      "state": "settled",
+      "targets": [
+        {
+          "time": 0
+        },
+        {
+          "time": 434.12499999999994
+        }
+      ],
+      "viewport": [
+        1200,
+        900
+      ],
+      "visibility": "visible"
+    },
+    {
+      "clientWidth": 1185,
+      "dock": "opening",
+      "documentWidth": 1185,
+      "globeStates": [
+        {
+          "motion": "running",
+          "near": "near"
+        },
+        {
+          "motion": "paused",
+          "near": "away"
+        }
+      ],
+      "hover": "running",
+      "phase": "docked",
+      "rect": {
+        "h": 314.2964782714844,
+        "w": 372.041748046875,
+        "x": 698.01953125,
+        "y": 162.799560546875
+      },
+      "scroll": 0,
+      "state": "settled",
+      "targets": [
+        {
+          "time": 0
+        },
+        {
+          "time": 434.12499999999994
+        }
+      ],
+      "viewport": [
+        1200,
+        900
+      ],
+      "visibility": "visible"
+    },
+    {
+      "clientWidth": 1185,
+      "dock": "opening",
+      "documentWidth": 1185,
+      "globeStates": [
+        {
+          "motion": "paused",
+          "near": "away"
+        },
+        {
+          "motion": "paused",
+          "near": "away"
+        }
+      ],
+      "hover": "running",
+      "phase": "travelling",
+      "rect": {
+        "h": 275.5732421875,
+        "w": 317.3148498535156,
+        "x": 426.5653381347656,
+        "y": 231.3268890380859
+      },
+      "scroll": 217,
+      "state": "settled",
+      "targets": [
+        {
+          "time": 0
+        },
+        {
+          "time": 434.12499999999994
+        }
+      ],
+      "viewport": [
+        1200,
+        900
+      ],
+      "visibility": "visible"
+    },
+    {
+      "clientWidth": 375,
+      "dock": "opening",
+      "documentWidth": 375,
+      "globeStates": [
+        {
+          "motion": "paused",
+          "near": "away"
+        },
+        {
+          "motion": "paused",
+          "near": "away"
+        }
+      ],
+      "hover": "running",
+      "phase": "travelling",
+      "rect": {
+        "h": 55.64166259765625,
+        "w": 65.621337890625,
+        "x": 301.1759338378906,
+        "y": 469.0625
+      },
+      "scroll": 603,
+      "state": "settled",
+      "targets": [
+        {
+          "time": 144.42374999999993
+        },
+        {
+          "time": 1205.3546875
+        }
+      ],
+      "viewport": [
+        390,
+        844
+      ],
+      "visibility": "visible"
+    },
+    {
+      "clientWidth": 375,
+      "dock": "opening",
+      "documentWidth": 375,
+      "globeStates": [
+        {
+          "motion": "paused",
+          "near": "away"
+        },
+        {
+          "motion": "paused",
+          "near": "away"
+        }
+      ],
+      "hover": "running",
+      "phase": "travelling",
+      "rect": {
+        "h": 55.64166259765625,
+        "w": 65.61383056640625,
+        "x": 297.5393981933594,
+        "y": 471.08111572265625
+      },
+      "scroll": 603,
+      "state": "settled",
+      "targets": [
+        {
+          "time": 144.42374999999993
+        },
+        {
+          "time": 1205.3546875
+        }
+      ],
+      "viewport": [
+        390,
+        844
+      ],
+      "visibility": "visible"
+    }
+  ],
+  "fullJourneys": [
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "times": [
+        144.42374999999993,
+        1205.3546875,
+        2178.409375,
+        3589.596875
+      ],
+      "samples": [
+        {
+          "clientWidth": 375,
+          "dock": "opening",
+          "documentWidth": 375,
+          "globeStates": [
+            {
+              "motion": "paused",
+              "near": "away"
+            },
+            {
+              "motion": "paused",
+              "near": "away"
+            }
+          ],
+          "hover": "running",
+          "phase": "travelling",
+          "rect": {
+            "h": 56.518310546875,
+            "w": 66.32656860351562,
+            "x": 300.82330322265625,
+            "y": 517.9655151367188
+          },
+          "scroll": 398,
+          "state": "settled",
+          "targets": [
+            {
+              "time": 144.42374999999993
+            },
+            {
+              "time": 1205.3546875
+            }
+          ],
+          "viewport": [
+            390,
+            844
+          ],
+          "visibility": "visible"
+        },
+        {
+          "clientWidth": 375,
+          "dock": "inside-the-asset",
+          "documentWidth": 375,
+          "globeStates": [
+            {
+              "motion": "paused",
+              "near": "away"
+            },
+            {
+              "motion": "paused",
+              "near": "away"
+            }
+          ],
+          "hover": "running",
+          "phase": "travelling",
+          "rect": {
+            "h": 53.21282958984375,
+            "w": 63.6368408203125,
+            "x": 298.5222473144531,
+            "y": 381.1763000488281
+          },
+          "scroll": 796,
+          "state": "settled",
+          "targets": [
+            {
+              "time": 144.42374999999993
+            },
+            {
+              "time": 1205.3546875
+            }
+          ],
+          "viewport": [
+            390,
+            844
+          ],
+          "visibility": "visible"
+        },
+        {
+          "clientWidth": 375,
+          "dock": "inside-the-asset",
+          "documentWidth": 375,
+          "globeStates": [
+            {
+              "motion": "paused",
+              "near": "away"
+            },
+            {
+              "motion": "running",
+              "near": "near"
+            }
+          ],
+          "hover": "running",
+          "phase": "docked",
+          "rect": {
+            "h": 236.2408447265625,
+            "w": 276.55279541015625,
+            "x": 46.12488555908203,
+            "y": 348.129638671875
+          },
+          "scroll": 1205,
+          "state": "settled",
+          "targets": [
+            {
+              "time": 144.42374999999993
+            },
+            {
+              "time": 1205.3546875
+            }
+          ],
+          "viewport": [
+            390,
+            844
+          ],
+          "visibility": "visible"
+        },
+        {
+          "clientWidth": 375,
+          "dock": "inside-the-asset",
+          "documentWidth": 375,
+          "globeStates": [
+            {
+              "motion": "paused",
+              "near": "away"
+            },
+            {
+              "motion": "paused",
+              "near": "away"
+            }
+          ],
+          "hover": "running",
+          "phase": "travelling",
+          "rect": {
+            "h": 52.4925537109375,
+            "w": 63.05157470703125,
+            "x": 302.5450439453125,
+            "y": 512.7127075195312
+          },
+          "scroll": 1526,
+          "state": "settled",
+          "targets": [
+            {
+              "time": 144.42374999999993
+            },
+            {
+              "time": 1205.3546875
+            }
+          ],
+          "viewport": [
+            390,
+            844
+          ],
+          "visibility": "visible"
+        },
+        {
+          "clientWidth": 375,
+          "dock": "inspection-spaces",
+          "documentWidth": 375,
+          "globeStates": [
+            {
+              "motion": "paused",
+              "near": "away"
+            },
+            {
+              "motion": "paused",
+              "near": "away"
+            }
+          ],
+          "hover": "running",
+          "phase": "travelling",
+          "rect": {
+            "h": 57.034423828125,
+            "w": 66.73184204101562,
+            "x": 296.9741516113281,
+            "y": 363.79449462890625
+          },
+          "scroll": 1847,
+          "state": "settled",
+          "targets": [
+            {
+              "time": 144.42374999999993
+            },
+            {
+              "time": 1205.3546875
+            }
+          ],
+          "viewport": [
+            390,
+            844
+          ],
+          "visibility": "visible"
+        },
+        {
+          "clientWidth": 375,
+          "dock": "inspection-spaces",
+          "documentWidth": 375,
+          "globeStates": [
+            {
+              "motion": "paused",
+              "near": "away"
+            },
+            {
+              "motion": "paused",
+              "near": "away"
+            }
+          ],
+          "hover": "running",
+          "phase": "docked",
+          "rect": {
+            "h": 204.19845581054688,
+            "w": 240.3951416015625,
+            "x": 90.93749237060548,
+            "y": 364.0904235839844
+          },
+          "scroll": 2179,
+          "state": "settled",
+          "targets": [
+            {
+              "time": 144.42374999999993
+            },
+            {
+              "time": 1205.3546875
+            }
+          ],
+          "viewport": [
+            390,
+            844
+          ],
+          "visibility": "visible"
+        },
+        {
+          "clientWidth": 375,
+          "dock": "inspection-spaces",
+          "documentWidth": 375,
+          "globeStates": [
+            {
+              "motion": "paused",
+              "near": "away"
+            },
+            {
+              "motion": "paused",
+              "near": "away"
+            }
+          ],
+          "hover": "running",
+          "phase": "travelling",
+          "rect": {
+            "h": 57.60577392578125,
+            "w": 67.19451904296875,
+            "x": 299.806640625,
+            "y": 510.044677734375
+          },
+          "scroll": 2644,
+          "state": "settled",
+          "targets": [
+            {
+              "time": 144.42374999999993
+            },
+            {
+              "time": 1205.3546875
+            }
+          ],
+          "viewport": [
+            390,
+            844
+          ],
+          "visibility": "visible"
+        },
+        {
+          "clientWidth": 375,
+          "dock": "inspection-record",
+          "documentWidth": 375,
+          "globeStates": [
+            {
+              "motion": "paused",
+              "near": "away"
+            },
+            {
+              "motion": "paused",
+              "near": "away"
+            }
+          ],
+          "hover": "running",
+          "phase": "travelling",
+          "rect": {
+            "h": 54.251251220703125,
+            "w": 64.4862060546875,
+            "x": 298.112548828125,
+            "y": 364.9796142578125
+          },
+          "scroll": 3110,
+          "state": "settled",
+          "targets": [
+            {
+              "time": 144.42374999999993
+            },
+            {
+              "time": 1205.3546875
+            }
+          ],
+          "viewport": [
+            390,
+            844
+          ],
+          "visibility": "visible"
+        },
+        {
+          "clientWidth": 375,
+          "dock": "inspection-record",
+          "documentWidth": 375,
+          "globeStates": [
+            {
+              "motion": "paused",
+              "near": "away"
+            },
+            {
+              "motion": "paused",
+              "near": "away"
+            }
+          ],
+          "hover": "running",
+          "phase": "docked",
+          "rect": {
+            "h": 217.8658447265625,
+            "w": 258.0040588378906,
+            "x": 55.36016845703125,
+            "y": 357.209228515625
+          },
+          "scroll": 3590,
+          "state": "settled",
+          "targets": [
+            {
+              "time": 144.42374999999993
+            },
+            {
+              "time": 1205.3546875
+            }
+          ],
+          "viewport": [
+            390,
+            844
+          ],
+          "visibility": "visible"
+        },
+        {
+          "clientWidth": 375,
+          "dock": "inspection-spaces",
+          "documentWidth": 375,
+          "globeStates": [
+            {
+              "motion": "paused",
+              "near": "away"
+            },
+            {
+              "motion": "paused",
+              "near": "away"
+            }
+          ],
+          "hover": "running",
+          "phase": "docked",
+          "rect": {
+            "h": 204.2012634277344,
+            "w": 240.4242248535156,
+            "x": 94.34515380859376,
+            "y": 362.7907409667969
+          },
+          "scroll": 2178,
+          "state": "settled",
+          "targets": [
+            {
+              "time": 144.42374999999993
+            },
+            {
+              "time": 1205.3546875
+            }
+          ],
+          "viewport": [
+            390,
+            844
+          ],
+          "visibility": "visible"
+        },
+        {
+          "clientWidth": 375,
+          "dock": "inside-the-asset",
+          "documentWidth": 375,
+          "globeStates": [
+            {
+              "motion": "paused",
+              "near": "away"
+            },
+            {
+              "motion": "running",
+              "near": "near"
+            }
+          ],
+          "hover": "running",
+          "phase": "docked",
+          "rect": {
+            "h": 236.24008178710935,
+            "w": 276.5811767578125,
+            "x": 48.763031005859375,
+            "y": 346.8099670410156
+          },
+          "scroll": 1205,
+          "state": "settled",
+          "targets": [
+            {
+              "time": 144.42374999999993
+            },
+            {
+              "time": 1205.3546875
+            }
+          ],
+          "viewport": [
+            390,
+            844
+          ],
+          "visibility": "visible"
+        },
+        {
+          "clientWidth": 375,
+          "dock": "opening",
+          "documentWidth": 375,
+          "globeStates": [
+            {
+              "motion": "running",
+              "near": "near"
+            },
+            {
+              "motion": "paused",
+              "near": "away"
+            }
+          ],
+          "hover": "running",
+          "phase": "docked",
+          "rect": {
+            "h": 228.876708984375,
+            "w": 271.0727844238281,
+            "x": 52.14726638793945,
+            "y": 350.897216796875
+          },
+          "scroll": 144,
+          "state": "settled",
+          "targets": [
+            {
+              "time": 144.42374999999993
+            },
+            {
+              "time": 1205.3546875
+            }
+          ],
+          "viewport": [
+            390,
+            844
+          ],
+          "visibility": "visible"
+        }
+      ],
+      "allVisible": true,
+      "allNoOverflow": true,
+      "docksVisited": [
+        "inside-the-asset",
+        "inspection-spaces",
+        "inspection-record",
+        "opening"
+      ]
+    },
+    {
+      "viewport": [
+        1200,
+        900
+      ],
+      "times": [
+        0,
+        434.12499999999994,
+        1298.3515625,
+        2086.371875
+      ],
+      "samples": [
+        {
+          "clientWidth": 1185,
+          "dock": "opening",
+          "documentWidth": 1185,
+          "globeStates": [
+            {
+              "motion": "running",
+              "near": "near"
+            },
+            {
+              "motion": "paused",
+              "near": "away"
+            }
+          ],
+          "hover": "running",
+          "phase": "travelling",
+          "rect": {
+            "h": 258.7384033203125,
+            "w": 302.743896484375,
+            "x": 579.1148071289062,
+            "y": 211.7219085693359
+          },
+          "scroll": 144,
+          "state": "settled",
+          "targets": [
+            {
+              "time": 0
+            },
+            {
+              "time": 434.12499999999994
+            }
+          ],
+          "viewport": [
+            1200,
+            900
+          ],
+          "visibility": "visible"
+        },
+        {
+          "clientWidth": 1185,
+          "dock": "inside-the-asset",
+          "documentWidth": 1185,
+          "globeStates": [
+            {
+              "motion": "paused",
+              "near": "away"
+            },
+            {
+              "motion": "paused",
+              "near": "away"
+            }
+          ],
+          "hover": "running",
+          "phase": "travelling",
+          "rect": {
+            "h": 283.747314453125,
+            "w": 325.20635986328125,
+            "x": 292.42462158203125,
+            "y": 260.1624755859375
+          },
+          "scroll": 287,
+          "state": "settled",
+          "targets": [
+            {
+              "time": 0
+            },
+            {
+              "time": 434.12499999999994
+            }
+          ],
+          "viewport": [
+            1200,
+            900
+          ],
+          "visibility": "visible"
+        },
+        {
+          "clientWidth": 1185,
+          "dock": "inside-the-asset",
+          "documentWidth": 1185,
+          "globeStates": [
+            {
+              "motion": "paused",
+              "near": "away"
+            },
+            {
+              "motion": "running",
+              "near": "near"
+            }
+          ],
+          "hover": "running",
+          "phase": "docked",
+          "rect": {
+            "h": 345.96844482421875,
+            "w": 404.97418212890625,
+            "x": 105.7466278076172,
+            "y": 323.40863037109375
+          },
+          "scroll": 434,
+          "state": "settled",
+          "targets": [
+            {
+              "time": 0
+            },
+            {
+              "time": 434.12499999999994
+            }
+          ],
+          "viewport": [
+            1200,
+            900
+          ],
+          "visibility": "visible"
+        },
+        {
+          "clientWidth": 1185,
+          "dock": "inside-the-asset",
+          "documentWidth": 1185,
+          "globeStates": [
+            {
+              "motion": "paused",
+              "near": "away"
+            },
+            {
+              "motion": "running",
+              "near": "near"
+            }
+          ],
+          "hover": "running",
+          "phase": "travelling",
+          "rect": {
+            "h": 268.3057556152344,
+            "w": 307.78497314453125,
+            "x": 300.0128173828125,
+            "y": 324.2730407714844
+          },
+          "scroll": 719,
+          "state": "settled",
+          "targets": [
+            {
+              "time": 0
+            },
+            {
+              "time": 434.12499999999994
+            }
+          ],
+          "viewport": [
+            1200,
+            900
+          ],
+          "visibility": "visible"
+        },
+        {
+          "clientWidth": 1185,
+          "dock": "inspection-spaces",
+          "documentWidth": 1185,
+          "globeStates": [
+            {
+              "motion": "paused",
+              "near": "away"
+            },
+            {
+              "motion": "paused",
+              "near": "away"
+            }
+          ],
+          "hover": "running",
+          "phase": "travelling",
+          "rect": {
+            "h": 217.3002014160156,
+            "w": 255.03887939453125,
+            "x": 590.483642578125,
+            "y": 350.2069396972656
+          },
+          "scroll": 1005,
+          "state": "settled",
+          "targets": [
+            {
+              "time": 0
+            },
+            {
+              "time": 434.12499999999994
+            }
+          ],
+          "viewport": [
+            1200,
+            900
+          ],
+          "visibility": "visible"
+        },
+        {
+          "clientWidth": 1185,
+          "dock": "inspection-spaces",
+          "documentWidth": 1185,
+          "globeStates": [
+            {
+              "motion": "paused",
+              "near": "away"
+            },
+            {
+              "motion": "paused",
+              "near": "away"
+            }
+          ],
+          "hover": "running",
+          "phase": "docked",
+          "rect": {
+            "h": 252.54400634765625,
+            "w": 297.3426513671875,
+            "x": 712.7351684570312,
+            "y": 369.2750244140625
+          },
+          "scroll": 1298,
+          "state": "settled",
+          "targets": [
+            {
+              "time": 0
+            },
+            {
+              "time": 434.12499999999994
+            }
+          ],
+          "viewport": [
+            1200,
+            900
+          ],
+          "visibility": "visible"
+        },
+        {
+          "clientWidth": 1185,
+          "dock": "inspection-spaces",
+          "documentWidth": 1185,
+          "globeStates": [
+            {
+              "motion": "paused",
+              "near": "away"
+            },
+            {
+              "motion": "paused",
+              "near": "away"
+            }
+          ],
+          "hover": "running",
+          "phase": "travelling",
+          "rect": {
+            "h": 210.59207153320312,
+            "w": 248.146240234375,
+            "x": 591.8861694335938,
+            "y": 354.0023498535156
+          },
+          "scroll": 1558,
+          "state": "settled",
+          "targets": [
+            {
+              "time": 0
+            },
+            {
+              "time": 434.12499999999994
+            }
+          ],
+          "viewport": [
+            1200,
+            900
+          ],
+          "visibility": "visible"
+        },
+        {
+          "clientWidth": 1185,
+          "dock": "inspection-record",
+          "documentWidth": 1185,
+          "globeStates": [
+            {
+              "motion": "paused",
+              "near": "away"
+            },
+            {
+              "motion": "paused",
+              "near": "away"
+            }
+          ],
+          "hover": "running",
+          "phase": "travelling",
+          "rect": {
+            "h": 252.11550903320312,
+            "w": 291.5416564941406,
+            "x": 307.1571960449219,
+            "y": 333.1070251464844
+          },
+          "scroll": 1818,
+          "state": "settled",
+          "targets": [
+            {
+              "time": 0
+            },
+            {
+              "time": 434.12499999999994
+            }
+          ],
+          "viewport": [
+            1200,
+            900
+          ],
+          "visibility": "visible"
+        },
+        {
+          "clientWidth": 1185,
+          "dock": "inspection-record",
+          "documentWidth": 1185,
+          "globeStates": [
+            {
+              "motion": "paused",
+              "near": "away"
+            },
+            {
+              "motion": "paused",
+              "near": "away"
+            }
+          ],
+          "hover": "running",
+          "phase": "docked",
+          "rect": {
+            "h": 319.0576477050781,
+            "w": 377.80810546875,
+            "x": 119.45623016357422,
+            "y": 335.7828674316406
+          },
+          "scroll": 2086,
+          "state": "settled",
+          "targets": [
+            {
+              "time": 0
+            },
+            {
+              "time": 434.12499999999994
+            }
+          ],
+          "viewport": [
+            1200,
+            900
+          ],
+          "visibility": "visible"
+        },
+        {
+          "clientWidth": 1185,
+          "dock": "inspection-spaces",
+          "documentWidth": 1185,
+          "globeStates": [
+            {
+              "motion": "paused",
+              "near": "away"
+            },
+            {
+              "motion": "paused",
+              "near": "away"
+            }
+          ],
+          "hover": "running",
+          "phase": "docked",
+          "rect": {
+            "h": 252.5477600097656,
+            "w": 297.22296142578125,
+            "x": 722.0415649414062,
+            "y": 369.2856140136719
+          },
+          "scroll": 1298,
+          "state": "settled",
+          "targets": [
+            {
+              "time": 0
+            },
+            {
+              "time": 434.12499999999994
+            }
+          ],
+          "viewport": [
+            1200,
+            900
+          ],
+          "visibility": "visible"
+        },
+        {
+          "clientWidth": 1185,
+          "dock": "inside-the-asset",
+          "documentWidth": 1185,
+          "globeStates": [
+            {
+              "motion": "paused",
+              "near": "away"
+            },
+            {
+              "motion": "running",
+              "near": "near"
+            }
+          ],
+          "hover": "running",
+          "phase": "docked",
+          "rect": {
+            "h": 345.97509765625,
+            "w": 404.8580322265625,
+            "x": 97.25050354003906,
+            "y": 322.9171142578125
+          },
+          "scroll": 434,
+          "state": "settled",
+          "targets": [
+            {
+              "time": 0
+            },
+            {
+              "time": 434.12499999999994
+            }
+          ],
+          "viewport": [
+            1200,
+            900
+          ],
+          "visibility": "visible"
+        },
+        {
+          "clientWidth": 1185,
+          "dock": "opening",
+          "documentWidth": 1185,
+          "globeStates": [
+            {
+              "motion": "running",
+              "near": "near"
+            },
+            {
+              "motion": "paused",
+              "near": "away"
+            }
+          ],
+          "hover": "running",
+          "phase": "docked",
+          "rect": {
+            "h": 314.2964782714844,
+            "w": 372.041748046875,
+            "x": 698.01953125,
+            "y": 162.799560546875
+          },
+          "scroll": 0,
+          "state": "settled",
+          "targets": [
+            {
+              "time": 0
+            },
+            {
+              "time": 434.12499999999994
+            }
+          ],
+          "viewport": [
+            1200,
+            900
+          ],
+          "visibility": "visible"
+        }
+      ],
+      "allVisible": true,
+      "allNoOverflow": true,
+      "docksVisited": [
+        "inside-the-asset",
+        "inspection-spaces",
+        "inspection-record",
+        "opening"
+      ]
+    }
+  ],
+  "menu": {
+    "before": {
+      "clientWidth": 375,
+      "dock": "opening",
+      "documentWidth": 375,
+      "globeStates": [
+        {
+          "motion": "paused",
+          "near": "away"
+        },
+        {
+          "motion": "paused",
+          "near": "away"
+        }
+      ],
+      "hover": "running",
+      "phase": "travelling",
+      "rect": {
+        "h": 55.64166259765625,
+        "w": 65.61383056640625,
+        "x": 297.5393981933594,
+        "y": 471.08111572265625
+      },
+      "scroll": 603,
+      "state": "settled",
+      "targets": [
+        {
+          "time": 144.42374999999993
+        },
+        {
+          "time": 1205.3546875
+        }
+      ],
+      "viewport": [
+        390,
+        844
+      ],
+      "visibility": "visible"
+    },
+    "paused": {
+      "hover": "paused",
+      "inert": true,
+      "state": "paused",
+      "visibility": "hidden"
+    },
+    "after": {
+      "clientWidth": 375,
+      "dock": "opening",
+      "documentWidth": 375,
+      "globeStates": [
+        {
+          "motion": "paused",
+          "near": "away"
+        },
+        {
+          "motion": "paused",
+          "near": "away"
+        }
+      ],
+      "hover": "running",
+      "phase": "travelling",
+      "rect": {
+        "h": 55.650482177734375,
+        "w": 65.62847900390625,
+        "x": 300.9857482910156,
+        "y": 471.6845397949219
+      },
+      "scroll": 602,
+      "state": "settled",
+      "targets": [
+        {
+          "time": 144.42374999999993
+        },
+        {
+          "time": 1205.3546875
+        }
+      ],
+      "viewport": [
+        390,
+        844
+      ],
+      "visibility": "visible"
+    }
+  },
+  "outside": {
+    "clientWidth": 375,
+    "dock": "inspection-record",
+    "documentWidth": 375,
+    "globeStates": [
+      {
+        "motion": "paused",
+        "near": "away"
+      },
+      {
+        "motion": "paused",
+        "near": "away"
+      }
+    ],
+    "hover": "paused",
+    "phase": "docked",
+    "rect": {
+      "h": 188.66143798828125,
+      "w": 224.55453491210935,
+      "x": 98.75924682617188,
+      "y": 76.6532211303711
+    },
+    "scroll": 4227,
+    "state": "offscreen",
+    "targets": [
+      {
+        "time": 144.42374999999993
+      },
+      {
+        "time": 1205.3546875
+      }
+    ],
+    "viewport": [
+      390,
+      844
+    ],
+    "visibility": "hidden"
+  },
+  "returning": {
+    "clientWidth": 375,
+    "dock": "inspection-record",
+    "documentWidth": 375,
+    "globeStates": [
+      {
+        "motion": "paused",
+        "near": "away"
+      },
+      {
+        "motion": "paused",
+        "near": "away"
+      }
+    ],
+    "hover": "running",
+    "phase": "docked",
+    "rect": {
+      "h": 217.86517333984375,
+      "w": 258.03125,
+      "x": 58.484375,
+      "y": 148.86175537109375
+    },
+    "scroll": 3796,
+    "state": "settled",
+    "targets": [
+      {
+        "time": 144.42374999999993
+      },
+      {
+        "time": 1205.3546875
+      }
+    ],
+    "viewport": [
+      390,
+      844
+    ],
+    "visibility": "visible"
+  },
+  "limits": "Native in-app browser scrolling, production responsive bounds and screenshots. Hidden/reduced/no-JS/network emulation, other engines, physical touch devices, actual zoom and field performance are not claimed. Hidden/reduced/static lifecycle paths are covered by source review and deterministic tests."
+}

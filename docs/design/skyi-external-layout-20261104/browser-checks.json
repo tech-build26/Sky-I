@@ -1,0 +1,173 @@
+{
+  "records": [
+    {
+      "airspaces": [
+        {
+          "bottom": 659.109375,
+          "height": 260,
+          "left": 790.40625,
+          "right": 1296.71875,
+          "top": 399.109375,
+          "width": 506.3125,
+          "x": 790.40625,
+          "y": 399.109375
+        },
+        {
+          "bottom": 0,
+          "height": 0,
+          "left": 0,
+          "right": 0,
+          "top": 0,
+          "width": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "bottom": 0,
+          "height": 0,
+          "left": 0,
+          "right": 0,
+          "top": 0,
+          "width": 0,
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "column": {
+        "bottom": 945.640625,
+        "height": 944.09375,
+        "left": 63.359375,
+        "right": 1361.625,
+        "top": 1.546875,
+        "width": 1298.265625,
+        "x": 63.359375,
+        "y": 1.546875
+      },
+      "height": 900,
+      "overflow": 0,
+      "sectionHeight": 1114.09375,
+      "view": "1440 assets",
+      "width": 1440
+    },
+    {
+      "open": [
+        "Towers & stacks"
+      ],
+      "surfaces": [
+        {
+          "height": 0,
+          "width": 0
+        },
+        {
+          "height": 260,
+          "width": 506.3125
+        },
+        {
+          "height": 0,
+          "width": 0
+        }
+      ],
+      "view": "1440 towers keyboard"
+    },
+    {
+      "column": {
+        "bottom": 810.5,
+        "height": 601,
+        "left": 63.359375,
+        "right": 1361.625,
+        "top": 209.5,
+        "width": 1298.265625,
+        "x": 63.359375,
+        "y": 209.5
+      },
+      "height": 900,
+      "overflow": 0,
+      "sectionHeight": 771,
+      "steps": [
+        {
+          "bottom": 271.9375,
+          "height": 36.4375,
+          "left": 839.484375,
+          "right": 1361.625,
+          "top": 235.5,
+          "width": 522.140625,
+          "x": 839.484375,
+          "y": 235.5
+        },
+        {
+          "bottom": 424.09375,
+          "height": 36.4375,
+          "left": 839.484375,
+          "right": 1361.625,
+          "top": 387.65625,
+          "width": 522.140625,
+          "x": 839.484375,
+          "y": 387.65625
+        },
+        {
+          "bottom": 576.25,
+          "height": 36.4375,
+          "left": 839.484375,
+          "right": 1361.625,
+          "top": 539.8125,
+          "width": 522.140625,
+          "x": 839.484375,
+          "y": 539.8125
+        }
+      ],
+      "view": "1440 planning",
+      "width": 1440
+    },
+    {
+      "airspace": {
+        "bottom": 454.15625,
+        "height": 295.09375,
+        "left": 28,
+        "right": 461.359375,
+        "top": 159.0625,
+        "width": 433.359375,
+        "x": 28,
+        "y": 159.0625
+      },
+      "height": 768,
+      "overflow": 0,
+      "view": "1024 planning",
+      "width": 1024
+    },
+    {
+      "columnWidth": 953,
+      "height": 768,
+      "overflow": 0,
+      "view": "1024 assets",
+      "width": 1024
+    },
+    {
+      "airspaceDisplay": "none",
+      "flight": "flying",
+      "height": 932,
+      "overflow": 0,
+      "view": "430 planning",
+      "width": 430
+    },
+    {
+      "airspaces": [
+        "none",
+        "none",
+        "none"
+      ],
+      "height": 932,
+      "overflow": 0,
+      "view": "430 assets",
+      "width": 430
+    },
+    {
+      "flight": "offscreen",
+      "height": 390,
+      "opacity": "0",
+      "overflow": 0,
+      "view": "844 short landscape",
+      "width": 844
+    }
+  ],
+  "limits": "Desktop browser viewport checks, not physical device testing. Existing reduced/static/menu/hidden guards are retained and source/SSR or deterministic-test verified; no live OS preference or script toggle in this pass."
+}

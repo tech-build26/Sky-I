@@ -1,0 +1,28 @@
+{
+  "origin": "http://localhost:3017",
+  "pages": 7,
+  "localLinks": 202,
+  "media": [
+    {
+      "video": "/videos/internal-inspection.mp4",
+      "bytes": 10063597,
+      "sha256": "40fed4dc574aa30b402ff970d9e0c0537b6da447e0f89496d8f9697a030d5cb1",
+      "range": 206,
+      "poster": "/images/skyi/films/internal-view.jpg"
+    },
+    {
+      "video": "/videos/downward-inspection.mp4",
+      "bytes": 12323153,
+      "sha256": "1e9cd5dd57182a1014139943112f88aee8794c102817904e2675405793ca26dc",
+      "range": 206,
+      "poster": "/images/skyi/films/downward-view.jpg"
+    },
+    {
+      "video": "/videos/external-operator-inspection.mp4",
+      "bytes": 17353414,
+      "sha256": "62840fdf8875f2e47ff92ea7af2f4c25b0d221c1af33618c328fe29abcd63d9c",
+      "range": 206,
+      "poster": "/images/skyi/films/external-operator.jpg"
+    }
+  ]
+}

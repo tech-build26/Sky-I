@@ -1,0 +1,841 @@
+{
+  "origin": "http://localhost:3018",
+  "reducedMotionGeometry": true,
+  "records": [
+    {
+      "width": 320,
+      "height": 740,
+      "section": "#opening",
+      "scrollWidth": 320,
+      "padding": "120px 0px 0px",
+      "controls": [],
+      "heroLines": [
+        {
+          "text": "Your site.",
+          "height": 44.625,
+          "font": 49.6
+        },
+        {
+          "text": "Our attention.",
+          "height": 44.625,
+          "font": 49.6
+        },
+        {
+          "text": "Let’s talk.",
+          "height": 44.625,
+          "font": 49.6
+        }
+      ]
+    },
+    {
+      "width": 320,
+      "height": 740,
+      "section": "#contact",
+      "scrollWidth": 320,
+      "padding": "64px 0px",
+      "controls": [
+        {
+          "tag": "INPUT",
+          "left": 20,
+          "right": 151
+        },
+        {
+          "tag": "INPUT",
+          "left": 169,
+          "right": 300
+        },
+        {
+          "tag": "SELECT",
+          "left": 20,
+          "right": 300
+        },
+        {
+          "tag": "TEXTAREA",
+          "left": 20,
+          "right": 300
+        }
+      ],
+      "heroLines": []
+    },
+    {
+      "width": 320,
+      "height": 740,
+      "section": "#offices",
+      "scrollWidth": 320,
+      "padding": "64px 0px",
+      "controls": [
+        {
+          "tag": "SUMMARY",
+          "left": 20,
+          "right": 300
+        },
+        {
+          "tag": "IFRAME",
+          "left": 20,
+          "right": 300
+        },
+        {
+          "tag": "SUMMARY",
+          "left": 20,
+          "right": 300
+        }
+      ],
+      "heroLines": []
+    },
+    {
+      "width": 320,
+      "height": 740,
+      "section": "#contact-questions",
+      "scrollWidth": 320,
+      "padding": "64px 0px",
+      "controls": [
+        {
+          "tag": "SUMMARY",
+          "left": 20,
+          "right": 300
+        },
+        {
+          "tag": "SUMMARY",
+          "left": 20,
+          "right": 300
+        },
+        {
+          "tag": "SUMMARY",
+          "left": 20,
+          "right": 300
+        },
+        {
+          "tag": "SUMMARY",
+          "left": 20,
+          "right": 300
+        }
+      ],
+      "heroLines": []
+    },
+    {
+      "width": 320,
+      "height": 740,
+      "section": "#skyi-footer",
+      "scrollWidth": 320,
+      "padding": "28px 0px 10px",
+      "controls": [],
+      "heroLines": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "section": "#opening",
+      "scrollWidth": 390,
+      "padding": "120px 0px 0px",
+      "controls": [],
+      "heroLines": [
+        {
+          "text": "Your site.",
+          "height": 44.625,
+          "font": 49.6
+        },
+        {
+          "text": "Our attention.",
+          "height": 44.625,
+          "font": 49.6
+        },
+        {
+          "text": "Let’s talk.",
+          "height": 44.625,
+          "font": 49.6
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "section": "#contact",
+      "scrollWidth": 390,
+      "padding": "64px 0px",
+      "controls": [
+        {
+          "tag": "INPUT",
+          "left": 20,
+          "right": 186
+        },
+        {
+          "tag": "INPUT",
+          "left": 204,
+          "right": 370
+        },
+        {
+          "tag": "SELECT",
+          "left": 20,
+          "right": 370
+        },
+        {
+          "tag": "TEXTAREA",
+          "left": 20,
+          "right": 370
+        }
+      ],
+      "heroLines": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "section": "#offices",
+      "scrollWidth": 390,
+      "padding": "64px 0px",
+      "controls": [
+        {
+          "tag": "SUMMARY",
+          "left": 20,
+          "right": 370
+        },
+        {
+          "tag": "IFRAME",
+          "left": 20,
+          "right": 370
+        },
+        {
+          "tag": "SUMMARY",
+          "left": 20,
+          "right": 370
+        }
+      ],
+      "heroLines": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "section": "#contact-questions",
+      "scrollWidth": 390,
+      "padding": "64px 0px",
+      "controls": [
+        {
+          "tag": "SUMMARY",
+          "left": 20,
+          "right": 370
+        },
+        {
+          "tag": "SUMMARY",
+          "left": 20,
+          "right": 370
+        },
+        {
+          "tag": "SUMMARY",
+          "left": 20,
+          "right": 370
+        },
+        {
+          "tag": "SUMMARY",
+          "left": 20,
+          "right": 370
+        }
+      ],
+      "heroLines": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "section": "#skyi-footer",
+      "scrollWidth": 390,
+      "padding": "28px 0px 10px",
+      "controls": [],
+      "heroLines": []
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "section": "#opening",
+      "scrollWidth": 768,
+      "padding": "132px 0px 0px",
+      "controls": [],
+      "heroLines": [
+        {
+          "text": "Your site.",
+          "height": 57.59375,
+          "font": 64
+        },
+        {
+          "text": "Our attention.",
+          "height": 57.59375,
+          "font": 64
+        },
+        {
+          "text": "Let’s talk.",
+          "height": 57.59375,
+          "font": 64
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "section": "#contact",
+      "scrollWidth": 768,
+      "padding": "64px 0px",
+      "controls": [
+        {
+          "tag": "INPUT",
+          "left": 424,
+          "right": 553
+        },
+        {
+          "tag": "INPUT",
+          "left": 579,
+          "right": 709
+        },
+        {
+          "tag": "SELECT",
+          "left": 424,
+          "right": 709
+        },
+        {
+          "tag": "TEXTAREA",
+          "left": 424,
+          "right": 709
+        }
+      ],
+      "heroLines": []
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "section": "#offices",
+      "scrollWidth": 768,
+      "padding": "64px 0px",
+      "controls": [
+        {
+          "tag": "SUMMARY",
+          "left": 38,
+          "right": 301
+        },
+        {
+          "tag": "IFRAME",
+          "left": 329,
+          "right": 730
+        },
+        {
+          "tag": "SUMMARY",
+          "left": 38,
+          "right": 301
+        }
+      ],
+      "heroLines": []
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "section": "#contact-questions",
+      "scrollWidth": 768,
+      "padding": "64px 0px",
+      "controls": [
+        {
+          "tag": "SUMMARY",
+          "left": 382,
+          "right": 730
+        },
+        {
+          "tag": "SUMMARY",
+          "left": 382,
+          "right": 730
+        },
+        {
+          "tag": "SUMMARY",
+          "left": 382,
+          "right": 730
+        },
+        {
+          "tag": "SUMMARY",
+          "left": 382,
+          "right": 730
+        }
+      ],
+      "heroLines": []
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "section": "#skyi-footer",
+      "scrollWidth": 768,
+      "padding": "32px 0px 10px",
+      "controls": [],
+      "heroLines": []
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "section": "#opening",
+      "scrollWidth": 844,
+      "padding": "132px 0px 0px",
+      "controls": [],
+      "heroLines": [
+        {
+          "text": "Your site.",
+          "height": 59.234375,
+          "font": 65.832
+        },
+        {
+          "text": "Our attention.",
+          "height": 59.234375,
+          "font": 65.832
+        },
+        {
+          "text": "Let’s talk.",
+          "height": 59.234375,
+          "font": 65.832
+        }
+      ]
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "section": "#contact",
+      "scrollWidth": 844,
+      "padding": "64px 0px",
+      "controls": [
+        {
+          "tag": "INPUT",
+          "left": 466,
+          "right": 609
+        },
+        {
+          "tag": "INPUT",
+          "left": 635,
+          "right": 779
+        },
+        {
+          "tag": "SELECT",
+          "left": 466,
+          "right": 779
+        },
+        {
+          "tag": "TEXTAREA",
+          "left": 466,
+          "right": 779
+        }
+      ],
+      "heroLines": []
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "section": "#offices",
+      "scrollWidth": 844,
+      "padding": "64px 0px",
+      "controls": [
+        {
+          "tag": "SUMMARY",
+          "left": 42,
+          "right": 333
+        },
+        {
+          "tag": "IFRAME",
+          "left": 361,
+          "right": 802
+        },
+        {
+          "tag": "SUMMARY",
+          "left": 42,
+          "right": 333
+        }
+      ],
+      "heroLines": []
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "section": "#contact-questions",
+      "scrollWidth": 844,
+      "padding": "64px 0px",
+      "controls": [
+        {
+          "tag": "SUMMARY",
+          "left": 420,
+          "right": 802
+        },
+        {
+          "tag": "SUMMARY",
+          "left": 420,
+          "right": 802
+        },
+        {
+          "tag": "SUMMARY",
+          "left": 420,
+          "right": 802
+        },
+        {
+          "tag": "SUMMARY",
+          "left": 420,
+          "right": 802
+        }
+      ],
+      "heroLines": []
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "section": "#skyi-footer",
+      "scrollWidth": 844,
+      "padding": "32px 0px 10px",
+      "controls": [],
+      "heroLines": []
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "section": "#opening",
+      "scrollWidth": 1024,
+      "padding": "133.12px 0px 0px",
+      "controls": [],
+      "heroLines": [
+        {
+          "text": "Your site.",
+          "height": 71.875,
+          "font": 79.872
+        },
+        {
+          "text": "Our attention.",
+          "height": 71.875,
+          "font": 79.872
+        },
+        {
+          "text": "Let’s talk.",
+          "height": 71.875,
+          "font": 79.872
+        }
+      ]
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "section": "#contact",
+      "scrollWidth": 1024,
+      "padding": "71.68px 0px",
+      "controls": [
+        {
+          "tag": "INPUT",
+          "left": 565,
+          "right": 742
+        },
+        {
+          "tag": "INPUT",
+          "left": 768,
+          "right": 945
+        },
+        {
+          "tag": "SELECT",
+          "left": 565,
+          "right": 945
+        },
+        {
+          "tag": "TEXTAREA",
+          "left": 565,
+          "right": 945
+        }
+      ],
+      "heroLines": []
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "section": "#offices",
+      "scrollWidth": 1024,
+      "padding": "71.68px 0px",
+      "controls": [
+        {
+          "tag": "SUMMARY",
+          "left": 51,
+          "right": 410
+        },
+        {
+          "tag": "IFRAME",
+          "left": 438,
+          "right": 973
+        },
+        {
+          "tag": "SUMMARY",
+          "left": 51,
+          "right": 410
+        }
+      ],
+      "heroLines": []
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "section": "#contact-questions",
+      "scrollWidth": 1024,
+      "padding": "71.68px 0px",
+      "controls": [
+        {
+          "tag": "SUMMARY",
+          "left": 509,
+          "right": 973
+        },
+        {
+          "tag": "SUMMARY",
+          "left": 509,
+          "right": 973
+        },
+        {
+          "tag": "SUMMARY",
+          "left": 509,
+          "right": 973
+        },
+        {
+          "tag": "SUMMARY",
+          "left": 509,
+          "right": 973
+        }
+      ],
+      "heroLines": []
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "section": "#skyi-footer",
+      "scrollWidth": 1024,
+      "padding": "32px 0px 10px",
+      "controls": [],
+      "heroLines": []
+    },
+    {
+      "width": 1440,
+      "height": 1000,
+      "section": "#opening",
+      "scrollWidth": 1440,
+      "padding": "187.2px 0px 0px",
+      "controls": [],
+      "heroLines": [
+        {
+          "text": "Your site.",
+          "height": 106.265625,
+          "font": 118.08
+        },
+        {
+          "text": "Our attention.",
+          "height": 106.265625,
+          "font": 118.08
+        },
+        {
+          "text": "Let’s talk.",
+          "height": 106.265625,
+          "font": 118.08
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 1000,
+      "section": "#contact",
+      "scrollWidth": 1440,
+      "padding": "100.8px 0px",
+      "controls": [
+        {
+          "tag": "INPUT",
+          "left": 795,
+          "right": 1049
+        },
+        {
+          "tag": "INPUT",
+          "left": 1075,
+          "right": 1329
+        },
+        {
+          "tag": "SELECT",
+          "left": 795,
+          "right": 1329
+        },
+        {
+          "tag": "TEXTAREA",
+          "left": 795,
+          "right": 1329
+        }
+      ],
+      "heroLines": []
+    },
+    {
+      "width": 1440,
+      "height": 1000,
+      "section": "#offices",
+      "scrollWidth": 1440,
+      "padding": "100.8px 0px",
+      "controls": [
+        {
+          "tag": "SUMMARY",
+          "left": 72,
+          "right": 524
+        },
+        {
+          "tag": "IFRAME",
+          "left": 564,
+          "right": 1368
+        },
+        {
+          "tag": "SUMMARY",
+          "left": 72,
+          "right": 524
+        }
+      ],
+      "heroLines": []
+    },
+    {
+      "width": 1440,
+      "height": 1000,
+      "section": "#contact-questions",
+      "scrollWidth": 1440,
+      "padding": "100.8px 0px",
+      "controls": [
+        {
+          "tag": "SUMMARY",
+          "left": 716,
+          "right": 1368
+        },
+        {
+          "tag": "SUMMARY",
+          "left": 716,
+          "right": 1368
+        },
+        {
+          "tag": "SUMMARY",
+          "left": 716,
+          "right": 1368
+        },
+        {
+          "tag": "SUMMARY",
+          "left": 716,
+          "right": 1368
+        }
+      ],
+      "heroLines": []
+    },
+    {
+      "width": 1440,
+      "height": 1000,
+      "section": "#skyi-footer",
+      "scrollWidth": 1440,
+      "padding": "32px 0px 10px",
+      "controls": [],
+      "heroLines": []
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "section": "#opening",
+      "scrollWidth": 1920,
+      "padding": "188px 0px 0px",
+      "controls": [],
+      "heroLines": [
+        {
+          "text": "Your site.",
+          "height": 126.703125,
+          "font": 140.8
+        },
+        {
+          "text": "Our attention.",
+          "height": 126.703125,
+          "font": 140.8
+        },
+        {
+          "text": "Let’s talk.",
+          "height": 126.703125,
+          "font": 140.8
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "section": "#contact",
+      "scrollWidth": 1920,
+      "padding": "112px 0px",
+      "controls": [
+        {
+          "tag": "INPUT",
+          "left": 1042,
+          "right": 1327
+        },
+        {
+          "tag": "INPUT",
+          "left": 1353,
+          "right": 1638
+        },
+        {
+          "tag": "SELECT",
+          "left": 1042,
+          "right": 1638
+        },
+        {
+          "tag": "TEXTAREA",
+          "left": 1042,
+          "right": 1638
+        }
+      ],
+      "heroLines": []
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "section": "#offices",
+      "scrollWidth": 1920,
+      "padding": "112px 0px",
+      "controls": [
+        {
+          "tag": "SUMMARY",
+          "left": 240,
+          "right": 747
+        },
+        {
+          "tag": "IFRAME",
+          "left": 787,
+          "right": 1680
+        },
+        {
+          "tag": "SUMMARY",
+          "left": 240,
+          "right": 747
+        }
+      ],
+      "heroLines": []
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "section": "#contact-questions",
+      "scrollWidth": 1920,
+      "padding": "112px 0px",
+      "controls": [
+        {
+          "tag": "SUMMARY",
+          "left": 949,
+          "right": 1680
+        },
+        {
+          "tag": "SUMMARY",
+          "left": 949,
+          "right": 1680
+        },
+        {
+          "tag": "SUMMARY",
+          "left": 949,
+          "right": 1680
+        },
+        {
+          "tag": "SUMMARY",
+          "left": 949,
+          "right": 1680
+        }
+      ],
+      "heroLines": []
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "section": "#skyi-footer",
+      "scrollWidth": 1920,
+      "padding": "32px 0px 10px",
+      "controls": [],
+      "heroLines": []
+    }
+  ],
+  "touchOfficeSelection": true,
+  "imageAndMapFailureLinks": true
+}

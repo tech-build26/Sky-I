@@ -1,0 +1,612 @@
+{
+  "layouts": [
+    {
+      "captionGap": 25,
+      "headings": [
+        {
+          "emColor": "rgb(1, 176, 252)",
+          "font": "70.4px",
+          "id": "washing-title",
+          "scroll": 271,
+          "width": 265
+        },
+        {
+          "emColor": "rgb(1, 176, 252)",
+          "font": "52px",
+          "id": "perspective-title",
+          "scroll": 265,
+          "width": 265
+        },
+        {
+          "emColor": "rgb(1, 176, 252)",
+          "font": "52.8px",
+          "id": "brief-title",
+          "scroll": 265,
+          "width": 265
+        },
+        {
+          "emColor": "rgb(1, 176, 252)",
+          "font": "48px",
+          "id": "questions-title",
+          "scroll": 265,
+          "width": 265
+        },
+        {
+          "emColor": "rgb(1, 176, 252)",
+          "font": "51.2px",
+          "id": "enquiry-title",
+          "scroll": 269,
+          "width": 265
+        }
+      ],
+      "images": [
+        {
+          "alt": "Supplied window-washing drone with its cleaning attachment",
+          "loaded": false
+        },
+        {
+          "alt": "Illustration of a cleaning drone beside a glazed building at sunset",
+          "loaded": true
+        }
+      ],
+      "overflow": 0,
+      "selects": [
+        {
+          "scroll": 213,
+          "width": 213
+        },
+        {
+          "scroll": 213,
+          "width": 213
+        },
+        {
+          "scroll": 213,
+          "width": 213
+        }
+      ],
+      "viewport": [
+        320,
+        740
+      ]
+    },
+    {
+      "captionGap": 25,
+      "headings": [
+        {
+          "emColor": "rgb(1, 176, 252)",
+          "font": "85.8px",
+          "id": "washing-title",
+          "scroll": 342,
+          "width": 335
+        },
+        {
+          "emColor": "rgb(1, 176, 252)",
+          "font": "52px",
+          "id": "perspective-title",
+          "scroll": 335,
+          "width": 335
+        },
+        {
+          "emColor": "rgb(1, 176, 252)",
+          "font": "52.8px",
+          "id": "brief-title",
+          "scroll": 335,
+          "width": 335
+        },
+        {
+          "emColor": "rgb(1, 176, 252)",
+          "font": "48px",
+          "id": "questions-title",
+          "scroll": 335,
+          "width": 335
+        },
+        {
+          "emColor": "rgb(1, 176, 252)",
+          "font": "51.2px",
+          "id": "enquiry-title",
+          "scroll": 339,
+          "width": 335
+        }
+      ],
+      "images": [
+        {
+          "alt": "Supplied window-washing drone with its cleaning attachment",
+          "loaded": false
+        },
+        {
+          "alt": "Illustration of a cleaning drone beside a glazed building at sunset",
+          "loaded": true
+        }
+      ],
+      "overflow": 0,
+      "selects": [
+        {
+          "scroll": 283,
+          "width": 283
+        },
+        {
+          "scroll": 283,
+          "width": 283
+        },
+        {
+          "scroll": 283,
+          "width": 283
+        }
+      ],
+      "viewport": [
+        390,
+        844
+      ]
+    },
+    {
+      "captionGap": 25,
+      "headings": [
+        {
+          "emColor": "rgb(1, 176, 252)",
+          "font": "86.016px",
+          "id": "washing-title",
+          "scroll": 354,
+          "width": 348
+        },
+        {
+          "emColor": "rgb(1, 176, 252)",
+          "font": "65.28px",
+          "id": "perspective-title",
+          "scroll": 676,
+          "width": 676
+        },
+        {
+          "emColor": "rgb(1, 176, 252)",
+          "font": "56px",
+          "id": "brief-title",
+          "scroll": 270,
+          "width": 270
+        },
+        {
+          "emColor": "rgb(1, 176, 252)",
+          "font": "54.4px",
+          "id": "questions-title",
+          "scroll": 676,
+          "width": 676
+        },
+        {
+          "emColor": "rgb(1, 176, 252)",
+          "font": "64.512px",
+          "id": "enquiry-title",
+          "scroll": 681,
+          "width": 676
+        }
+      ],
+      "images": [
+        {
+          "alt": "Supplied window-washing drone with its cleaning attachment",
+          "loaded": false
+        },
+        {
+          "alt": "Illustration of a cleaning drone beside a glazed building at sunset",
+          "loaded": true
+        }
+      ],
+      "overflow": 0,
+      "selects": [
+        {
+          "scroll": 303,
+          "width": 303
+        },
+        {
+          "scroll": 303,
+          "width": 303
+        },
+        {
+          "scroll": 303,
+          "width": 303
+        }
+      ],
+      "viewport": [
+        768,
+        1024
+      ]
+    },
+    {
+      "captionGap": 25,
+      "headings": [
+        {
+          "emColor": "rgb(1, 176, 252)",
+          "font": "114.688px",
+          "id": "washing-title",
+          "scroll": 475,
+          "width": 466
+        },
+        {
+          "emColor": "rgb(1, 176, 252)",
+          "font": "87.04px",
+          "id": "perspective-title",
+          "scroll": 907,
+          "width": 907
+        },
+        {
+          "emColor": "rgb(1, 176, 252)",
+          "font": "57.344px",
+          "id": "brief-title",
+          "scroll": 362,
+          "width": 362
+        },
+        {
+          "emColor": "rgb(1, 176, 252)",
+          "font": "65.536px",
+          "id": "questions-title",
+          "scroll": 907,
+          "width": 907
+        },
+        {
+          "emColor": "rgb(1, 176, 252)",
+          "font": "86.016px",
+          "id": "enquiry-title",
+          "scroll": 913,
+          "width": 907
+        }
+      ],
+      "images": [
+        {
+          "alt": "Supplied window-washing drone with its cleaning attachment",
+          "loaded": false
+        },
+        {
+          "alt": "Illustration of a cleaning drone beside a glazed building at sunset",
+          "loaded": true
+        }
+      ],
+      "overflow": 0,
+      "selects": [
+        {
+          "scroll": 428,
+          "width": 428
+        },
+        {
+          "scroll": 428,
+          "width": 428
+        },
+        {
+          "scroll": 428,
+          "width": 428
+        }
+      ],
+      "viewport": [
+        1024,
+        768
+      ]
+    },
+    {
+      "captionGap": 25,
+      "headings": [
+        {
+          "emColor": "rgb(1, 176, 252)",
+          "font": "152.64px",
+          "id": "washing-title",
+          "scroll": 671,
+          "width": 658
+        },
+        {
+          "emColor": "rgb(1, 176, 252)",
+          "font": "122.4px",
+          "id": "perspective-title",
+          "scroll": 1281,
+          "width": 1281
+        },
+        {
+          "emColor": "rgb(1, 176, 252)",
+          "font": "80.64px",
+          "id": "brief-title",
+          "scroll": 501,
+          "width": 501
+        },
+        {
+          "emColor": "rgb(1, 176, 252)",
+          "font": "92.16px",
+          "id": "questions-title",
+          "scroll": 960,
+          "width": 960
+        },
+        {
+          "emColor": "rgb(1, 176, 252)",
+          "font": "120.96px",
+          "id": "enquiry-title",
+          "scroll": 1291,
+          "width": 1281
+        }
+      ],
+      "images": [
+        {
+          "alt": "Supplied window-washing drone with its cleaning attachment",
+          "loaded": false
+        },
+        {
+          "alt": "Illustration of a cleaning drone beside a glazed building at sunset",
+          "loaded": true
+        }
+      ],
+      "overflow": 0,
+      "selects": [
+        {
+          "scroll": 566,
+          "width": 566
+        },
+        {
+          "scroll": 566,
+          "width": 566
+        },
+        {
+          "scroll": 566,
+          "width": 566
+        }
+      ],
+      "viewport": [
+        1440,
+        900
+      ]
+    },
+    {
+      "captionGap": 25,
+      "headings": [
+        {
+          "emColor": "rgb(1, 176, 252)",
+          "font": "171.2px",
+          "id": "washing-title",
+          "scroll": 754,
+          "width": 740
+        },
+        {
+          "emColor": "rgb(1, 176, 252)",
+          "font": "136px",
+          "id": "perspective-title",
+          "scroll": 1440,
+          "width": 1440
+        },
+        {
+          "emColor": "rgb(1, 176, 252)",
+          "font": "92.8px",
+          "id": "brief-title",
+          "scroll": 563,
+          "width": 563
+        },
+        {
+          "emColor": "rgb(1, 176, 252)",
+          "font": "96px",
+          "id": "questions-title",
+          "scroll": 960,
+          "width": 960
+        },
+        {
+          "emColor": "rgb(1, 176, 252)",
+          "font": "132.8px",
+          "id": "enquiry-title",
+          "scroll": 1451,
+          "width": 1440
+        }
+      ],
+      "images": [
+        {
+          "alt": "Supplied window-washing drone with its cleaning attachment",
+          "loaded": true
+        },
+        {
+          "alt": "Illustration of a cleaning drone beside a glazed building at sunset",
+          "loaded": true
+        }
+      ],
+      "overflow": 0,
+      "selects": [
+        {
+          "scroll": 640,
+          "width": 640
+        },
+        {
+          "scroll": 640,
+          "width": 640
+        },
+        {
+          "scroll": 640,
+          "width": 640
+        }
+      ],
+      "viewport": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "captionGap": 25,
+      "headings": [
+        {
+          "emColor": "rgb(1, 176, 252)",
+          "font": "94.528px",
+          "id": "washing-title",
+          "scroll": 390,
+          "width": 383
+        },
+        {
+          "emColor": "rgb(1, 176, 252)",
+          "font": "71.74px",
+          "id": "perspective-title",
+          "scroll": 745,
+          "width": 745
+        },
+        {
+          "emColor": "rgb(1, 176, 252)",
+          "font": "56px",
+          "id": "brief-title",
+          "scroll": 297,
+          "width": 297
+        },
+        {
+          "emColor": "rgb(1, 176, 252)",
+          "font": "54.4px",
+          "id": "questions-title",
+          "scroll": 745,
+          "width": 745
+        },
+        {
+          "emColor": "rgb(1, 176, 252)",
+          "font": "70.896px",
+          "id": "enquiry-title",
+          "scroll": 750,
+          "width": 745
+        }
+      ],
+      "images": [
+        {
+          "alt": "Supplied window-washing drone with its cleaning attachment",
+          "loaded": true
+        },
+        {
+          "alt": "Illustration of a cleaning drone beside a glazed building at sunset",
+          "loaded": true
+        }
+      ],
+      "overflow": 0,
+      "selects": [
+        {
+          "scroll": 340,
+          "width": 340
+        },
+        {
+          "scroll": 340,
+          "width": 340
+        },
+        {
+          "scroll": 340,
+          "width": 340
+        }
+      ],
+      "viewport": [
+        844,
+        390
+      ]
+    }
+  ],
+  "states": [
+    {
+      "focus": "SUMMARY",
+      "kind": "faq-keyboard",
+      "open": [
+        "Is drone washing suitable for every building?"
+      ]
+    },
+    {
+      "focus": "SUMMARY",
+      "kind": "faq-keyboard",
+      "open": [
+        "Can the building remain in use?"
+      ]
+    },
+    {
+      "focus": "SUMMARY",
+      "kind": "faq-keyboard",
+      "open": [
+        "What cleaning method and water supply are used?"
+      ]
+    },
+    {
+      "focus": "SUMMARY",
+      "kind": "faq-keyboard",
+      "open": [
+        "Can we discuss recurring window cleaning?"
+      ]
+    },
+    {
+      "focus": "SUMMARY",
+      "kind": "faq-keyboard",
+      "open": [
+        "What should we send first?"
+      ]
+    },
+    {
+      "current": "Window washing↗",
+      "kind": "menu-open",
+      "menu": "true"
+    },
+    {
+      "focus": "Menu☰",
+      "kind": "menu-escape",
+      "menu": "false"
+    },
+    {
+      "focus": "SELECT",
+      "kind": "phone-keyboard-choices",
+      "outline": "solid",
+      "values": [
+        "Mixed exterior surfaces",
+        "A site with restricted access",
+        "A recurring cleaning plan"
+      ]
+    },
+    {
+      "kind": "phone-brief-contact",
+      "message": "Window washing enquiry\nSurface: Mixed exterior surfaces\nBuilding setting: A site with restricted access\nRequirement: A recurring cleaning plan\n\nSite location:\nApproximate building height:\nAccess / water arrangements:\nPreferred timing:",
+      "service": "Window washing",
+      "url": "http://localhost:3016/home/?service=window-washing&glazing=Mixed+exterior+surfaces&surroundings=A+site+with+restricted+access&frequency=A+recurring+cleaning+plan#contact"
+    },
+    {
+      "heading": "A cleareroutlook.",
+      "kind": "actual-home-hero",
+      "url": "http://localhost:3016/services/window-washing/"
+    },
+    {
+      "kind": "menu-isolation",
+      "mainInert": true,
+      "menu": "true"
+    },
+    {
+      "focus": "Menu☰",
+      "kind": "menu-restoration",
+      "mainInert": false
+    },
+    {
+      "heading": "The outside.In clearer detail.",
+      "kind": "related-external",
+      "url": "http://localhost:3016/services/external-inspections/"
+    },
+    {
+      "heading": "A cleareroutlook.",
+      "kind": "native-anchor-back-fixed",
+      "url": "http://localhost:3016/services/window-washing/#washing-perspective"
+    },
+    {
+      "kind": "plain-enquiry",
+      "message": "",
+      "service": "Window washing",
+      "url": "http://localhost:3016/home/?service=window-washing#contact"
+    },
+    {
+      "choices": 3,
+      "kind": "hero-back-fixed",
+      "url": "http://localhost:3016/home/"
+    },
+    {
+      "heading": "A cleareroutlook.",
+      "kind": "forward-washing",
+      "url": "http://localhost:3016/services/window-washing/"
+    },
+    {
+      "heading": "A cleareroutlook.",
+      "kind": "refresh-washing",
+      "url": "http://localhost:3016/services/window-washing/"
+    },
+    {
+      "kind": "menu-service-back",
+      "mainInert": false,
+      "menu": "false",
+      "url": "http://localhost:3016/services/window-washing/"
+    },
+    {
+      "images": [
+        {
+          "alt": "Supplied window-washing drone with its cleaning attachment",
+          "loaded": true
+        }
+      ],
+      "kind": "final-visible-images"
+    }
+  ],
+  "consoleErrors": []
+}

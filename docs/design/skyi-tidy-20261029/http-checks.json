@@ -1,0 +1,372 @@
+{
+  "origin": "http://localhost:3017",
+  "pages": 7,
+  "links": 202,
+  "assets": 70,
+  "apiChecks": [
+    {
+      "label": "empty JSON",
+      "status": 400
+    },
+    {
+      "label": "wrong content type",
+      "status": 415
+    },
+    {
+      "label": "foreign origin",
+      "status": 403
+    }
+  ],
+  "assetResults": [
+    {
+      "url": "/_next/static/media/cormorant-s.p.3581a8wv0ccko.woff2",
+      "status": 200,
+      "type": "font/woff2"
+    },
+    {
+      "url": "/_next/static/media/jost-s.p.2yqf_nwj5979j.woff2",
+      "status": 200,
+      "type": "font/woff2"
+    },
+    {
+      "url": "/_next/static/chunks/2ycxvx29kfoq6.css",
+      "status": 200,
+      "type": "text/css; charset=UTF-8"
+    },
+    {
+      "url": "/_next/static/chunks/3yfl9fgvivx3-.js",
+      "status": 200,
+      "type": "application/javascript; charset=UTF-8"
+    },
+    {
+      "url": "/_next/static/chunks/11jq0c2_zavac.js",
+      "status": 200,
+      "type": "application/javascript; charset=UTF-8"
+    },
+    {
+      "url": "/_next/static/chunks/3g4px251sg85e.js",
+      "status": 200,
+      "type": "application/javascript; charset=UTF-8"
+    },
+    {
+      "url": "/_next/static/chunks/124m78d5wt-4q.js",
+      "status": 200,
+      "type": "application/javascript; charset=UTF-8"
+    },
+    {
+      "url": "/_next/static/chunks/turbopack-25fx1x0v_ews7.js",
+      "status": 200,
+      "type": "application/javascript; charset=UTF-8"
+    },
+    {
+      "url": "/_next/static/chunks/0v0ww69t9gt8o.js",
+      "status": 200,
+      "type": "application/javascript; charset=UTF-8"
+    },
+    {
+      "url": "/_next/static/chunks/083qe4fipqsuf.js",
+      "status": 200,
+      "type": "application/javascript; charset=UTF-8"
+    },
+    {
+      "url": "/_next/static/chunks/0i29g80oqoz1j.js",
+      "status": 200,
+      "type": "application/javascript; charset=UTF-8"
+    },
+    {
+      "url": "/_next/static/chunks/0cz1d0mv5g_q7.js",
+      "status": 200,
+      "type": "application/javascript; charset=UTF-8"
+    },
+    {
+      "url": "/_next/image/?url=%2Fimages%2Felios_3.png&w=3840&q=75",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/_next/image/?url=%2Fimages%2Frope-cutout.png&w=3840&q=75",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/_next/image/?url=%2Fimages%2Fsky-i-logo-20261005.png&w=3840&q=75",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/_next/static/chunks/1j87j8v2mz19y.css",
+      "status": 200,
+      "type": "text/css; charset=UTF-8"
+    },
+    {
+      "url": "/_next/static/chunks/3ld366egm3kmg.css",
+      "status": 200,
+      "type": "text/css; charset=UTF-8"
+    },
+    {
+      "url": "/_next/static/chunks/34e484qye3qs8.js",
+      "status": 200,
+      "type": "application/javascript; charset=UTF-8"
+    },
+    {
+      "url": "/_next/static/chunks/0d4avrl8x4je2.js",
+      "status": 200,
+      "type": "application/javascript; charset=UTF-8"
+    },
+    {
+      "url": "/_next/static/chunks/2az2d8ual__fk.js",
+      "status": 200,
+      "type": "application/javascript; charset=UTF-8"
+    },
+    {
+      "url": "/_next/image/?url=%2Fimages%2Fsky-logo-20261005.png&w=3840&q=75",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/_next/image/?url=%2Fimages%2Fexternal-drone.png&w=3840&q=75",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/_next/image/?url=%2Fimages%2Fskyi%2Fcharcoal-studio-floor-20261012.png&w=3840&q=75",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/images/skyi/inspection-perspective-poster.jpg",
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    {
+      "url": "/_next/image/?url=%2Fimages%2Fsky-logo.png&w=3840&q=75",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/_next/image/?url=%2Fimages%2Fwindow-washing.png&w=3840&q=75",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/_next/image/?url=%2Fimages%2Fskyi%2Fservice-m1.jpg&w=3840&q=75",
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    {
+      "url": "/_next/image/?url=%2Fimages%2Fskyi%2Fabout-rope-20261013.png&w=3840&q=75",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/_next/image/?url=%2Fimages%2Fskyline.png&w=3840&q=75",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/_next/image/?url=%2Fimages%2Fskyi%2Fabout-tank-20261013.png&w=3840&q=75",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/_next/image/?url=%2Fimages%2Fskyi%2Ffield-access-point.jpeg&w=3840&q=75",
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    {
+      "url": "/_next/image/?url=%2Fimages%2Fskyi%2Ffield-interior-detail.jpeg&w=3840&q=75",
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    {
+      "url": "/_next/image/?url=%2Fimages%2Fskyi%2Fabout-facade-20261013.png&w=3840&q=75",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/_next/image/?url=%2Fimages%2Fskyi%2Fabout-stack-20261013.png&w=3840&q=75",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/_next/image/?url=%2Fimages%2Fskyi%2Finspection-infrastructure.png&w=3840&q=75",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/_next/image/?url=%2Fimages%2Fskyi%2Fsectors%2Fpower-20261014.png&w=3840&q=90",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/_next/image/?url=%2Fimages%2Fskyi%2Fsectors%2Fmining-20261014.png&w=3840&q=90",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/_next/image/?url=%2Fimages%2Fskyi%2Fsectors%2Fpetroleum-20261014.png&w=3840&q=90",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/images/skyi/exterior-inspection-poster.jpg",
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    {
+      "url": "/_next/image/?url=%2Fimages%2Fskyi%2Fsectors%2Fconstruction-20261014.png&w=3840&q=90",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/_next/image/?url=%2Fimages%2Fskyi%2Ffield-site-team.jpeg&w=3840&q=75",
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    {
+      "url": "/_next/image/?url=%2Fimages%2Fskyi%2Ffield-drone-vehicle.jpeg&w=3840&q=75",
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    {
+      "url": "/_next/static/chunks/0ayzhk4bzebmb.js",
+      "status": 200,
+      "type": "application/javascript; charset=UTF-8"
+    },
+    {
+      "url": "/_next/image/?url=%2Fimages%2Fskyi%2Fsectors%2Ffacilities-20261014.png&w=3840&q=90",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/_next/image/?url=%2Fimages%2Fskyi%2Fsectors%2Fmunicipal-20261014.png&w=3840&q=90",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/_next/image/?url=%2Fimages%2Fskyi%2Fconfidence-scene-generated-v2-20261014.png&w=3840&q=90",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/_next/static/chunks/15m9vclad9c5k.css",
+      "status": 200,
+      "type": "text/css; charset=UTF-8"
+    },
+    {
+      "url": "/_next/static/chunks/0jb3hc01o7ztu.js",
+      "status": 200,
+      "type": "application/javascript; charset=UTF-8"
+    },
+    {
+      "url": "/_next/image/?url=%2Fimages%2Fskyi%2Fabout-rope-20261013.png&w=3840&q=90",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/_next/static/chunks/16_4b6df8luj9.css",
+      "status": 200,
+      "type": "text/css; charset=UTF-8"
+    },
+    {
+      "url": "/_next/static/chunks/057z55xrfwr-q.css",
+      "status": 200,
+      "type": "text/css; charset=UTF-8"
+    },
+    {
+      "url": "/_next/static/chunks/31wybe-28laff.js",
+      "status": 200,
+      "type": "application/javascript; charset=UTF-8"
+    },
+    {
+      "url": "/_next/image/?url=%2Fimages%2Fskyi%2Fabout-tank-20261013.png&w=3840&q=90",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/_next/image/?url=%2Fimages%2Fhero-bg.jpg&w=3840&q=90",
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    {
+      "url": "/videos/internal-inspection.mp4",
+      "status": 200,
+      "type": "video/mp4"
+    },
+    {
+      "url": "/images/skyi/films/internal-view.jpg",
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    {
+      "url": "/videos/downward-inspection.mp4",
+      "status": 200,
+      "type": "video/mp4"
+    },
+    {
+      "url": "/images/skyi/films/downward-view.jpg",
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    {
+      "url": "/_next/image/?url=%2Fimages%2Fskyi%2Fabout-stack-20261013.png&w=3840&q=90",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/_next/static/chunks/2uyrynnellngl.css",
+      "status": 200,
+      "type": "text/css; charset=UTF-8"
+    },
+    {
+      "url": "/_next/image/?url=%2Fimages%2Fexternal-drone.png&w=3840&q=90",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/_next/image/?url=%2Fimages%2Fskyi%2Finternal-tank-illustration-20261026.png&w=3840&q=90",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/videos/external-operator-inspection.mp4",
+      "status": 200,
+      "type": "video/mp4"
+    },
+    {
+      "url": "/images/skyi/films/external-operator.jpg",
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    {
+      "url": "/_next/static/chunks/0l-7ro4wfag1i.css",
+      "status": 200,
+      "type": "text/css; charset=UTF-8"
+    },
+    {
+      "url": "/_next/image/?url=%2Fimages%2Fwindow-washing.png&w=3840&q=90",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/_next/image/?url=%2Fimages%2Fskyi%2Finternal-duct-illustration-20261026.png&w=3840&q=90",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/_next/image/?url=%2Fimages%2Fskyi%2Fwindow-washing-cinematic-20261006.webp&w=3840&q=90",
+      "status": 200,
+      "type": "image/jpeg"
+    },
+    {
+      "url": "/_next/image/?url=%2Fimages%2Fskyi%2Finternal-boiler-illustration-20261026.png&w=3840&q=90",
+      "status": 200,
+      "type": "image/png"
+    },
+    {
+      "url": "/_next/image/?url=%2Fimages%2Fskyi%2Finspection-infrastructure.png&w=3840&q=90",
+      "status": 200,
+      "type": "image/png"
+    }
+  ]
+}

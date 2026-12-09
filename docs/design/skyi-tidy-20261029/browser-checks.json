@@ -1,0 +1,832 @@
+{
+  "layouts": [
+    {
+      "brokenImages": [],
+      "overflow": false,
+      "path": "/",
+      "playButtons": [],
+      "sections": [],
+      "viewport": [
+        1200,
+        900
+      ]
+    },
+    {
+      "brokenImages": [],
+      "overflow": false,
+      "path": "/home/",
+      "playButtons": [],
+      "sections": [
+        {
+          "height": 982,
+          "id": "opening",
+          "width": 1185
+        },
+        {
+          "height": 781,
+          "id": "about",
+          "width": 1185
+        },
+        {
+          "height": 1036,
+          "id": "services",
+          "width": 1185
+        },
+        {
+          "height": 1018,
+          "id": "industries",
+          "width": 1185
+        },
+        {
+          "height": 640,
+          "id": "impact",
+          "width": 1185
+        },
+        {
+          "height": 606,
+          "id": "testimonials",
+          "width": 1185
+        },
+        {
+          "height": 903,
+          "id": "safety",
+          "width": 1185
+        },
+        {
+          "height": 670,
+          "id": "contact",
+          "width": 1185
+        }
+      ],
+      "viewport": [
+        1200,
+        900
+      ]
+    },
+    {
+      "brokenImages": [],
+      "overflow": false,
+      "path": "/about/",
+      "playButtons": [],
+      "sections": [
+        {
+          "height": 813,
+          "id": "opening",
+          "width": 1185
+        },
+        {
+          "height": 864,
+          "id": "about-perspective",
+          "width": 1185
+        },
+        {
+          "height": 1115,
+          "id": "about-equipment",
+          "width": 1185
+        },
+        {
+          "height": 957,
+          "id": "about-partnership",
+          "width": 1185
+        },
+        {
+          "height": 1228,
+          "id": "about-questions",
+          "width": 1185
+        },
+        {
+          "height": 502,
+          "id": "about-enquiry",
+          "width": 1185
+        }
+      ],
+      "viewport": [
+        1200,
+        900
+      ]
+    },
+    {
+      "brokenImages": [],
+      "overflow": false,
+      "path": "/services/internal-inspections/",
+      "playButtons": [
+        "Play",
+        "Play"
+      ],
+      "sections": [
+        {
+          "height": 570,
+          "id": "opening",
+          "width": 1185
+        },
+        {
+          "height": 718,
+          "id": "inside-the-asset",
+          "width": 1185
+        },
+        {
+          "height": 1018,
+          "id": "inspection-films",
+          "width": 1185
+        },
+        {
+          "height": 929,
+          "id": "inspection-spaces",
+          "width": 1185
+        },
+        {
+          "height": 838,
+          "id": "inspection-record",
+          "width": 1185
+        },
+        {
+          "height": 567,
+          "id": "inspection-questions",
+          "width": 1185
+        },
+        {
+          "height": 382,
+          "id": "internal-enquiry",
+          "width": 1185
+        }
+      ],
+      "viewport": [
+        1200,
+        900
+      ]
+    },
+    {
+      "brokenImages": [],
+      "overflow": false,
+      "path": "/services/external-inspections/",
+      "playButtons": [
+        "Play"
+      ],
+      "sections": [
+        {
+          "height": 702,
+          "id": "opening",
+          "width": 1185
+        },
+        {
+          "height": 1100,
+          "id": "external-assets",
+          "width": 1185
+        },
+        {
+          "height": 2396,
+          "id": "external-perspective",
+          "width": 1185
+        },
+        {
+          "height": 705,
+          "id": "external-planning",
+          "width": 1185
+        },
+        {
+          "height": 581,
+          "id": "external-questions",
+          "width": 1185
+        },
+        {
+          "height": 674,
+          "id": "external-enquiry",
+          "width": 1185
+        }
+      ],
+      "viewport": [
+        1200,
+        900
+      ]
+    },
+    {
+      "brokenImages": [],
+      "overflow": false,
+      "path": "/services/window-washing/",
+      "playButtons": [],
+      "sections": [
+        {
+          "height": 902,
+          "id": "opening",
+          "width": 1185
+        },
+        {
+          "height": 1968,
+          "id": "washing-perspective",
+          "width": 1185
+        },
+        {
+          "height": 882,
+          "id": "washing-brief",
+          "width": 1185
+        },
+        {
+          "height": 807,
+          "id": "washing-questions",
+          "width": 1185
+        },
+        {
+          "height": 667,
+          "id": "washing-enquiry",
+          "width": 1185
+        }
+      ],
+      "viewport": [
+        1200,
+        900
+      ]
+    },
+    {
+      "brokenImages": [],
+      "overflow": false,
+      "path": "/contact/",
+      "playButtons": [],
+      "sections": [
+        {
+          "height": 954,
+          "id": "opening",
+          "width": 1185
+        },
+        {
+          "height": 1187,
+          "id": "contact",
+          "width": 1185
+        },
+        {
+          "height": 897,
+          "id": "offices",
+          "width": 1185
+        },
+        {
+          "height": 640,
+          "id": "contact-questions",
+          "width": 1185
+        }
+      ],
+      "viewport": [
+        1200,
+        900
+      ]
+    },
+    {
+      "brokenImages": [],
+      "overflow": false,
+      "path": "/",
+      "playButtons": [],
+      "sections": [],
+      "viewport": [
+        390,
+        844
+      ]
+    },
+    {
+      "brokenImages": [],
+      "overflow": false,
+      "path": "/home/",
+      "playButtons": [],
+      "sections": [
+        {
+          "height": 1013,
+          "id": "opening",
+          "width": 375
+        },
+        {
+          "height": 1504,
+          "id": "about",
+          "width": 375
+        },
+        {
+          "height": 1757,
+          "id": "services",
+          "width": 375
+        },
+        {
+          "height": 1597,
+          "id": "industries",
+          "width": 375
+        },
+        {
+          "height": 677,
+          "id": "impact",
+          "width": 375
+        },
+        {
+          "height": 1157,
+          "id": "testimonials",
+          "width": 375
+        },
+        {
+          "height": 1864,
+          "id": "safety",
+          "width": 375
+        },
+        {
+          "height": 1049,
+          "id": "contact",
+          "width": 375
+        }
+      ],
+      "viewport": [
+        390,
+        844
+      ]
+    },
+    {
+      "brokenImages": [],
+      "overflow": false,
+      "path": "/about/",
+      "playButtons": [],
+      "sections": [
+        {
+          "height": 1181,
+          "id": "opening",
+          "width": 375
+        },
+        {
+          "height": 1161,
+          "id": "about-perspective",
+          "width": 375
+        },
+        {
+          "height": 1132,
+          "id": "about-equipment",
+          "width": 375
+        },
+        {
+          "height": 1192,
+          "id": "about-partnership",
+          "width": 375
+        },
+        {
+          "height": 1407,
+          "id": "about-questions",
+          "width": 375
+        },
+        {
+          "height": 648,
+          "id": "about-enquiry",
+          "width": 375
+        }
+      ],
+      "viewport": [
+        390,
+        844
+      ]
+    },
+    {
+      "brokenImages": [],
+      "overflow": false,
+      "path": "/services/internal-inspections/",
+      "playButtons": [
+        "Play",
+        "Play"
+      ],
+      "sections": [
+        {
+          "height": 796,
+          "id": "opening",
+          "width": 375
+        },
+        {
+          "height": 1085,
+          "id": "inside-the-asset",
+          "width": 375
+        },
+        {
+          "height": 1162,
+          "id": "inspection-films",
+          "width": 375
+        },
+        {
+          "height": 1225,
+          "id": "inspection-spaces",
+          "width": 375
+        },
+        {
+          "height": 1252,
+          "id": "inspection-record",
+          "width": 375
+        },
+        {
+          "height": 776,
+          "id": "inspection-questions",
+          "width": 375
+        },
+        {
+          "height": 437,
+          "id": "internal-enquiry",
+          "width": 375
+        }
+      ],
+      "viewport": [
+        390,
+        844
+      ]
+    },
+    {
+      "brokenImages": [],
+      "overflow": false,
+      "path": "/services/external-inspections/",
+      "playButtons": [
+        "Play"
+      ],
+      "sections": [
+        {
+          "height": 883,
+          "id": "opening",
+          "width": 375
+        },
+        {
+          "height": 1332,
+          "id": "external-assets",
+          "width": 375
+        },
+        {
+          "height": 1965,
+          "id": "external-perspective",
+          "width": 375
+        },
+        {
+          "height": 913,
+          "id": "external-planning",
+          "width": 375
+        },
+        {
+          "height": 756,
+          "id": "external-questions",
+          "width": 375
+        },
+        {
+          "height": 584,
+          "id": "external-enquiry",
+          "width": 375
+        }
+      ],
+      "viewport": [
+        390,
+        844
+      ]
+    },
+    {
+      "brokenImages": [],
+      "overflow": false,
+      "path": "/services/window-washing/",
+      "playButtons": [],
+      "sections": [
+        {
+          "height": 1046,
+          "id": "opening",
+          "width": 375
+        },
+        {
+          "height": 2148,
+          "id": "washing-perspective",
+          "width": 375
+        },
+        {
+          "height": 1113,
+          "id": "washing-brief",
+          "width": 375
+        },
+        {
+          "height": 721,
+          "id": "washing-questions",
+          "width": 375
+        },
+        {
+          "height": 927,
+          "id": "washing-enquiry",
+          "width": 375
+        }
+      ],
+      "viewport": [
+        390,
+        844
+      ]
+    },
+    {
+      "brokenImages": [],
+      "overflow": false,
+      "path": "/contact/",
+      "playButtons": [],
+      "sections": [
+        {
+          "height": 1303,
+          "id": "opening",
+          "width": 375
+        },
+        {
+          "height": 2103,
+          "id": "contact",
+          "width": 375
+        },
+        {
+          "height": 1277,
+          "id": "offices",
+          "width": 375
+        },
+        {
+          "height": 968,
+          "id": "contact-questions",
+          "width": 375
+        }
+      ],
+      "viewport": [
+        390,
+        844
+      ]
+    },
+    {
+      "brokenImages": [],
+      "overflow": false,
+      "path": "/",
+      "playButtons": [],
+      "sections": [],
+      "viewport": [
+        844,
+        390
+      ]
+    },
+    {
+      "brokenImages": [],
+      "overflow": false,
+      "path": "/home/",
+      "playButtons": [],
+      "sections": [
+        {
+          "height": 758,
+          "id": "opening",
+          "width": 829
+        },
+        {
+          "height": 1292,
+          "id": "about",
+          "width": 829
+        },
+        {
+          "height": 1458,
+          "id": "services",
+          "width": 829
+        },
+        {
+          "height": 1678,
+          "id": "industries",
+          "width": 829
+        },
+        {
+          "height": 840,
+          "id": "impact",
+          "width": 829
+        },
+        {
+          "height": 637,
+          "id": "testimonials",
+          "width": 829
+        },
+        {
+          "height": 1494,
+          "id": "safety",
+          "width": 829
+        },
+        {
+          "height": 1125,
+          "id": "contact",
+          "width": 829
+        }
+      ],
+      "viewport": [
+        844,
+        390
+      ]
+    },
+    {
+      "brokenImages": [],
+      "overflow": false,
+      "path": "/about/",
+      "playButtons": [],
+      "sections": [
+        {
+          "height": 1353,
+          "id": "opening",
+          "width": 829
+        },
+        {
+          "height": 797,
+          "id": "about-perspective",
+          "width": 829
+        },
+        {
+          "height": 971,
+          "id": "about-equipment",
+          "width": 829
+        },
+        {
+          "height": 907,
+          "id": "about-partnership",
+          "width": 829
+        },
+        {
+          "height": 1204,
+          "id": "about-questions",
+          "width": 829
+        },
+        {
+          "height": 468,
+          "id": "about-enquiry",
+          "width": 829
+        }
+      ],
+      "viewport": [
+        844,
+        390
+      ]
+    },
+    {
+      "brokenImages": [],
+      "overflow": false,
+      "path": "/services/internal-inspections/",
+      "playButtons": [
+        "Play",
+        "Play"
+      ],
+      "sections": [
+        {
+          "height": 518,
+          "id": "opening",
+          "width": 829
+        },
+        {
+          "height": 1183,
+          "id": "inside-the-asset",
+          "width": 829
+        },
+        {
+          "height": 1176,
+          "id": "inspection-films",
+          "width": 829
+        },
+        {
+          "height": 1331,
+          "id": "inspection-spaces",
+          "width": 829
+        },
+        {
+          "height": 1285,
+          "id": "inspection-record",
+          "width": 829
+        },
+        {
+          "height": 832,
+          "id": "inspection-questions",
+          "width": 829
+        },
+        {
+          "height": 433,
+          "id": "internal-enquiry",
+          "width": 829
+        }
+      ],
+      "viewport": [
+        844,
+        390
+      ]
+    },
+    {
+      "brokenImages": [],
+      "overflow": false,
+      "path": "/services/external-inspections/",
+      "playButtons": [
+        "Play"
+      ],
+      "sections": [
+        {
+          "height": 641,
+          "id": "opening",
+          "width": 829
+        },
+        {
+          "height": 1121,
+          "id": "external-assets",
+          "width": 829
+        },
+        {
+          "height": 2017,
+          "id": "external-perspective",
+          "width": 829
+        },
+        {
+          "height": 778,
+          "id": "external-planning",
+          "width": 829
+        },
+        {
+          "height": 581,
+          "id": "external-questions",
+          "width": 829
+        },
+        {
+          "height": 606,
+          "id": "external-enquiry",
+          "width": 829
+        }
+      ],
+      "viewport": [
+        844,
+        390
+      ]
+    },
+    {
+      "brokenImages": [],
+      "overflow": false,
+      "path": "/services/window-washing/",
+      "playButtons": [],
+      "sections": [
+        {
+          "height": 799,
+          "id": "opening",
+          "width": 829
+        },
+        {
+          "height": 1742,
+          "id": "washing-perspective",
+          "width": 829
+        },
+        {
+          "height": 805,
+          "id": "washing-brief",
+          "width": 829
+        },
+        {
+          "height": 785,
+          "id": "washing-questions",
+          "width": 829
+        },
+        {
+          "height": 640,
+          "id": "washing-enquiry",
+          "width": 829
+        }
+      ],
+      "viewport": [
+        844,
+        390
+      ]
+    },
+    {
+      "brokenImages": [],
+      "overflow": false,
+      "path": "/contact/",
+      "playButtons": [],
+      "sections": [
+        {
+          "height": 1090,
+          "id": "opening",
+          "width": 829
+        },
+        {
+          "height": 1215,
+          "id": "contact",
+          "width": 829
+        },
+        {
+          "height": 848,
+          "id": "offices",
+          "width": 829
+        },
+        {
+          "height": 636,
+          "id": "contact-questions",
+          "width": 829
+        }
+      ],
+      "viewport": [
+        844,
+        390
+      ]
+    }
+  ],
+  "nativeChecks": {
+    "allHeroServiceRoutes": true,
+    "aboutFaq": true,
+    "contactOfficeMap": true,
+    "contactFaq": true,
+    "emptyFormRequiredFocus": "Name",
+    "narrowHelpDisclosure": true,
+    "menuEscapeFocus": true,
+    "inspectionPlanningHandoff": true,
+    "washingStudyChoices": true,
+    "washingWorksheetHandoff": true,
+    "allVideoButtons": "Play",
+    "overlayDuration": false,
+    "internalRadioArrows": true,
+    "allThreePlayback": true,
+    "switchPause": true,
+    "menuPause": true
+  },
+  "limits": [
+    "Native interaction checks are representative, not every permutation at every viewport",
+    "No failed image already complete; not all lazy/offscreen images decoded",
+    "Reduced-motion/no-JS/hidden safeguards source-reviewed and prior evidence retained",
+    "No real mail, SMTP test, physical device, other-engine or actual-host verification"
+  ]
+}

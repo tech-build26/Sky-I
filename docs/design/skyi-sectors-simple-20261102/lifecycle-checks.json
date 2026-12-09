@@ -1,0 +1,33 @@
+{
+  "menu": [
+    "paused",
+    "paused",
+    "paused",
+    "paused",
+    "paused",
+    "paused"
+  ],
+  "resumed": true,
+  "offscreen": [
+    "paused",
+    "paused",
+    "paused",
+    "paused",
+    "paused",
+    "paused"
+  ],
+  "textScale": {
+    "overflow": false,
+    "panelFits": true
+  },
+  "staticPhone": {
+    "open": true,
+    "links": 2,
+    "overflow": false
+  },
+  "failedImages": {
+    "heading": "Boilers, ducting & stacks",
+    "linkVisible": true,
+    "overflow": false
+  }
+}

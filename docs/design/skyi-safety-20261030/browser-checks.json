@@ -1,0 +1,202 @@
+{
+  "desktop": [
+    {
+      "overflow": false,
+      "selected": "safety-people",
+      "visiblePanels": [
+        "safety-panel-people"
+      ],
+      "width": 1440
+    },
+    {
+      "overflow": false,
+      "selected": "safety-atmosphere",
+      "visiblePanels": [
+        "safety-panel-atmosphere"
+      ],
+      "width": 1440
+    },
+    {
+      "overflow": false,
+      "selected": "safety-energy",
+      "visiblePanels": [
+        "safety-panel-energy"
+      ],
+      "width": 1440
+    },
+    {
+      "overflow": false,
+      "selected": "safety-aircraft",
+      "visiblePanels": [
+        "safety-panel-aircraft"
+      ],
+      "width": 1440
+    },
+    {
+      "overflow": false,
+      "selected": "safety-response",
+      "visiblePanels": [
+        "safety-panel-response"
+      ],
+      "width": 1440
+    },
+    {
+      "focus": "safety-people",
+      "focusOutline": "solid",
+      "keyboardWrap": "safety-people"
+    }
+  ],
+  "phone": [
+    {
+      "minTarget": 50,
+      "overflow": false,
+      "panels": [
+        {
+          "id": "safety-panel-people",
+          "width": 372
+        }
+      ],
+      "selected": "safety-people",
+      "width": 430
+    },
+    {
+      "minTarget": 50,
+      "overflow": false,
+      "panels": [
+        {
+          "id": "safety-panel-atmosphere",
+          "width": 372
+        }
+      ],
+      "selected": "safety-atmosphere",
+      "width": 430
+    },
+    {
+      "minTarget": 50,
+      "overflow": false,
+      "panels": [
+        {
+          "id": "safety-panel-energy",
+          "width": 372
+        }
+      ],
+      "selected": "safety-energy",
+      "width": 430
+    },
+    {
+      "minTarget": 50,
+      "overflow": false,
+      "panels": [
+        {
+          "id": "safety-panel-aircraft",
+          "width": 372
+        }
+      ],
+      "selected": "safety-aircraft",
+      "width": 430
+    },
+    {
+      "minTarget": 50,
+      "overflow": false,
+      "panels": [
+        {
+          "id": "safety-panel-response",
+          "width": 372
+        }
+      ],
+      "selected": "safety-response",
+      "width": 430
+    }
+  ],
+  "sizes": [
+    {
+      "footerWidth": 305,
+      "headings": true,
+      "height": 720,
+      "labels": [
+        {
+          "height": 50,
+          "width": 88.328125
+        },
+        {
+          "height": 50,
+          "width": 88.328125
+        },
+        {
+          "height": 50,
+          "width": 88.34375
+        },
+        {
+          "height": 50,
+          "width": 88.328125
+        },
+        {
+          "height": 50,
+          "width": 88.328125
+        }
+      ],
+      "overflow": false,
+      "width": 320
+    },
+    {
+      "footerWidth": 829,
+      "headings": true,
+      "height": 390,
+      "labels": [
+        {
+          "height": 62,
+          "width": 148.90625
+        },
+        {
+          "height": 62,
+          "width": 148.921875
+        },
+        {
+          "height": 62,
+          "width": 148.921875
+        },
+        {
+          "height": 62,
+          "width": 148.921875
+        },
+        {
+          "height": 62,
+          "width": 148.90625
+        }
+      ],
+      "overflow": false,
+      "width": 844
+    },
+    {
+      "footerWidth": 1009,
+      "headings": true,
+      "height": 768,
+      "labels": [
+        {
+          "height": 62,
+          "width": 181.3125
+        },
+        {
+          "height": 62,
+          "width": 181.3125
+        },
+        {
+          "height": 62,
+          "width": 181.328125
+        },
+        {
+          "height": 62,
+          "width": 181.3125
+        },
+        {
+          "height": 62,
+          "width": 181.328125
+        }
+      ],
+      "overflow": false,
+      "width": 1024
+    }
+  ],
+  "contact": "Native Enter reached /contact/#contact; browser Back returned to /safety/#safety-conversation.",
+  "limits": "Chromium in-app browser layout emulation; no physical-device, other-engine, live reduced-motion/no-JavaScript, or hidden-tab simulation."
+}

@@ -1,0 +1,296 @@
+[
+  {
+    "captionLayoutFits": true,
+    "drawingHeight": 340,
+    "drawingPlacement": true,
+    "largeTouchTarget": true,
+    "noOverflow": true,
+    "oneOpen": true,
+    "view": "surface",
+    "viewport": [
+      320,
+      740
+    ],
+    "withinContent": true
+  },
+  {
+    "captionLayoutFits": true,
+    "drawingHeight": 340,
+    "drawingPlacement": true,
+    "largeTouchTarget": true,
+    "noOverflow": true,
+    "oneOpen": true,
+    "view": "ground",
+    "viewport": [
+      320,
+      740
+    ],
+    "withinContent": true
+  },
+  {
+    "captionLayoutFits": true,
+    "drawingHeight": 340,
+    "drawingPlacement": true,
+    "largeTouchTarget": true,
+    "noOverflow": true,
+    "oneOpen": true,
+    "view": "plan",
+    "viewport": [
+      320,
+      740
+    ],
+    "withinContent": true
+  },
+  {
+    "captionLayoutFits": true,
+    "drawingHeight": 374,
+    "drawingPlacement": true,
+    "largeTouchTarget": true,
+    "noOverflow": true,
+    "oneOpen": true,
+    "view": "surface",
+    "viewport": [
+      390,
+      844
+    ],
+    "withinContent": true
+  },
+  {
+    "captionLayoutFits": true,
+    "drawingHeight": 374,
+    "drawingPlacement": true,
+    "largeTouchTarget": true,
+    "noOverflow": true,
+    "oneOpen": true,
+    "view": "ground",
+    "viewport": [
+      390,
+      844
+    ],
+    "withinContent": true
+  },
+  {
+    "captionLayoutFits": true,
+    "drawingHeight": 374,
+    "drawingPlacement": true,
+    "largeTouchTarget": true,
+    "noOverflow": true,
+    "oneOpen": true,
+    "view": "plan",
+    "viewport": [
+      390,
+      844
+    ],
+    "withinContent": true
+  },
+  {
+    "captionLayoutFits": true,
+    "drawingHeight": 470,
+    "drawingPlacement": true,
+    "largeTouchTarget": true,
+    "noOverflow": true,
+    "oneOpen": true,
+    "view": "surface",
+    "viewport": [
+      667,
+      375
+    ],
+    "withinContent": true
+  },
+  {
+    "captionLayoutFits": true,
+    "drawingHeight": 470,
+    "drawingPlacement": true,
+    "largeTouchTarget": true,
+    "noOverflow": true,
+    "oneOpen": true,
+    "view": "ground",
+    "viewport": [
+      667,
+      375
+    ],
+    "withinContent": true
+  },
+  {
+    "captionLayoutFits": true,
+    "drawingHeight": 470,
+    "drawingPlacement": true,
+    "largeTouchTarget": true,
+    "noOverflow": true,
+    "oneOpen": true,
+    "view": "plan",
+    "viewport": [
+      667,
+      375
+    ],
+    "withinContent": true
+  },
+  {
+    "captionLayoutFits": true,
+    "drawingHeight": 638,
+    "drawingPlacement": true,
+    "largeTouchTarget": true,
+    "noOverflow": true,
+    "oneOpen": true,
+    "view": "surface",
+    "viewport": [
+      768,
+      1024
+    ],
+    "withinContent": true
+  },
+  {
+    "captionLayoutFits": true,
+    "drawingHeight": 666,
+    "drawingPlacement": true,
+    "largeTouchTarget": true,
+    "noOverflow": true,
+    "oneOpen": true,
+    "view": "ground",
+    "viewport": [
+      768,
+      1024
+    ],
+    "withinContent": true
+  },
+  {
+    "captionLayoutFits": true,
+    "drawingHeight": 638,
+    "drawingPlacement": true,
+    "largeTouchTarget": true,
+    "noOverflow": true,
+    "oneOpen": true,
+    "view": "plan",
+    "viewport": [
+      768,
+      1024
+    ],
+    "withinContent": true
+  },
+  {
+    "captionLayoutFits": true,
+    "drawingHeight": 632,
+    "drawingPlacement": true,
+    "largeTouchTarget": true,
+    "noOverflow": true,
+    "oneOpen": true,
+    "view": "surface",
+    "viewport": [
+      1024,
+      768
+    ],
+    "withinContent": true
+  },
+  {
+    "captionLayoutFits": true,
+    "drawingHeight": 632,
+    "drawingPlacement": true,
+    "largeTouchTarget": true,
+    "noOverflow": true,
+    "oneOpen": true,
+    "view": "ground",
+    "viewport": [
+      1024,
+      768
+    ],
+    "withinContent": true
+  },
+  {
+    "captionLayoutFits": true,
+    "drawingHeight": 632,
+    "drawingPlacement": true,
+    "largeTouchTarget": true,
+    "noOverflow": true,
+    "oneOpen": true,
+    "view": "plan",
+    "viewport": [
+      1024,
+      768
+    ],
+    "withinContent": true
+  },
+  {
+    "captionLayoutFits": true,
+    "drawingHeight": 639,
+    "drawingPlacement": true,
+    "largeTouchTarget": true,
+    "noOverflow": true,
+    "oneOpen": true,
+    "view": "surface",
+    "viewport": [
+      1440,
+      1000
+    ],
+    "withinContent": true
+  },
+  {
+    "captionLayoutFits": true,
+    "drawingHeight": 672,
+    "drawingPlacement": true,
+    "largeTouchTarget": true,
+    "noOverflow": true,
+    "oneOpen": true,
+    "view": "ground",
+    "viewport": [
+      1440,
+      1000
+    ],
+    "withinContent": true
+  },
+  {
+    "captionLayoutFits": true,
+    "drawingHeight": 639,
+    "drawingPlacement": true,
+    "largeTouchTarget": true,
+    "noOverflow": true,
+    "oneOpen": true,
+    "view": "plan",
+    "viewport": [
+      1440,
+      1000
+    ],
+    "withinContent": true
+  },
+  {
+    "captionLayoutFits": true,
+    "drawingHeight": 655,
+    "drawingPlacement": true,
+    "largeTouchTarget": true,
+    "noOverflow": true,
+    "oneOpen": true,
+    "view": "surface",
+    "viewport": [
+      1920,
+      1080
+    ],
+    "withinContent": true
+  },
+  {
+    "captionLayoutFits": true,
+    "drawingHeight": 691,
+    "drawingPlacement": true,
+    "largeTouchTarget": true,
+    "noOverflow": true,
+    "oneOpen": true,
+    "view": "ground",
+    "viewport": [
+      1920,
+      1080
+    ],
+    "withinContent": true
+  },
+  {
+    "captionLayoutFits": true,
+    "drawingHeight": 691,
+    "drawingPlacement": true,
+    "largeTouchTarget": true,
+    "noOverflow": true,
+    "oneOpen": true,
+    "view": "plan",
+    "viewport": [
+      1920,
+      1080
+    ],
+    "withinContent": true
+  }
+]

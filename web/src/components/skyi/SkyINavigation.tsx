@@ -1,26 +1,47 @@
 "use client";
 
+import { SkyIRouteLink } from "./SkyIRouteLink";
+
 // ===== Independent logo and detached navigation =====
 import { useEffect, useRef, useState } from "react";
-import Link from "next/link";
 import Image from "next/image";
 import { AnimatePresence, motion } from "motion/react";
-import { ArrowUp } from "lucide-react";
+import { ArrowUp, ChevronDown } from "lucide-react";
 import { skyISite } from "@/config/site";
 import { enquiryEmailHref } from "@/config/enquiry";
+import { skyISolutions } from "@/content/skyi-solutions";
+import { contactHref } from "@/content/skyi-contact";
+import { safetyHref } from "@/content/skyi-safety";
+import { sectorsHref } from "@/content/skyi-sectors";
 import { useSkyIMotion } from "./SkyIProvider";
 import { useClientReady } from "@/hooks/useClientReady";
 import styles from "./SkyINavigation.module.css";
 
 import { SocialRail } from "../ui/social-rail";
 
+const MotionLink = motion.create(SkyIRouteLink);
+
 const items: { id: string; label: string; pending?: boolean }[] = [
   { id: "about", label: "About" }, { id: "services", label: "Services" },
-  { id: "industries", label: "Sectors" }, { id: "safety", label: "Safety" },
+  { id: "sectors", label: "Sectors" }, { id: "safety", label: "Safety" },
   { id: "contact", label: "Contact" },
 ];
 
-export function SkyINavigation({ sisterUrl }: { sisterUrl: string }) {
+export function SkyINavigation({ sisterUrl, page = "home" }: { sisterUrl: string; page?: "home" | "about" | "internal" | "external" | "washing" | "contact" | "sectors" }) {
+  const servicePage = page === "internal" || page === "external" || page === "washing";
+  const currentService = page === "washing" ? "window-washing" : servicePage ? `${page}-inspections` : undefined;
+  const navigation = page !== "home" ? [{ id: "opening", label: "Home" }, ...items] : items;
+  const destination = (id: string) => {
+    switch (id) {
+      case "about": return "/about/";
+      case "contact": return contactHref;
+      case "sectors": return sectorsHref;
+      case "safety": return safetyHref;
+      case "opening": return "/home/";
+      default: return page === "home" ? `#${id}` : `/home/#${id}`;
+    }
+  };
+  const current = (id: string) => id === page ? "page" as const : undefined;
   const { paused, menuOpen, setMenuOpen } = useSkyIMotion();
   const ready = useClientReady();
   const [active, setActive] = useState("opening");
@@ -30,13 +51,21 @@ export function SkyINavigation({ sisterUrl }: { sisterUrl: string }) {
   const [contactVisible, setContactVisible] = useState(false);
   const dialog = useRef<HTMLDivElement>(null);
   const button = useRef<HTMLButtonElement>(null);
+  const services = useRef<HTMLDetailsElement>(null);
+
+  useEffect(() => {
+    const close = (event: PointerEvent) => { if (event.target instanceof Node && !services.current?.contains(event.target) && services.current) services.current.open = false; };
+    const escape = (event: KeyboardEvent) => { if (event.key === "Escape" && services.current?.open) { services.current.open = false; services.current.querySelector("summary")?.focus(); } };
+    document.addEventListener("pointerdown", close); document.addEventListener("keydown", escape);
+    return () => { document.removeEventListener("pointerdown", close); document.removeEventListener("keydown", escape); };
+  }, []);
 
   // ===== Current section indicator =====
   useEffect(() => {
     const main = document.getElementById("skyi-main");
     const sections = Array.from(main?.querySelectorAll<HTMLElement>("section[id]") ?? []);
     const footer = document.getElementById("skyi-footer");
-    const contact = document.getElementById("contact");
+    const contact = page === "about" ? null : document.getElementById(servicePage ? `${page}-enquiry` : "contact");
     if (footer) sections.push(footer);
     let frame = 0;
     let current = "";
@@ -77,13 +106,13 @@ export function SkyINavigation({ sisterUrl }: { sisterUrl: string }) {
       window.removeEventListener("resize", schedule);
       window.removeEventListener("pageshow", schedule);
     };
-  }, []);
+  }, [page, servicePage]);
 
   // ===== Focus trap, page isolation and reversible scroll lock =====
   useEffect(() => {
     if (!menuOpen || !dialog.current) return;
     const panel = dialog.current;
-    const targets = () => Array.from(panel.querySelectorAll<HTMLElement>('a[href],button:not([disabled])'));
+    const targets = () => Array.from(panel.querySelectorAll<HTMLElement>('a[href],button:not([disabled]),summary')).filter(node => !!node.getClientRects().length);
     const previous = document.activeElement as HTMLElement | null;
     const opener = button.current;
     const oldOverflow = document.body.style.overflow;
@@ -117,37 +146,40 @@ export function SkyINavigation({ sisterUrl }: { sisterUrl: string }) {
     };
   }, [menuOpen, setMenuOpen]);
 
+  const showIdentity = page !== "home" || heroVisible;
   return <>
-    <header className={styles.header} data-compact={compact} data-section={active} data-hero-visible={heroVisible}>
-    <Link href="/" className={styles.logo} data-skyi-logo data-hero-enter="down" tabIndex={heroVisible ? undefined : -1} aria-hidden={!heroVisible || undefined} aria-label="Sky I — company selection"><Image src="/images/sky-i-logo-20261005.png" alt="Sky I" width={1254} height={1254} sizes="(max-width:1023px) 54px, 64px" priority /></Link>
+    <header className={styles.header} data-compact={compact} data-section={active} data-hero-visible={showIdentity}>
+    <SkyIRouteLink href="/" className={styles.logo} data-skyi-logo data-hero-enter="down" tabIndex={showIdentity ? undefined : -1} aria-hidden={!showIdentity || undefined} aria-label="Sky I — company selection"><Image src="/images/sky-i-logo-20261005.png" alt="Sky I" width={1254} height={1254} sizes="(max-width:1023px) 54px, 64px" loading="eager" /></SkyIRouteLink>
     <nav id="skyi-desktop-nav" aria-label="Sky I" className={`${styles.nav} ${ready ? styles.enhancedNav : ""}`} data-section={active}>
-      {items.map((item, index) => item.pending ? <span key={item.id} className={styles.pending} aria-disabled="true" title={`${item.label} — coming soon`} data-hero-enter="down" data-hero-delay={index * 55}>{item.label}</span> : <a key={item.id} href={`#${item.id}`} aria-current={active === item.id ? "location" : undefined} data-hero-enter="down" data-hero-delay={index * 55}>
-        {item.label}{active === item.id && <motion.span className={styles.indicator} layoutId="skyi-nav-indicator" transition={{ duration: paused ? 0 : 0.3 }} />}
-      </a>)}
+      {navigation.map((item, index) => item.id === "services" ? <details key={item.id} ref={services} className={styles.servicesMenu} data-current={servicePage || active === "services"} onBlur={event => { if (!event.currentTarget.contains(event.relatedTarget as Node | null)) event.currentTarget.open = false; }}><summary>Services <ChevronDown size={14} aria-hidden="true" /></summary><div className={styles.servicesPanel}>{skyISolutions.map(solution => <SkyIRouteLink key={solution.id} href={solution.href} aria-current={solution.id === currentService ? "page" : undefined} onClick={() => { if (services.current) services.current.open = false; }}>{solution.title}<span aria-hidden="true">↗</span></SkyIRouteLink>)}<a href={destination("services")} onClick={() => { if (services.current) services.current.open = false; }}>All services<span aria-hidden="true">→</span></a></div></details> : item.pending ? <span key={item.id} className={styles.pending} aria-disabled="true" title={`${item.label} — coming soon`} data-hero-enter="down" data-hero-delay={index * 55}>{item.label}</span> : <SkyIRouteLink key={item.id} href={destination(item.id)} aria-current={current(item.id)} data-hero-enter="down" data-hero-delay={index * 55}>
+        {item.label}{current(item.id) && <motion.span className={styles.indicator} layoutId="skyi-nav-indicator" transition={{ duration: paused ? 0 : 0.3 }} />}
+      </SkyIRouteLink>)}
     </nav>
     <a id="skyi-sister-logo" data-hero-enter="right" data-hero-delay="260" href={sisterUrl} className={styles.sisterLogo} aria-label="Skyriders — rope access specialists" title="Skyriders (ropeaccess.co.za)">
-      <Image src="/images/sky-logo.png" alt="Skyriders" width={1500} height={1250} sizes="(max-width:1023px) 68px, 86px" priority />
+      <Image src="/images/sky-logo.png" alt="Skyriders" width={1500} height={1250} sizes="(max-width:1023px) 68px, 86px" loading="eager" />
     </a>
-    {ready && <button data-hero-enter="right" ref={button} className={styles.menuButton} aria-expanded={menuOpen} aria-controls="skyi-menu" onClick={() => setMenuOpen(!menuOpen)}>Menu<span aria-hidden="true">☰</span></button>}
+    {ready && <button ref={button} className={styles.menuButton} aria-expanded={menuOpen} aria-controls={menuOpen ? "skyi-menu" : undefined} onClick={() => setMenuOpen(!menuOpen)}>Menu<span aria-hidden="true">☰</span></button>}
     </header>
     <SocialRail id="skyi-social-rail" className={styles.socialRail} />
-    {ready && pastHero && !contactVisible && active !== "skyi-footer" && !menuOpen && <a href="#opening" className={styles.backToTop} aria-label="Back to top" onClick={() => document.getElementById("opening")?.focus({ preventScroll: true })}><span>Back to top</span><ArrowUp size={18} aria-hidden="true" /></a>}
+    {ready && page === "home" && pastHero && !contactVisible && active !== "skyi-footer" && !menuOpen && <a href="#opening" className={styles.backToTop} aria-label="Back to top" onClick={() => document.getElementById("opening")?.focus({ preventScroll: true })}><span>Back to top</span><ArrowUp size={18} aria-hidden="true" /></a>}
     <AnimatePresence>
       {menuOpen && <motion.div id="skyi-menu" ref={dialog} role="dialog" aria-modal="true" aria-label="Sky I navigation" className={styles.menu}
         initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} transition={{ duration: paused ? 0 : 0.2 }}>
         <button className={styles.close} onClick={() => setMenuOpen(false)}>Close<span aria-hidden="true">×</span></button>
         <nav aria-label="Sky I mobile">
-          {items.map((item, index) => item.pending ? <span key={item.id} className={styles.pending} aria-disabled="true" title={`${item.label} — coming soon`}>{item.label}</span> : <motion.a key={item.id} href={`#${item.id}`} onClick={() => { setMenuOpen(false); setTimeout(() => document.getElementById(item.id)?.focus({ preventScroll: true }), 250); }}
-            initial={{ opacity: 0, x: paused ? 0 : index % 2 ? 45 : -45 }} animate={{ opacity: 1, x: 0 }} transition={{ duration: paused ? 0 : 0.5, delay: paused ? 0 : index * 0.07 }}>
+          {navigation.map((item, index) => item.id === "services" ? <details key={item.id} className={styles.mobileServices} open={servicePage}><summary>Services <ChevronDown size={19} aria-hidden="true" /></summary><div>{skyISolutions.map(solution => <SkyIRouteLink key={solution.id} href={solution.href} aria-current={solution.id === currentService ? "page" : undefined} onClick={() => setMenuOpen(false)}>{solution.title}<span aria-hidden="true">↗</span></SkyIRouteLink>)}<a href={destination("services")} onClick={() => setMenuOpen(false)}>All services<span aria-hidden="true">→</span></a></div></details> : item.pending ? <span key={item.id} className={styles.pending} aria-disabled="true" title={`${item.label} — coming soon`}>{item.label}</span> : <MotionLink key={item.id} href={destination(item.id)} aria-current={current(item.id)} onClick={() => { setMenuOpen(false); if (destination(item.id).startsWith("#")) setTimeout(() => document.getElementById(item.id)?.focus({ preventScroll: true }), 250); }}
+            initial={{ opacity: .84, x: paused ? 0 : index % 2 ? 12 : -12 }} animate={{ opacity: 1, x: 0 }} transition={{ duration: paused ? 0 : .22, delay: paused ? 0 : index * .02 }}>
             {item.label}<span aria-hidden="true">↗</span>
-          </motion.a>)}
+          </MotionLink>)}
         </nav>
         <div className={styles.menuBottom}>
           <p>Sky I inspects.<br />Skyriders does the work.</p>
-          {skyISite.email && <a href={enquiryEmailHref} aria-label="Email both the information and reception teams">{skyISite.email}</a>}
-          {skyISite.phone && <a href={`tel:${skyISite.phone}`}>{skyISite.phone}</a>}
+          {skyISite.email && <a href={enquiryEmailHref} aria-label={`${skyISite.email} (also sends to reception)`}>{skyISite.email}</a>}
+          {skyISite.phone && <a href={`tel:${skyISite.phone.replace(/[^\d+]/g, "")}`}>Midrand: {skyISite.phone}</a>}
+          <a href={`tel:${skyISite.cellphone.replace(/[^\d+]/g, "")}`}>Midrand cellphone: {skyISite.cellphone}</a>
+          <a href={`tel:${skyISite.regionalOffice.phone.replace(/[^\d+]/g, "")}`}>eMalahleni: {skyISite.regionalOffice.phone}</a>
           <a href={sisterUrl}>Skyriders, our rope access sister company ↗</a>
-          <SocialRail className={styles.menuSocialRail} />
+          <SocialRail className={styles.menuSocialRail} aria-label="Skyriders social pages in the menu" />
         </div>
       </motion.div>}
     </AnimatePresence>

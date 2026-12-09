@@ -1,0 +1,256 @@
+{
+  "records": [
+    {
+      "width": 1440,
+      "target": "#opening",
+      "overflow": false,
+      "links": [
+        {
+          "text": "Midrand / Gauteng\n+27 11 312 0450",
+          "href": "tel:+27113120450",
+          "height": 55.125,
+          "fits": true
+        },
+        {
+          "text": "Midrand / Cellphone\n082 525 1668",
+          "href": "tel:0825251668",
+          "height": 55.125,
+          "fits": true
+        },
+        {
+          "text": "eMalahleni / Mpumalanga\n086 100 0759",
+          "href": "tel:0861000759",
+          "height": 55.125,
+          "fits": true
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "target": "#offices",
+      "overflow": false,
+      "links": [
+        {
+          "text": "+27 11 312 0450",
+          "href": "tel:+27113120450",
+          "height": 48,
+          "fits": true
+        },
+        {
+          "text": "Cellphone\n082 525 1668",
+          "href": "tel:0825251668",
+          "height": 48,
+          "fits": true
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "target": "#skyi-footer",
+      "overflow": false,
+      "links": [
+        {
+          "text": "+27 11 312 0450",
+          "href": "tel:+27113120450",
+          "height": 44,
+          "fits": true
+        },
+        {
+          "text": "Cellphone\n082 525 1668",
+          "href": "tel:0825251668",
+          "height": 44,
+          "fits": true
+        },
+        {
+          "text": "086 100 0759",
+          "href": "tel:0861000759",
+          "height": 44,
+          "fits": true
+        }
+      ]
+    },
+    {
+      "width": 430,
+      "target": "#opening",
+      "overflow": false,
+      "links": [
+        {
+          "text": "Midrand / Gauteng\n+27 11 312 0450",
+          "href": "tel:+27113120450",
+          "height": 90.46875,
+          "fits": true
+        },
+        {
+          "text": "Midrand / Cellphone\n082 525 1668",
+          "href": "tel:0825251668",
+          "height": 67.421875,
+          "fits": true
+        },
+        {
+          "text": "eMalahleni / Mpumalanga\n086 100 0759",
+          "href": "tel:0861000759",
+          "height": 67.421875,
+          "fits": true
+        }
+      ]
+    },
+    {
+      "width": 430,
+      "target": "#offices",
+      "overflow": false,
+      "links": [
+        {
+          "text": "+27 11 312 0450",
+          "href": "tel:+27113120450",
+          "height": 48,
+          "fits": true
+        },
+        {
+          "text": "Cellphone\n082 525 1668",
+          "href": "tel:0825251668",
+          "height": 48,
+          "fits": true
+        }
+      ]
+    },
+    {
+      "width": 430,
+      "target": "#skyi-footer",
+      "overflow": false,
+      "links": [
+        {
+          "text": "+27 11 312 0450",
+          "href": "tel:+27113120450",
+          "height": 44,
+          "fits": true
+        },
+        {
+          "text": "Cellphone\n082 525 1668",
+          "href": "tel:0825251668",
+          "height": 44,
+          "fits": true
+        },
+        {
+          "text": "086 100 0759",
+          "href": "tel:0861000759",
+          "height": 44,
+          "fits": true
+        }
+      ]
+    },
+    {
+      "width": 320,
+      "target": "#opening",
+      "overflow": false,
+      "links": [
+        {
+          "text": "Midrand / Gauteng\n+27 11 312 0450",
+          "href": "tel:+27113120450",
+          "height": 52,
+          "fits": true
+        },
+        {
+          "text": "Midrand / Cellphone\n082 525 1668",
+          "href": "tel:0825251668",
+          "height": 52,
+          "fits": true
+        },
+        {
+          "text": "eMalahleni / Mpumalanga\n086 100 0759",
+          "href": "tel:0861000759",
+          "height": 52,
+          "fits": true
+        }
+      ]
+    },
+    {
+      "width": 320,
+      "target": "#offices",
+      "overflow": false,
+      "links": [
+        {
+          "text": "+27 11 312 0450",
+          "href": "tel:+27113120450",
+          "height": 48,
+          "fits": true
+        },
+        {
+          "text": "Cellphone\n082 525 1668",
+          "href": "tel:0825251668",
+          "height": 48,
+          "fits": true
+        }
+      ]
+    },
+    {
+      "width": 320,
+      "target": "#skyi-footer",
+      "overflow": false,
+      "links": [
+        {
+          "text": "+27 11 312 0450",
+          "href": "tel:+27113120450",
+          "height": 44,
+          "fits": true
+        },
+        {
+          "text": "Cellphone\n082 525 1668",
+          "href": "tel:0825251668",
+          "height": 44,
+          "fits": true
+        },
+        {
+          "text": "086 100 0759",
+          "href": "tel:0861000759",
+          "height": 44,
+          "fits": true
+        }
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "route": "/home/",
+      "status": 200,
+      "numbersPresent": true,
+      "oldAbsent": true
+    },
+    {
+      "route": "/about/",
+      "status": 200,
+      "numbersPresent": true,
+      "oldAbsent": true
+    },
+    {
+      "route": "/contact/",
+      "status": 200,
+      "numbersPresent": true,
+      "oldAbsent": true
+    },
+    {
+      "route": "/safety/",
+      "status": 200,
+      "numbersPresent": true,
+      "oldAbsent": true
+    },
+    {
+      "route": "/services/internal-inspections/",
+      "status": 200,
+      "numbersPresent": true,
+      "oldAbsent": true
+    },
+    {
+      "route": "/services/external-inspections/",
+      "status": 200,
+      "numbersPresent": true,
+      "oldAbsent": true
+    },
+    {
+      "route": "/services/window-washing/",
+      "status": 200,
+      "numbersPresent": true,
+      "oldAbsent": true
+    }
+  ],
+  "pageErrors": []
+}

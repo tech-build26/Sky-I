@@ -1,0 +1,17 @@
+{
+  "ssrQuotes": 10,
+  "nativeListBeforeHydration": true,
+  "automaticLiveAnnouncementsDisabled": true,
+  "sampleDisclosureRetained": true,
+  "noProfilePlayPauseControls": true,
+  "restrictedMarksAbsent": true,
+  "source": "web\\public\\images\\skyi\\inspection-infrastructure.png",
+  "sourceSha256": "5d2f01eb785a096a93b4c2d03d040f5410b251eabb10449f7594f3084578d8c8",
+  "sourceBytes": 2213519,
+  "imageResponse": {
+    "status": 200,
+    "type": "image/png",
+    "length": "800808"
+  },
+  "newGeneratedImages": false
+}
