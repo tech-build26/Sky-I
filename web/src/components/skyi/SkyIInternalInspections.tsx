@@ -13,7 +13,7 @@ import styles from "./SkyIInternalInspections.module.css";
 import "@/styles/skyi-tokens.css";
 
 function Aircraft({ tracked = false, described = false }: { tracked?: boolean; described?: boolean }) {
-  const art = <span className={styles.aircraft} data-inspection-aircraft={tracked ? "" : undefined} data-inspection-static={tracked ? undefined : ""} data-service-arrival={described ? "internal-inspections" : undefined}>
+  const art = <span className={styles.aircraft} data-inspection-aircraft={tracked ? "" : undefined} data-inspection-static={tracked ? undefined : ""}>
     <span className={styles.airframe}><Image src="/images/elios_3.png" alt={tracked || described ? "Flyability Elios 3 caged internal inspection drone" : ""} width={1600} height={1000} sizes="(max-width: 767px) 660px, 1000px" priority={tracked || described} /></span>
   </span>;
   return art;

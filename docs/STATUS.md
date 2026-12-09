@@ -1,5 +1,19 @@
 # Handoff status
 
+9 December full-site client review (S06-D). The current workspace includes the direct Home service links and Window washing 3D flight. Technical evidence and publication gates are in the [December client review](design/skyi-client-review-20261209.md).
+
+Exact next task: Ishe shares the verified [Netlify client preview](https://skyiweb.netlify.app/home/) for feedback. The custom domain certificate and live two-inbox SMTP verification are separate launch gates.
+
+9 December Window washing flight continuity (S04-B32). Ishe reports the drone disappearing between the building study and Put your building in words. One continuous route now carries the aircraft through those sections beside the copy, shrinking for narrow passages and expanding over the elevation drawing. Reading boxes constrain mouse steering. The only intentional opacity change is the departure as the footer comes into view after Let’s talk about your building. Owner review is pending. Source remains uncommitted and undeployed.
+
+Exact next task: Ishe reviews http://localhost:3000/services/window-washing/ from the building study through the brief in both scroll directions, then checks the exit past the enquiry and into the footer.
+
+9 December Window washing flight (S04-B32 follow-up). One transparent flight layer follows measured space through the hero, façade, open building study, brief, FAQ and enquiry. Mouse position guides the drone’s yaw, pitch, bank and short changes in position across the page. Without a mouse, scroll and nearby content guide the flight. The model fades over reading areas and before the footer. Pause remains reachable below the hero. Owner browser and device checks are pending. Source remains uncommitted and undeployed.
+
+9 December Window washing aircraft (S04-B32). The hero uses a scratch-built Three.js SC35 reconstruction based on the supplied reference. The model has a faceted shell, four turning rotors with shutter blur, landing gear, tank, hoses and an articulated nozzle. Hover, bank, pitch and yaw respond to the hero scroll position and mouse, with a pause control. The prior photo covers loading, reduced motion and WebGL fallback. The model is confined to the existing hero exhibit. Browser and build tests are pending at Ishe’s request. The source is uncommitted and undeployed.
+
+9 December Home service navigation (S03-H21). Ishe confirmed the direct Home hero links work locally after removing the rotor-wash departure, timeout reset and aircraft transfer.
+
 6 November client and production review. The production preview runs at http://localhost:3000/. The nine routes passed local SEO, link, responsive and navigation checks. The Home service transitions now request the destination on click, and the headline stays in place. Fictional testimonials are excluded from About. Next.js 16.4.5 resolves runtime advisories against the previous baseline. See [production review evidence](design/skyi-production-review-20261106.md).
 
 Exact next task: Ishe reviews the local preview with the client. Before launch, renew the expired public Sky I certificate, confirm Afrihost Node and proxy support, verify SMTP in both inboxes, and approve the final enquiry privacy and operating-identity details.

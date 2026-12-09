@@ -22,7 +22,7 @@ function IndustryChapter({ chapter }: { chapter: SkyIIndustry }) {
     </header>
     <figure className={styles.scene}>
       <div className={styles.crop} data-inspection-scene-frame>
-        <Image src={image.src} alt={image.alt} fill
+        <Image src={image.src} alt={image.alt} fill fetchPriority={id === "power-generation" ? "high" : undefined}
           sizes={id === "power-generation" ? "(max-width: 1511px) 90vw, 1360px" : "(max-width: 767px) 90vw, (max-width: 1511px) 44vw, 665px"}
           style={{ objectPosition: image.position }} data-skyi-reveal="sector-scene" />
       </div>

@@ -1,6 +1,5 @@
 import { clamp, damp, smooth, wander, gimbalTarget } from "./external-flight-math";
 import type { DronePose, createExternalRenderer } from "./external-drone-renderer";
-import { expectPhantom } from "./phantom-handoff";
 
 type Renderer = Awaited<ReturnType<typeof createExternalRenderer>>;
 type RendererModule = { createExternalRenderer: typeof createExternalRenderer };
@@ -8,14 +7,12 @@ type RendererModule = { createExternalRenderer: typeof createExternalRenderer };
 // The shared reveal owner starts/stops this clock. Three has no separate loop.
 export function createExternalFlight(root: HTMLElement, loadRenderer: () => Promise<RendererModule> = () => import("./external-drone-renderer")) {
   const aircraft = root.querySelector<HTMLElement>("[data-external-aircraft]");
-  const placeholder = aircraft?.querySelector<HTMLCanvasElement>("canvas");
+  const canvas = aircraft?.querySelector<HTMLCanvasElement>("canvas");
   const slot = root.querySelector<HTMLElement>("[data-external-slot]");
   const main = root.querySelector<HTMLElement>("main");
   const opening = root.querySelector<HTMLElement>("#opening");
   const button = root.querySelector<HTMLButtonElement>("[data-external-pause]");
-  if (!aircraft || !placeholder || !slot || !main || !opening || !button) return;
-  let canvas = placeholder;
-  let releaseRenderer: (() => void) | undefined;
+  if (!canvas || !slot || !main || !opening || !button) return;
   const fine = matchMedia("(hover:hover) and (pointer:fine)");
   let renderer: Renderer | undefined;
   let disposed = false, blocked = false, manual = false, unavailable = false;
@@ -142,11 +139,7 @@ export function createExternalFlight(root: HTMLElement, loadRenderer: () => Prom
     cancelAnimationFrame(frame); cancelAnimationFrame(measureFrame); frame = 0; measureFrame = 0;
     const previous = renderer;
     renderer = undefined;
-    if (releaseRenderer) {
-      const release = releaseRenderer;
-      releaseRenderer = undefined;
-      release();
-    } else previous?.dispose();
+    previous?.dispose();
     delete root.dataset.externalEnhanced; delete root.dataset.externalFlight;
     root.style.removeProperty("--external-band"); button.hidden = true;
   };
@@ -167,25 +160,9 @@ export function createExternalFlight(root: HTMLElement, loadRenderer: () => Prom
       if (!blocked) tick(performance.now());
     } catch { fallback(); }
   };
-  const createRenderer = () => {
-    loadRenderer().then(async module => {
-      if (!disposed && !unavailable) activateRenderer(await module.createExternalRenderer(canvas));
-    }).catch(fallback);
-  };
-  const cancelHandoff = expectPhantom(phantom => {
-    if (!phantom) { createRenderer(); return; }
-    canvas.removeEventListener("webglcontextlost", fallback);
-    placeholder.style.display = "none";
-    placeholder.removeAttribute("data-external-rig");
-    canvas = phantom.canvas;
-    canvas.className = placeholder.className;
-    canvas.dataset.externalRig = "";
-    aircraft.append(canvas);
-    canvas.addEventListener("webglcontextlost", fallback);
-    releaseRenderer = phantom.dispose;
-    activateRenderer(phantom.renderer);
-  });
-  if (!cancelHandoff) createRenderer();
+  loadRenderer().then(async module => {
+    if (!disposed && !unavailable) activateRenderer(await module.createExternalRenderer(canvas));
+  }).catch(fallback);
   return {
     sync(suspended: boolean) {
       blocked = suspended; cancelAnimationFrame(frame); frame = 0; resetClock(); pointer = undefined;
@@ -193,7 +170,6 @@ export function createExternalFlight(root: HTMLElement, loadRenderer: () => Prom
     },
     destroy() {
       disposed = true; observer.disconnect(); cancelAnimationFrame(measureFrame);
-      cancelHandoff?.();
       canvas.removeEventListener("webglcontextlost", fallback); fallback();
       window.removeEventListener("scroll", schedule); window.removeEventListener("resize", resize); window.removeEventListener("pageshow", resize); window.removeEventListener("blur", clear);
       root.removeEventListener("pointermove", move); root.removeEventListener("pointerleave", clear); root.removeEventListener("focusin", clear); root.removeEventListener("toggle", resize, true); button.removeEventListener("click", pause);

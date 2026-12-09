@@ -69,7 +69,7 @@ export function SkyISafetyPage({ skyridersHref }: { skyridersHref: string }) {
             </div>
           </div>)}
         </fieldset>
-        <aside className={styles.equipmentLimit} data-skyi-reveal="safety-fade"><span>One important equipment boundary</span><p>Elios aircraft are not ATEX certified, Ex rated or intrinsically safe. A permit alone does not establish suitability for a potentially explosive atmosphere. The environment and equipment limitations need competent, site-specific assessment.</p><a href="https://www.flyability.com/#:~:text=Are%20Flyability%20products%20ATEX" target="_blank" rel="noopener noreferrer">Manufacturer information <ArrowUpRight size={16} aria-hidden="true"/><span className={styles.srOnly}> (opens a new tab)</span></a></aside>
+        <div className={styles.equipmentLimit} data-skyi-reveal="safety-fade"><span>One important equipment boundary</span><p>Elios aircraft are not ATEX certified, Ex rated or intrinsically safe. A permit alone does not establish suitability for a potentially explosive atmosphere. The environment and equipment limitations need competent, site-specific assessment.</p><a href="https://www.flyability.com/#:~:text=Are%20Flyability%20products%20ATEX" target="_blank" rel="noopener noreferrer">Manufacturer information <ArrowUpRight size={16} aria-hidden="true"/><span className={styles.srOnly}> (opens a new tab)</span></a></div>
       </section>
 
       <section id="preparation" className={styles.preparation} aria-labelledby="preparation-title" tabIndex={-1}>

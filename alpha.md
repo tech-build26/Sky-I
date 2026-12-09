@@ -1,15 +1,19 @@
 # Sky I full website task plan
 
-Updated: 6 November 2026, Africa/Johannesburg.
+Updated: 9 December 2026, Africa/Johannesburg.
 
 Workspace: C:/Users/ISHE-GAMING/Desktop/App Dev/Sky-I Website
 Repository: tech-build26/Sky-I
 
-Build only Sky I in this independent Next.js 16.3.8 application. Keep the approved root pre-landing and enter this site's hero at /home/. Cross-brand links open the other site's root. Sky I's pre-landing is Sky I left / Skyriders right, with its own sky-bg.jpg. No runtime/code dependency on the sibling workspace.
+Build only Sky I in this independent Next.js 16.4.5 application. Keep the approved root pre-landing and enter this site's hero at /home/. Cross-brand links open the other site's root. Sky I's pre-landing is Sky I left / Skyriders right, with its own sky-bg.jpg. No runtime/code dependency on the sibling workspace.
 
-Exact next task: Ishe reviews http://localhost:3000/sectors/ on desktop and mobile (S04-B31). Home service takeoff, the external Phantom’s gaze and scale, Contact visual acceptance, genuine testimonials, Safety operational/source review, integrated device/fallback and publication gates remain open.
+Exact next task: Ishe shares the [Netlify client preview](https://skyiweb.netlify.app/home/) for feedback. Client visual approval, actual device checks, Safety operational review and the public-domain launch gates remain open.
 
 ## Foundation and separation
+
+- [x] S03-H21 — Open Internal inspections, External inspections and Window washing directly from the Home hero. Remove the rotor-wash transition, its reset timeout and aircraft handoff. Ishe confirmed local navigation on 9 December. Keyboard, touch and Back checks are recorded in the December client review.
+
+- [x] S04-B32 — Build the procedural Window washing SC35 with rotating propellers, articulated nozzle, scroll travel, pointer response and departure near the footer. The flight adjusts around text and controls. Pause is in the hero flow and the original image is the fallback. Browser and route evidence is recorded in the December client review. Client visual feedback remains open.
 
 - [x] S04-B31a — Remove the circled “On this page” index and use the full content width for the four Sectors chapters. Keep chapter fragments and service links usable. [Sectors review](docs/design/skyi-sectors-page-20261106.md).
 
@@ -163,6 +167,7 @@ Ishe rejected earlier Sky I directions and supplied `design.md` and `BUILD_PROMP
 - [ ] S06-A — Verify all interactive services/sectors, navigation, contact flow and drone/hero motion under keyboard/touch/reduced-motion/no-JS and failure conditions.
 - [ ] S06-B — Complete Q01–Q05 and obtain integrated site approval before L01–L04 packaging/upload.
 - [x] S06-C — Complete local client-preview hardening across the nine Sky I routes. Verify readable first paint, immediate service navigation, Back from section fragments, browser/reflow coverage and production dependency security. Evidence: docs/design/skyi-production-review-20261106.md.
+- [x] S06-D — Review the current nine-route client preview for responsive fit, keyboard access, enquiry paths, loading and SEO. Evidence: [December client review](docs/design/skyi-client-review-20261209.md).
 
 ## Completion and release
 

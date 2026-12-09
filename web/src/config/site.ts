@@ -20,7 +20,7 @@ export const skyISite = {
   analyticsId: process.env.NEXT_PUBLIC_ANALYTICS_ID || "",
   searchVerification: process.env.NEXT_PUBLIC_GSC_VERIFICATION || "",
   title: "Sky I | Industrial Drone Inspections in South Africa",
-  description: "Industrial drone visual inspection for hard-to-reach spaces. Sky I documents the condition; Skyriders brings rope access to the next step.",
+  description: "Sky I provides industrial drone inspections and drone window washing in South Africa. Explore inspections for enclosed spaces, roofs and industrial structures.",
 } as const;
 
 // ===== Validated sister-company destination =====

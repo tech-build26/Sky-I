@@ -52,6 +52,30 @@ export function SkyINavigation({ sisterUrl, page = "home" }: { sisterUrl: string
   const dialog = useRef<HTMLDivElement>(null);
   const button = useRef<HTMLButtonElement>(null);
   const services = useRef<HTMLDetailsElement>(null);
+  const header = useRef<HTMLElement>(null);
+
+  useEffect(() => {
+    const main = document.getElementById("skyi-main");
+    if (!main) return;
+    let frame = 0;
+    const clearHeader = (event: FocusEvent) => {
+      const target = event.target;
+      if (!(target instanceof HTMLElement) || target.tabIndex < 0 || !target.matches(":focus-visible")) return;
+      cancelAnimationFrame(frame);
+      frame = requestAnimationFrame(() => {
+        const bar = header.current;
+        if (document.activeElement !== target || !bar || getComputedStyle(bar).visibility === "hidden") return;
+        const visibleTarget = target instanceof HTMLInputElement && target.type === "radio" ? target.labels?.[0] ?? target : target;
+        const edge = bar.getBoundingClientRect().bottom + 12;
+        const bounds = visibleTarget.getBoundingClientRect();
+        if (bounds.top < edge && bounds.bottom > 0 && window.scrollY > 0) {
+          window.scrollBy({ top: bounds.top - edge, behavior: "instant" });
+        }
+      });
+    };
+    main.addEventListener("focusin", clearHeader);
+    return () => { cancelAnimationFrame(frame); main.removeEventListener("focusin", clearHeader); };
+  }, []);
 
   useEffect(() => {
     const close = (event: PointerEvent) => { if (event.target instanceof Node && !services.current?.contains(event.target) && services.current) services.current.open = false; };
@@ -148,7 +172,7 @@ export function SkyINavigation({ sisterUrl, page = "home" }: { sisterUrl: string
 
   const showIdentity = page !== "home" || heroVisible;
   return <>
-    <header className={styles.header} data-compact={compact} data-section={active} data-hero-visible={showIdentity}>
+    <header ref={header} className={styles.header} data-compact={compact} data-section={active} data-hero-visible={showIdentity}>
     <SkyIRouteLink href="/" className={styles.logo} data-skyi-logo data-hero-enter="down" tabIndex={showIdentity ? undefined : -1} aria-hidden={!showIdentity || undefined} aria-label="Sky I — company selection"><Image src="/images/sky-i-logo-20261005.png" alt="Sky I" width={1254} height={1254} sizes="(max-width:1023px) 54px, 64px" loading="eager" /></SkyIRouteLink>
     <nav id="skyi-desktop-nav" aria-label="Sky I" className={`${styles.nav} ${ready ? styles.enhancedNav : ""}`} data-section={active}>
       {navigation.map((item, index) => item.id === "services" ? <details key={item.id} ref={services} className={styles.servicesMenu} data-current={servicePage || active === "services"} onBlur={event => { if (!event.currentTarget.contains(event.relatedTarget as Node | null)) event.currentTarget.open = false; }}><summary>Services <ChevronDown size={14} aria-hidden="true" /></summary><div className={styles.servicesPanel}>{skyISolutions.map(solution => <SkyIRouteLink key={solution.id} href={solution.href} aria-current={solution.id === currentService ? "page" : undefined} onClick={() => { if (services.current) services.current.open = false; }}>{solution.title}<span aria-hidden="true">↗</span></SkyIRouteLink>)}<a href={destination("services")} onClick={() => { if (services.current) services.current.open = false; }}>All services<span aria-hidden="true">→</span></a></div></details> : item.pending ? <span key={item.id} className={styles.pending} aria-disabled="true" title={`${item.label} — coming soon`} data-hero-enter="down" data-hero-delay={index * 55}>{item.label}</span> : <SkyIRouteLink key={item.id} href={destination(item.id)} aria-current={current(item.id)} data-hero-enter="down" data-hero-delay={index * 55}>

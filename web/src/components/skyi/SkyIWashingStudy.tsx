@@ -47,25 +47,25 @@ function BuildingDrawing({ view }: { view?: StudyView }) {
 
 export function SkyIWashingStudy() {
   return <div id="washing-building-study" className={styles.study}>
-    <div className={styles.heading}>
+    <div className={styles.heading} data-washing-airspace="study-heading" data-washing-flight-clear>
       <p className={styles.eyebrow} data-skyi-reveal="washing-left">A closer look / Three connected views</p>
       <p className={styles.invitation} data-skyi-reveal="washing-right">Explore what shapes <em>your clean.</em><ArrowUpRight size={23} strokeWidth={1.2} aria-hidden="true" /></p>
     </div>
     <div className={styles.explorer}>
-      <div className={styles.restingDrawing} aria-hidden="true"><BuildingDrawing /><span>The whole building.</span></div>
+      <div className={styles.restingDrawing} aria-hidden="true" data-washing-airspace="study"><BuildingDrawing /><span>The whole building.</span></div>
       {content.considerations.map((item, index) => <details key={item.id} className={styles.view} name="washing-building-views" open={index === 0} data-inspection-choice data-washing-view={item.id}>
-        <summary data-skyi-reveal="washing-right" data-scroll-delay={index * 100}>
+        <summary data-skyi-reveal="washing-right" data-scroll-delay={index * 100} data-washing-flight-clear>
           <span className={styles.index}>0{index + 1}</span>
           <span className={styles.viewTitle}><span>{item.label}</span><span className={styles.title}>{item.title}</span></span>
           <Plus size={23} strokeWidth={1.2} aria-hidden="true" />
         </summary>
         <div className={styles.viewContent}>
-          <figure className={styles.drawing} data-inspection-scene-frame>
-            <span className={styles.drawingWord} data-skyi-reveal="washing-left">{item.word}</span>
+          <figure className={styles.drawing} data-washing-airspace="open-study" data-inspection-scene-frame>
+            <span className={styles.drawingWord} data-skyi-reveal="washing-left" data-washing-flight-clear>{item.word}</span>
             <div className={styles.drawingPlane} data-skyi-reveal="washing-study"><BuildingDrawing view={item.id} /></div>
-            <figcaption data-skyi-reveal="washing-rise"><span>Conceptual building study</span>{item.drawing}</figcaption>
+            <figcaption data-skyi-reveal="washing-rise" data-washing-flight-clear><span>Conceptual building study</span>{item.drawing}</figcaption>
           </figure>
-          <div className={styles.explanation} data-skyi-reveal="washing-rise" data-scroll-delay="100">
+          <div className={styles.explanation} data-skyi-reveal="washing-rise" data-scroll-delay="100" data-washing-flight-clear>
             <p>{item.body}</p>
             <div className={styles.briefNote}><p>{item.prompt}</p><p>{item.note}</p></div>
             <p className={styles.takeaway}>{item.takeaway}</p>
@@ -73,6 +73,6 @@ export function SkyIWashingStudy() {
         </div>
       </details>)}
     </div>
-    <a className={styles.continueLink} href="#washing-brief" data-skyi-reveal="washing-rule"><span>From the whole picture <em>to your brief.</em></span><ArrowUpRight size={26} strokeWidth={1.2} aria-hidden="true" /></a>
+    <a className={styles.continueLink} href="#washing-brief" data-skyi-reveal="washing-rule" data-washing-airspace="context-link" data-washing-flight-clear><span>From the whole picture <em>to your brief.</em></span><ArrowUpRight size={26} strokeWidth={1.2} aria-hidden="true" /></a>
   </div>;
 }

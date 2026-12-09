@@ -22,13 +22,9 @@
 .art { position:relative; display:block; width:100%; height:clamp(230px,min(29vw,39svh),440px); }
 .arrival { position:absolute; left:-5%; bottom:24px; width:110%; aspect-ratio:var(--cutout-aspect); pointer-events:none; transition:transform .65s var(--ease-ui); transform-origin:50% 70%; }
 .arrival img { position:absolute; display:block; width:var(--cutout-width); max-width:none; height:auto; left:var(--cutout-left); top:var(--cutout-top); }
-.arrival[data-service-lifting] { visibility:hidden; }
 .phantomArrival { width:98%; left:1%; }
-/* Leave room for the near propellers as the Phantom turns toward its landing pose. */
 .phantomArrival canvas { position:absolute; top:-8%; left:-38%; width:176%; height:116%; }
 .phantomArrival[data-phantom-ready=true] img { visibility:hidden; }
-.gustLetter { display:inline-block; }
-.hero[data-service-departing] .revealMask { overflow:visible; }
 .internal .arrival { width:92%; left:4%; }
 .shadow { position:absolute; left:8%; right:8%; bottom:12px; height:24px; border-radius:50%; background:radial-gradient(ellipse,#000c 0%,#0009 22%,#0005 45%,transparent 72%); filter:blur(3px); pointer-events:none; transition:transform .65s var(--ease-ui),opacity .65s; }
 .shadow::after { content:""; position:absolute; inset:5px 15%; border-radius:50%; background:radial-gradient(ellipse,#000c,transparent 70%); }

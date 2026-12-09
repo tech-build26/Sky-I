@@ -4,6 +4,7 @@ import { useEffect, useRef } from "react";
 import { useSkyIMotion } from "./SkyIProvider";
 import { createInspectionFlight } from "./inspection-flight";
 import { createExternalFlight } from "./external-flight";
+import { createWashingDroneMotion } from "./washing-drone-motion";
 
 // Each content unit has one entrance owner. Native section depth and quote
 // movement remain on separate nested elements.
@@ -110,7 +111,6 @@ export function SkyIReveals() {
         "washing-fade": "none",
         "washing-pane": "translateY(95px) rotateY(25deg) scaleY(.8)",
         "washing-elevation": "perspective(1000px) rotateY(-25deg) translateY(45px)",
-        "washing-aircraft": "translate(100px,-35px) rotate(7deg) scale(.86)",
         "washing-scene": "translateY(50px) scale(1.04)",
         "washing-mullion": "scaleY(0)",
         "washing-sheet": "perspective(1000px) rotateY(-12deg) translateY(45px)",
@@ -224,6 +224,8 @@ export function SkyIReveals() {
     flight?.sync(document.hidden || menu.current);
     const externalFlight = createExternalFlight(root);
     externalFlight?.sync(document.hidden || menu.current);
+    const washingDrone = createWashingDroneMotion(root);
+    washingDrone?.sync(document.hidden || menu.current);
     // Native inspection choices reuse this owner for a finite fresh entrance.
     // Cancel closed panels so rapid choices cannot retain hidden animations.
     const inspectionToggle = (event: Event) => {
@@ -293,6 +295,7 @@ export function SkyIReveals() {
     const sync = () => {
       flight?.sync(document.hidden || menu.current);
       externalFlight?.sync(document.hidden || menu.current);
+      washingDrone?.sync(document.hidden || menu.current);
       if (document.hidden || menu.current) animations.forEach((_, node) => complete(node));
       else visible.forEach(node => start(node));
     };
@@ -311,6 +314,7 @@ export function SkyIReveals() {
     return () => {
       flight?.destroy();
       externalFlight?.destroy();
+      washingDrone?.destroy();
       observer.disconnect(); changes.disconnect(); cancelAnimationFrame(scanFrame); cancelAnimationFrame(choiceFrame);
       animations.forEach(animation => animation.cancel());
       nodes.forEach(node => { delete node.dataset.scrollEntrance; delete node.dataset.scrollState; });

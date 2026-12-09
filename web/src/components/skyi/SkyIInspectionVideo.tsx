@@ -1,14 +1,16 @@
 "use client";
 
-import { useEffect, useRef } from "react";
+import Image from "next/image";
+import { useEffect, useRef, useState } from "react";
 import { useSkyIMotion } from "./SkyIProvider";
 
-export function SkyIInspectionVideo({ src, poster, className, width = 1920, height = 1080, prefetchMargin = "0px" }: {
-  src: string; poster: string; className: string; width?: number; height?: number; prefetchMargin?: string;
+export function SkyIInspectionVideo({ src, poster, className, sizes, width = 1920, height = 1080, prefetchMargin = "0px" }: {
+  src: string; poster: string; className: string; sizes: string; width?: number; height?: number; prefetchMargin?: string;
 }) {
   const footage = useRef<HTMLVideoElement>(null);
   const failed = useRef(false);
   const { paused, menuOpen } = useSkyIMotion();
+  const [hasPlayed, setHasPlayed] = useState(false);
 
   useEffect(() => {
     const video = footage.current;
@@ -45,6 +47,7 @@ export function SkyIInspectionVideo({ src, poster, className, width = 1920, heig
     load.observe(video); observer.observe(video);
     const showPoster = () => {
       failed.current = true; video.pause(); video.removeAttribute("src"); video.load();
+      setHasPlayed(false);
       load.disconnect(); observer.disconnect();
     };
     video.addEventListener("error", showPoster);
@@ -56,5 +59,10 @@ export function SkyIInspectionVideo({ src, poster, className, width = 1920, heig
     };
   }, [src, prefetchMargin, paused, menuOpen]);
 
-  return <video ref={footage} className={className} width={width} height={height} poster={poster} muted loop playsInline preload="none" tabIndex={-1} aria-hidden="true" />;
+  return <>
+    <Image src={poster} alt="" className={className} width={width} height={height} sizes={sizes} />
+    <video ref={footage} className={className} width={width} height={height}
+      style={{ position: "absolute", inset: 0, opacity: hasPlayed && !paused ? 1 : 0 }}
+      onPlaying={() => setHasPlayed(true)} muted loop playsInline preload="none" tabIndex={-1} aria-hidden="true" />
+  </>;
 }

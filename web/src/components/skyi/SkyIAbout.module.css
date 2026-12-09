@@ -21,7 +21,7 @@
 .action:is(:hover,:focus-visible) .orbit { background:var(--hero-accent); color:#102630; transform:scale(1.07); }
 .action:is(:hover,:focus-visible) svg { transform:translate(3px,-3px); }
 .footage { min-width:0; margin:0; }
-.footageFrame { aspect-ratio:16/9; background:#132831; overflow:hidden; }
+.footageFrame { position:relative; aspect-ratio:16/9; background:#132831; overflow:hidden; }
 .inspectionVideo { display:block; width:100%; height:100%; object-fit:contain; }
 .footageCaption { border-top:1px solid #c8dbe34d; margin-top:16px; padding-top:14px; color:#d7e4e9; font-size:.875rem; line-height:1.6; letter-spacing:.03em; }
 .partner { position:relative; isolation:isolate; overflow:clip; display:grid; grid-template-columns:100px minmax(0,1fr) minmax(240px,.52fr); gap:32px; align-items:center; padding:32px; margin-top:32px; border:1px solid #c8dbe34d; border-radius:6px; background:#12222b; scroll-margin-top:120px; }

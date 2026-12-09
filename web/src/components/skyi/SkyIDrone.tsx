@@ -8,8 +8,6 @@ import { skyISolutions } from "@/content/skyi-solutions";
 import { skyIHero } from "@/content/skyi-hero";
 import styles from "./SkyIHero.module.css";
 import { useHeroPhantom } from "./useHeroPhantom";
-import { startServiceTakeoff } from "./service-takeoff";
-import { useSkyIMotion } from "./SkyIProvider";
 import { leavesFragment, SkyIRouteLink } from "./SkyIRouteLink";
 
 // Visible opaque bounds of the supplied PNGs. CSS offsets retain the originals
@@ -22,9 +20,8 @@ const cutouts = [
 
 export function SkyIDrone() {
   const router = useRouter();
-  const { paused } = useSkyIMotion();
   const phantomSlot = useRef<HTMLSpanElement>(null);
-  const phantom = useHeroPhantom(phantomSlot);
+  useHeroPhantom(phantomSlot);
   return <div className={styles.choices} aria-label="Choose a drone service" data-parallax-layer="3">
     {skyISolutions.map((solution, index) => <SkyIRouteLink
       key={solution.id}
@@ -33,22 +30,16 @@ export function SkyIDrone() {
       href={solution.href}
       data-hero-choice
       onPointerEnter={event => { if (event.pointerType === "mouse" && !leavesFragment(solution.href)) router.prefetch(solution.href); }}
-      onClick={event => {
-        if (paused || event.detail === 0 || event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || leavesFragment(solution.href)) return;
-        if (startServiceTakeoff(event.currentTarget, solution.id, () => router.push(solution.href), phantom.current)) {
-          event.preventDefault();
-        }
-      }}
     >
-      <span className={`${styles.art} ${index === 0 ? styles.internal : ""}`} aria-hidden="true" data-service-gust={index === 1 ? "right" : "left"} data-hero-enter={index === 0 ? "left" : index === 1 ? "up" : "right"} data-hero-delay={240 + index * 120}>
-        <span className={styles.shadow} data-service-shadow />
+      <span className={`${styles.art} ${index === 0 ? styles.internal : ""}`} aria-hidden="true" data-hero-enter={index === 0 ? "left" : index === 1 ? "up" : "right"} data-hero-delay={240 + index * 120}>
+        <span className={styles.shadow} />
         <span ref={index === 1 ? phantomSlot : undefined} className={`${styles.arrival} ${index === 1 ? styles.phantomArrival : ""}`} data-hero-art style={{ "--cutout-aspect": cutouts[index].aspect, "--cutout-width": cutouts[index].width, "--cutout-left": cutouts[index].left, "--cutout-top": cutouts[index].top } as CSSProperties}>
           {index === 1
-            ? <Image src="/drone-assets/phantom/reference/phantom-front.png" alt="" width={1800} height={1200} sizes="(max-width: 767px) 85vw, 58vw" loading="eager" />
-            : <Image src={solution.image} alt="" width={solution.width} height={solution.height} sizes={index === 0 ? "(max-width: 767px) 660px, 1000px" : "(max-width: 767px) 180px, 32vw"} loading="eager" />}
+            ? <Image src="/drone-assets/phantom/reference/phantom-front.png" alt="" width={1800} height={1200} sizes="(max-width: 767px) 70vw, (min-width: 1920px) 925px, 53vw" loading="eager" />
+            : <Image src={solution.image} alt="" width={solution.width} height={solution.height} sizes={index === 0 ? "(max-width: 767px) 75vw, (min-width: 1920px) 920px, 53vw" : "(max-width: 767px) 45vw, (min-width: 1920px) 590px, 34vw"} loading="eager" />}
         </span>
       </span>
-      <span className={styles.copy} data-service-gust={index === 0 ? "northwest" : index === 1 ? "right" : "down"}>
+      <span className={styles.copy}>
         <span className={styles.titleRow}>
           <span className={styles.revealMask}><span className={styles.serviceTitle} data-hero-enter={index === 1 ? "right" : "left"} data-hero-delay={360 + index * 120}>{solution.back}<br /> {solution.front}</span></span>
           <span className={styles.arrow} aria-hidden="true" data-hero-enter="right" data-hero-delay={440 + index * 100}><ArrowUpRight strokeWidth={1.25} /></span>

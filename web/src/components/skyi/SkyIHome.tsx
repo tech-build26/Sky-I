@@ -30,15 +30,13 @@ export function SkyIHome({ skyridersHref }: { skyridersHref: string }) {
       <SkyIParallaxTransition>
       <section id="opening" className={`${styles.opening} ${hero.hero}`} aria-labelledby="skyi-title" tabIndex={-1} data-parallax-layers>
         <div className={hero.backdrop} aria-hidden="true" data-parallax-layer="1"><Image src="/images/skyi/charcoal-studio-floor-20261012.png" alt="" fill sizes="100vw" fetchPriority="high" loading="eager" /></div>
-        <span className={hero.vertical} data-service-gust="left" data-hero-enter="left">SKY I / DRONE SERVICES</span>
+        <span className={hero.vertical} data-hero-enter="left">SKY I / DRONE SERVICES</span>
         <div className={hero.introduction} data-parallax-layer="2">
-            <p className={hero.eyebrow} data-service-gust="up" data-hero-enter="left">{skyIHero.eyebrow}</p>
-            <h1 id="skyi-title" className={`${hero.heading} ${hero.revealMask}`} tabIndex={-1} aria-label="What do you need us to do?" data-service-gust="up">
-              <span data-hero-enter="up" data-hero-delay="70" aria-hidden="true">What do you <em>{[..."need"].map((letter, index) =>
-                <span key={index} className={hero.gustLetter} data-service-gust={["northwest", "up", "right", "up"][index]}>{letter}</span>
-              )}</em> us to do?</span>
+            <p className={hero.eyebrow} data-hero-enter="left">{skyIHero.eyebrow}</p>
+            <h1 id="skyi-title" className={`${hero.heading} ${hero.revealMask}`} tabIndex={-1} aria-label="What do you need us to do?">
+              <span data-hero-enter="up" data-hero-delay="70" aria-hidden="true">What do you <em>need</em> us to do?</span>
             </h1>
-            <p className={hero.description} data-service-gust="up" data-hero-enter="right" data-hero-delay="120">{skyIHero.description}</p>
+            <p className={hero.description} data-hero-enter="right" data-hero-delay="120">{skyIHero.description}</p>
         </div>
         <SkyIDrone />
         <SkyIHeroBenefits />

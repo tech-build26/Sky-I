@@ -8,7 +8,7 @@ import styles from "./SkyIImpact.module.css";
 export function SkyIImpact() {
   return <section id="impact" className={styles.section} tabIndex={-1} aria-labelledby="skyi-impact-title">
     <div className={styles.media} aria-hidden="true">
-      <SkyIInspectionVideo className={styles.video} src={skyIImpact.footage.src} poster={skyIImpact.footage.poster} width={1280} height={720} prefetchMargin="300px 0px" />
+      <SkyIInspectionVideo className={styles.video} src={skyIImpact.footage.src} poster={skyIImpact.footage.poster} sizes="(max-width: 767px) 100vw, 60vw" width={1280} height={720} prefetchMargin="300px 0px" />
     </div>
     <div className={styles.layout}>
       <div className={styles.copy}>

@@ -49,7 +49,8 @@ export function Prelanding({ site }: { site: BrandId }) {
                   alt={choice.imageAlt}
                   width={brand === "skyriders" ? 1122 : 1600}
                   height={brand === "skyriders" ? 1402 : 1000}
-                  sizes={brand === "skyriders" ? "(max-width: 800px) 300px, 35vw" : "(max-width: 800px) 420px, 45vw"}
+                  sizes={brand === "skyriders" ? "(max-width: 480px) 240px, (max-width: 800px) 300px, 35vw" : "(max-width: 480px) 72vw, (max-width: 800px) 420px, 45vw"}
+                  fetchPriority={brand === "skyriders" ? "high" : undefined}
                   loading="eager"
                 />
               </span>

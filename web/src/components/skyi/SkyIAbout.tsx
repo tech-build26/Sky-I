@@ -22,7 +22,7 @@ export function SkyIAbout({ sisterUrl }: { sisterUrl: string }) {
         </div>
         <figure className={styles.footage}>
           <div className={styles.footageFrame}>
-            <SkyIInspectionVideo className={styles.inspectionVideo} src={skyIAbout.footage.src} poster={skyIAbout.footage.poster} />
+            <SkyIInspectionVideo className={styles.inspectionVideo} src={skyIAbout.footage.src} poster={skyIAbout.footage.poster} sizes="(max-width: 900px) 90vw, 46vw" />
           </div>
           <figcaption className={styles.footageCaption}>{skyIAbout.footage.caption}</figcaption>
         </figure>
