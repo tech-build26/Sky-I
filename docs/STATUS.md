@@ -1,5 +1,17 @@
 # Handoff status
 
+14 December Window washing flight refinement (S04-B34). Ishe reported abrupt turns and repeated shrinking at the enquiry. The page now reserves room beside the text and guides the aircraft along a continuous route with coordinated position and scale changes. The desktop crossing takes place over the façade. The closing size stays fixed until the footer carries the aircraft out of view.
+
+Local Chromium checks covered both scroll directions with the study and FAQ expanded at 1440 × 900, 1200 × 720, 1024 × 768, 768 × 960, 844 × 390, 390 × 844, 320 × 568 and 320 × 256. Sampled canvas widths stayed at or above 278 px at 1440, 113 px at 390 and 97 px at 320. The closing canvas measured 379 px at 1440. The sampled content passes showed full opacity, no reading block collisions and no horizontal overflow. Mouse wheel reversal, keyboard pause, resume, mobile menu, reduced motion and script-disabled fallback passed. Lint, TypeScript, isolated production build and all 50 tests passed. Browser emulation does not establish physical device frame rates.
+
+Ishe approved publishing the refinement to GitHub on 14 December. The connected Netlify build handles the client preview. The next review is the updated preview.
+
+9 December Window washing visibility correction (S04-B33). The client review build could shrink the aircraft to zero when it crossed a wide reading block. The local flight keeps a visible minimum size, uses measured gaps beside or between content, and remains visible through the enquiry. The footer departure waits until the aircraft reaches the footer or the page reaches its last scroll position.
+
+Local evidence covers forward and reverse scrolling in eight Chromium viewports, including 320 × 256 and 844 × 390. The canvas stayed at least 64 px wide and fully opaque through the checked content, including open study and FAQ views. Tests also covered pause, the mobile menu, reduced motion and the script-disabled image. Build, lint and all 50 automated tests passed.
+
+This local correction preceded the S04-B34 refinement. Netlify was not used for the 9 December review.
+
 9 December full-site client review (S06-D). The current workspace includes the direct Home service links and Window washing 3D flight. Technical evidence and publication gates are in the [December client review](design/skyi-client-review-20261209.md).
 
 Exact next task: Ishe shares the verified [Netlify client preview](https://skyiweb.netlify.app/home/) for feedback. The custom domain certificate and live two-inbox SMTP verification are separate launch gates.

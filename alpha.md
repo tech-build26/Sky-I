@@ -1,19 +1,23 @@
 # Sky I full website task plan
 
-Updated: 9 December 2026, Africa/Johannesburg.
+Updated: 14 December 2026, Africa/Johannesburg.
 
 Workspace: C:/Users/ISHE-GAMING/Desktop/App Dev/Sky-I Website
 Repository: tech-build26/Sky-I
 
 Build only Sky I in this independent Next.js 16.4.5 application. Keep the approved root pre-landing and enter this site's hero at /home/. Cross-brand links open the other site's root. Sky I's pre-landing is Sky I left / Skyriders right, with its own sky-bg.jpg. No runtime/code dependency on the sibling workspace.
 
-Exact next task: Ishe shares the [Netlify client preview](https://skyiweb.netlify.app/home/) for feedback. Client visual approval, actual device checks, Safety operational review and the public-domain launch gates remain open.
+Ishe approved publishing the Window washing flight refinement to GitHub on 14 December. The next review is the updated client preview. Client visual approval, actual device checks, Safety operational review and the public-domain launch gates remain open.
 
 ## Foundation and separation
+
+- [x] S04-B34 — Smooth the Window washing flight from the hero through the enquiry. Reserve space beside copy and controls and keep a steady size through the closing links. Eight Chromium viewport checks, forward and reverse route tests, lint, TypeScript, production build and all 50 tests passed. Local visual review remains open.
 
 - [x] S03-H21 — Open Internal inspections, External inspections and Window washing directly from the Home hero. Remove the rotor-wash transition, its reset timeout and aircraft handoff. Ishe confirmed local navigation on 9 December. Keyboard, touch and Back checks are recorded in the December client review.
 
 - [x] S04-B32 — Build the procedural Window washing SC35 with rotating propellers, articulated nozzle, scroll travel, pointer response and departure near the footer. The flight adjusts around text and controls. Pause is in the hero flow and the original image is the fallback. Browser and route evidence is recorded in the December client review. Client visual feedback remains open.
+
+- [x] S04-B33 — Keep the Window washing aircraft visible through the enquiry when scrolling in either direction. Local Chromium checks at eight viewport sizes confirmed a minimum 64 px canvas width and full opacity through the sampled flight. Study and FAQ toggles, menu interruption, pause, short layouts and static fallbacks passed. Production build, lint and 50 tests pass. Superseded by S04-B34.
 
 - [x] S04-B31a — Remove the circled “On this page” index and use the full content width for the four Sectors chapters. Keep chapter fragments and service links usable. [Sectors review](docs/design/skyi-sectors-page-20261106.md).
 

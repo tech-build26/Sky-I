@@ -26,7 +26,7 @@ export function SkyIWindowWashing({ skyridersHref }: { skyridersHref: string }) 
     <main id="skyi-main" data-washing-flight-page>
       <section id="opening" className={styles.hero} aria-labelledby="washing-title" tabIndex={-1}>
         <div className={styles.container}>
-          <nav aria-label="Breadcrumb" className={styles.breadcrumb} data-skyi-reveal="washing-left"><a href="/home/">Home</a><span>/</span><a href="/home/#services">Services</a><span>/</span><span aria-current="page">Window washing</span></nav>
+          <nav aria-label="Breadcrumb" className={styles.breadcrumb} data-skyi-reveal="washing-left" data-washing-flight-clear><a href="/home/">Home</a><span>/</span><a href="/home/#services">Services</a><span>/</span><span aria-current="page">Window washing</span></nav>
           <div className={styles.heroGrid}>
             <div className={styles.heroCopy} data-washing-flight-clear>
               <p className={styles.eyebrow} data-skyi-reveal="washing-left">Sky I / Drone window washing</p>
@@ -39,21 +39,23 @@ export function SkyIWindowWashing({ skyridersHref }: { skyridersHref: string }) 
               <div className={styles.aircraft}>
                 <div className={styles.aircraftCrop} data-washing-drone><Image src="/images/window-washing.png" alt="Window-washing drone with its cleaning attachment" width={1254} height={1254} priority sizes="(max-width: 767px) 90vw, 51vw" quality={90} /></div>
               </div>
-              <div className={styles.aircraftMeta}>
-                <p className={styles.aircraftNote} data-skyi-reveal="washing-rise" data-scroll-delay="520"><span>Purpose in every pass.</span>Equipment and method agreed for your site.</p>
-                <button className={styles.aircraftControl} type="button" data-washing-drone-pause>Pause drone motion</button>
-              </div>
+            </div>
+            <div className={styles.aircraftMeta} data-washing-airspace="meta" data-washing-flight-clear>
+              <p className={styles.aircraftNote} data-skyi-reveal="washing-rise" data-scroll-delay="520"><span>Purpose in every pass.</span>Equipment and method agreed for your site.</p>
+              <button className={styles.aircraftControl} type="button" data-washing-drone-pause>Pause drone motion</button>
             </div>
           </div>
-          <div className={styles.heroBaseline} data-skyi-reveal="washing-rule"><span>Glazing & building exteriors</span><span>A site-specific approach <ArrowDown size={16} aria-hidden="true" /></span></div>
+          <div className={styles.heroBaseline} data-skyi-reveal="washing-fade" data-washing-flight-clear><span>Glazing & building exteriors</span><span>A site-specific approach <ArrowDown size={16} aria-hidden="true" /></span></div>
         </div>
       </section>
 
       <section id="washing-perspective" className={styles.perspective} aria-labelledby="perspective-title" tabIndex={-1}>
-        <div className={styles.container} data-washing-route-column>
+        <div className={`${styles.container} ${styles.perspectiveIntro}`}>
           <p className={styles.eyebrow} data-skyi-reveal="washing-left" data-washing-flight-clear>See the whole building</p>
           <h2 id="perspective-title" className={styles.perspectiveTitle} data-washing-flight-clear><span data-skyi-reveal="washing-left">Glass is only</span><em data-skyi-reveal="washing-right" data-scroll-delay="140">the beginning.</em></h2>
           <div className={styles.imageStage} data-washing-airspace="facade" data-inspection-scene-frame><figure className={styles.scene} data-skyi-reveal="washing-scene"><Image src={content.image} alt="Illustration of a cleaning drone beside a glazed building at sunset" fill sizes="(max-width: 767px) 100vw, 90vw" quality={90} /><figcaption data-washing-flight-clear>Illustrative cleaning environment</figcaption></figure><div className={styles.mullions} aria-hidden="true"><span data-skyi-reveal="washing-mullion" data-scroll-delay="300" /><span data-skyi-reveal="washing-mullion" data-scroll-delay="450" /></div><p className={styles.sceneCaption} data-skyi-reveal="washing-rise" data-scroll-delay="380" data-washing-flight-clear>The surface.<br />The space below.<br /><em>The complete picture.</em></p></div>
+        </div>
+        <div className={styles.container} data-washing-route-column>
           <SkyIWashingStudy />
         </div>
       </section>
@@ -88,7 +90,7 @@ export function SkyIWindowWashing({ skyridersHref }: { skyridersHref: string }) 
           <div className={styles.enquiryCopy}>
             <p className={`${styles.eyebrow} ${styles.enquiryEyebrow}`} data-skyi-reveal="washing-left" data-washing-flight-clear>A clearer outlook starts with a conversation</p>
             <h2 id="enquiry-title" data-washing-flight-clear><span className={styles.mask}><span data-skyi-reveal="washing-word">Let’s talk</span></span><span className={styles.mask}><em data-skyi-reveal="washing-word" data-scroll-delay="140">about your building.</em></span></h2>
-            <p className={styles.enquiryIntro} data-skyi-reveal="washing-left" data-scroll-delay="200" data-washing-flight-clear>{content.enquiry.description}<br />{content.enquiry.invitation}</p>
+            <p className={styles.enquiryIntro} data-skyi-reveal="washing-rise" data-scroll-delay="200" data-washing-flight-clear>{content.enquiry.description}<br />{content.enquiry.invitation}</p>
             <div className={styles.enquiryActions} data-skyi-reveal="washing-fade" data-scroll-delay="300" data-washing-flight-clear>
               <a className={styles.enquiryLink} href={windowWashingEnquiryHref}>Discuss window washing <span><ArrowRight size={25} strokeWidth={1.4} aria-hidden="true" /></span></a>
               <a className={styles.relatedLink} href={externalInspectionHref}>Explore external inspections <ArrowRight size={21} strokeWidth={1.4} aria-hidden="true" /></a>

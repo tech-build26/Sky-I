@@ -1,5 +1,5 @@
 import { clamp, damp, smooth } from "./external-flight-math";
-import { fitWashingAircraft, measureWashingPath, washingPathPoint, washingSteeringRoom } from "./washing-drone-path";
+import { measureWashingPath, washingPathPoint } from "./washing-drone-path";
 import type { createWashingDroneRenderer, WashingDronePose } from "./washing-drone-renderer";
 
 type Renderer = Awaited<ReturnType<typeof createWashingDroneRenderer>>;
@@ -12,17 +12,17 @@ export function createWashingDroneMotion(root: HTMLElement) {
   const layer = root.querySelector<HTMLElement>("[data-washing-flight]");
   const button = root.querySelector<HTMLButtonElement>("[data-washing-drone-pause]");
   if (!exhibit || !main || !layer || !button) return;
+  const headerElement = root.querySelector("header");
 
   const pose: WashingDronePose = { pitch: .13, yaw: -.38, roll: 0, spin: .12, nozzle: .55 };
   const finePointer = matchMedia("(any-pointer: fine)");
   const rendererLifetime = new AbortController();
   let canvas: HTMLCanvasElement | undefined;
   let renderer: Renderer | undefined;
-  let position: Position | undefined;
+  let position: Position | undefined, guide: Position | undefined;
   let pointer: Point | undefined;
   let path: ReturnType<typeof measureWashingPath> | undefined;
   let rasterWidth = 0, rasterHeight = 0, width = 0, height = 0, header = 0, rightBoundary = 0;
-  let departureStart = 0, departureEnd = 0;
   let previousScroll = window.scrollY, previousTime = 0, velocity = 0, time = 0;
   let opacity = 1;
   let pausedAt: number | undefined;
@@ -72,13 +72,10 @@ export function createWashingDroneMotion(root: HTMLElement) {
         width = layer.clientWidth;
         height = layer.clientHeight;
         if (!width || !height) return;
-        header = root.querySelector("header")?.getBoundingClientRect().height ?? 0;
+        header = headerElement?.getBoundingClientRect().height ?? 0;
         const socialRail = root.querySelector("#skyi-social-rail")?.getBoundingClientRect();
         rightBoundary = socialRail?.width ? socialRail.left - 8 : width;
-        path = measureWashingPath(main, exhibit, width, scroll);
-        const pageEnd = document.documentElement.scrollHeight - height;
-        departureEnd = Math.min(path.end - header, pageEnd);
-        departureStart = Math.max(path.end - height, departureEnd - Math.max(height * .46, 100));
+        path = measureWashingPath(main, exhibit, width, height, header, rightBoundary, scroll);
         const nextWidth = Math.round(clamp(exhibit.clientWidth, 280, 720));
         if (nextWidth !== rasterWidth) {
           rasterWidth = nextWidth;
@@ -101,42 +98,42 @@ export function createWashingDroneMotion(root: HTMLElement) {
       } else {
         time += delta;
         velocity = damp(velocity, clamp(scrollDelta / delta, -2100, 2100), 5, delta);
-        const point = washingPathPoint(path.points, scroll, height);
-        const size = Math.min(point.size, width * .97, height * 1.30);
-        const from = position ?? point;
+        const point = washingPathPoint(path.points, scroll);
+        const { size } = point;
         const reach = Math.max(size, 170);
-        const interest = pointer ?? { x: point.lookX, y: point.lookY };
-        const lookX = interest.x - from.x;
-        const lookY = interest.y - from.y;
-        const steerX = pointer ? clamp(lookX * .26, -size * .29, size * .29) * point.steering : 0;
-        const steerY = pointer ? clamp(lookY * .15, -size * .18, size * .18) * point.steering : 0;
-        const steeringRoom = washingSteeringRoom(path.reading, point.x + steerX, point.y + steerY + scroll, size);
-        const edge = size * .46 + 10;
-        const x = clamp(point.x + steerX * steeringRoom, edge, Math.max(edge, rightBoundary - edge));
-        const y = point.y + steerY * steeringRoom + Math.sin(time * 1.62) * Math.min(10, size * .033)
-          - clamp(velocity * .009, -16, 16);
+        const lookX = pointer ? clamp((pointer.x - point.x) / reach, -1, 1) : 0;
+        const lookY = pointer ? clamp((pointer.y - point.y) / reach, -1, 1) : 0;
+        const x = point.x + lookX * Math.min(12, size * .035);
+        const hover = Math.sin(time * 1.62) * Math.min(7, size * .024);
+        const y = Math.min(point.y + lookY * 7 + hover - clamp(velocity * .004, -7, 7),
+          path.end - scroll - size * .25 - 8);
         movingIntoView = y + size * .30 > header && y - size * .30 < height;
-        const bank = clamp((x - from.x) / reach * -.62, -.24, .24);
-        if (!position) position = { x, y, size };
-        else {
-          position.x = damp(position.x, x, 5.8, delta);
-          position.y = damp(position.y, y, 6.8, delta);
-          position.size = damp(position.size, size, 6.6, delta);
+        const bank = clamp((x - (position?.x ?? x)) / reach * -.42, -.16, .16);
+        // Two passes ease into wheel steps as well as out of them. Apply the
+        // same response to all three axes, including when reversing direction.
+        if (!position || !guide) {
+          guide = { x, y, size };
+          position = { ...guide };
+        } else {
+          const rate = 19 + Math.min(14, Math.abs(velocity) * .012);
+          guide.x = damp(guide.x, x, rate, delta);
+          guide.y = damp(guide.y, y, rate, delta);
+          guide.size = damp(guide.size, size, rate, delta);
+          position.x = damp(position.x, guide.x, rate, delta);
+          position.y = damp(position.y, guide.y, rate, delta);
+          position.size = damp(position.size, guide.size, rate, delta);
         }
-        const yaw = Math.atan2(lookX, reach * (pointer ? .68 : 1.26));
-        const pitch = .12 + Math.atan2(lookY, reach * (pointer ? 1.04 : 2.7));
-        pose.yaw = damp(pose.yaw, clamp(yaw, -1.13, 1.13), 8.5, delta);
-        pose.pitch = damp(pose.pitch, clamp(pitch, -.42, .55), 7.2, delta);
-        pose.roll = damp(pose.roll, bank - clamp(lookX / reach, -1, 1) * (pointer ? .085 : .02), 6.4, delta);
+        pose.yaw = damp(pose.yaw, pointer ? lookX * .82 : point.facing, 6, delta);
+        pose.pitch = damp(pose.pitch, .13 + lookY * .29, 6, delta);
+        pose.roll = damp(pose.roll, bank - lookX * .055, 6, delta);
         pose.spin = damp(pose.spin, .88 + Math.min(.11, Math.abs(velocity) * .000055) + Math.cos(time * 1.62) * .02, 3.5, delta);
-        pose.nozzle = damp(pose.nozzle, clamp(.54 + lookY / reach * .21, .16, .94), 5.7, delta);
+        pose.nozzle = damp(pose.nozzle, .54 + lookY * .21, 5.7, delta);
       }
       if (!position) return;
 
-      const { y } = position;
-      const { x, size } = fitWashingAircraft(path.reading, position.x, y + scroll, position.size, rightBoundary);
+      const { x, y, size } = position;
       const ready = root.dataset.washingDroneReady === "true";
-      const endFade = 1 - smooth((scroll - departureStart) / Math.max(departureEnd - departureStart, 1));
+      const endFade = smooth((path.end - scroll - size * .25) / (size * .25));
       opacity = ready && !paused ? damp(opacity, endFade, 5.4, delta) : endFade;
       const onCanvas = y + size * .34 > 0 && y - size * .34 < height;
       canvas.style.transform = `translate3d(${x - rasterWidth / 2}px,${y - rasterHeight / 2}px,0) scale(${size / rasterWidth})`;
@@ -144,7 +141,7 @@ export function createWashingDroneMotion(root: HTMLElement) {
       if (resized || !ready || (!paused && onCanvas && opacity > .005)) renderer.draw(pose, delta);
       if (!ready) root.dataset.washingDroneReady = "true";
 
-      if (!paused && (endFade > 0 || opacity > .005) && (onCanvas || movingIntoView)) schedule();
+      if (!paused && (onCanvas || movingIntoView) && (endFade > 0 || opacity > .005)) schedule();
       else if (!paused) previousTime = 0;
     } catch {
       fallback();
@@ -197,7 +194,7 @@ export function createWashingDroneMotion(root: HTMLElement) {
     reconcile();
   }, { rootMargin: "150px 0px" });
   const reachExhibit = () => {
-    if (!exhibitReached && exhibit.getBoundingClientRect().top <= window.innerHeight + 150) {
+    if (!exhibitReached && (layer.clientWidth >= 768 || exhibit.getBoundingClientRect().top <= window.innerHeight + 150)) {
       exhibitReached = true;
       exhibitObserver.disconnect();
       reconcile();
@@ -205,6 +202,9 @@ export function createWashingDroneMotion(root: HTMLElement) {
     schedule();
   };
   const refresh = () => { needsLayout = true; schedule(); };
+  const refreshDisclosure = (event: MouseEvent) => {
+    if (event.target instanceof Element && event.target.closest("summary")) refresh();
+  };
   const resize = new ResizeObserver(refresh);
 
   const move = (event: PointerEvent) => {
@@ -230,9 +230,11 @@ export function createWashingDroneMotion(root: HTMLElement) {
   resize.observe(root);
   resize.observe(layer);
   resize.observe(exhibit);
+  if (headerElement) resize.observe(headerElement);
   root.addEventListener("pointermove", move, { passive: true });
   root.addEventListener("pointerleave", clearPointer);
   root.addEventListener("focusin", focus);
+  main.addEventListener("click", refreshDisclosure);
   main.addEventListener("toggle", refresh, true);
   window.addEventListener("scroll", reachExhibit, { passive: true });
   window.addEventListener("pageshow", refresh);
@@ -254,6 +256,7 @@ export function createWashingDroneMotion(root: HTMLElement) {
       root.removeEventListener("pointermove", move);
       root.removeEventListener("pointerleave", clearPointer);
       root.removeEventListener("focusin", focus);
+      main.removeEventListener("click", refreshDisclosure);
       main.removeEventListener("toggle", refresh, true);
       window.removeEventListener("scroll", reachExhibit);
       window.removeEventListener("pageshow", refresh);

@@ -61,7 +61,7 @@ export function SkyIWashingStudy() {
         </summary>
         <div className={styles.viewContent}>
           <figure className={styles.drawing} data-washing-airspace="open-study" data-inspection-scene-frame>
-            <span className={styles.drawingWord} data-skyi-reveal="washing-left" data-washing-flight-clear>{item.word}</span>
+            <span className={styles.drawingWord} data-skyi-reveal="washing-fade" data-washing-flight-clear>{item.word}</span>
             <div className={styles.drawingPlane} data-skyi-reveal="washing-study"><BuildingDrawing view={item.id} /></div>
             <figcaption data-skyi-reveal="washing-rise" data-washing-flight-clear><span>Conceptual building study</span>{item.drawing}</figcaption>
           </figure>
